@@ -128,6 +128,11 @@ body {
     color 0.3s ease !important;
 }
 
+/* Rankings share-of-leader bars (see pages/Rankings.tsx RankBar). */
+.rank-bar {
+  transition: width 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
 /* Skeleton shimmer for loading placeholders. */
 @keyframes skeleton-pulse {
   0%,
@@ -157,7 +162,8 @@ body {
     transform: none;
     transition: none;
   }
-  .nav-link::after {
+  .nav-link::after,
+  .rank-bar {
     transition: none;
   }
   .theme-fade,

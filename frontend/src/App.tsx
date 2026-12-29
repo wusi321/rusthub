@@ -13,6 +13,7 @@ import Layout from './components/Layout';
 import Home from './pages/Home';
 import Explore from './pages/Explore';
 import Trending from './pages/Trending';
+import Rankings from './pages/Rankings';
 import Categories from './pages/Categories';
 import ProjectDetail from './pages/ProjectDetail';
 import Compare from './pages/Compare';
@@ -68,6 +69,7 @@ export default function App() {
         <Route index element={<Home />} />
         <Route path="explore" element={<Explore />} />
         <Route path="trending" element={<Trending />} />
+        <Route path="rankings" element={<Rankings />} />
         <Route path="categories" element={<Categories />} />
         <Route path="project/:slug" element={<ProjectDetail />} />
         <Route path="compare" element={<Compare />} />

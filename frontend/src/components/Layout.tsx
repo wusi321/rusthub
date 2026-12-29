@@ -11,6 +11,7 @@ const NAV = [
   { key: 'home', path: '' },
   { key: 'explore', path: '/explore' },
   { key: 'trending', path: '/trending' },
+  { key: 'rankings', path: '/rankings' },
   { key: 'categories', path: '/categories' },
   { key: 'compare', path: '/compare' },
   { key: 'contributors', path: '/contributors' },

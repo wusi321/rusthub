@@ -8,6 +8,7 @@ import {
   Sparkles,
   Star,
   TrendingUp,
+  Trophy,
 } from 'lucide-react';
 import {
   allProjects,
@@ -52,6 +53,11 @@ export default function Home() {
         .map((project) => ({ project, growth: undefined })),
     };
   }, []);
+
+  const topStarred = useMemo(
+    () => [...allProjects].sort((a, b) => b.stars - a.stars).slice(0, 5),
+    [],
+  );
 
   const recentlyAdded = useMemo(
     () =>
@@ -157,6 +163,67 @@ export default function Home() {
               </Reveal>
             ))}
           </div>
+        )}
+      </section>
+
+      <section className="mt-14">
+        <SectionHeading
+          title={t('home.rankingsTitle')}
+          subtitle={t('home.rankingsSubtitle')}
+          action={
+            <Link
+              to={`/${lang}/rankings`}
+              className="inline-flex items-center gap-1 text-sm font-medium text-rust hover:underline"
+            >
+              {t('home.rankingsCta')} <ArrowRight className="h-4 w-4" aria-hidden />
+            </Link>
+          }
+        />
+        {topStarred.length === 0 ? (
+          <EmptyState message={t('common.empty')} />
+        ) : (
+          <Reveal>
+            <ol className="divide-y divide-zinc-100 overflow-hidden rounded-xl border border-zinc-200 bg-white dark:divide-zinc-800 dark:border-zinc-800 dark:bg-zinc-900">
+              {topStarred.map((project, i) => (
+                <li key={project.id}>
+                  <Link
+                    to={`/${lang}/project/${project.slug}`}
+                    className="group flex items-center gap-4 px-5 py-3.5 transition duration-300 hover:bg-orange-50/60 dark:hover:bg-zinc-800/60"
+                  >
+                    <span
+                      className={`flex w-8 shrink-0 items-center justify-center font-mono text-lg font-bold tabular-nums ${
+                        i === 0
+                          ? 'text-amber-500 dark:text-amber-400'
+                          : i === 1
+                            ? 'text-zinc-400 dark:text-zinc-300'
+                            : i === 2
+                              ? 'text-amber-700 dark:text-amber-500'
+                              : 'text-zinc-300 dark:text-zinc-600'
+                      }`}
+                    >
+                      {i === 0 ? (
+                        <Trophy className="h-5 w-5" aria-hidden />
+                      ) : (
+                        i + 1
+                      )}
+                    </span>
+                    <span className="min-w-0 flex-1">
+                      <span className="block truncate font-semibold transition group-hover:text-rust">
+                        {project.name}
+                      </span>
+                      <span className="block truncate text-sm text-zinc-500 dark:text-zinc-400">
+                        {project.description ?? project.full_name}
+                      </span>
+                    </span>
+                    <span className="inline-flex shrink-0 items-center gap-1 font-mono font-semibold tabular-nums">
+                      <Star className="h-4 w-4 text-rust" aria-hidden />
+                      {formatNumber(project.stars)}
+                    </span>
+                  </Link>
+                </li>
+              ))}
+            </ol>
+          </Reveal>
         )}
       </section>
 
