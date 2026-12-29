@@ -10,13 +10,13 @@ export default function About() {
 
   return (
     <PageContainer>
-      <div className="mx-auto max-w-3xl py-10">
-        <h1 className="text-3xl font-bold tracking-tight">{t('about.heading')}</h1>
+      <div className="mx-auto max-w-3xl py-8">
+        <h1 className="type-page-title">{t('about.heading')}</h1>
         <p className="mt-3 text-lg text-zinc-500 dark:text-zinc-400">
           {t('site.slogan')}
         </p>
         {SECTIONS.map((key) => (
-          <section key={key} className="mt-10">
+          <section key={key} className="mt-8">
             <h2 className="text-xl font-semibold tracking-tight">
               {t(`about.${key}Title`)}
             </h2>

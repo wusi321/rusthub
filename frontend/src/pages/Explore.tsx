@@ -173,14 +173,14 @@ export default function Explore() {
 
   return (
     <PageContainer>
-      <div className="py-10">
-        <h1 className="text-3xl font-bold tracking-tight">{t('explore.heading')}</h1>
+      <div className="py-8">
+        <h1 className="type-page-title">{t('explore.heading')}</h1>
         <p className="mt-2 text-zinc-500 dark:text-zinc-400">{t('explore.subtitle')}</p>
       </div>
 
       <div className="relative">
         <Search
-          className="pointer-events-none absolute left-3 top-1/2 h-5 w-5 -translate-y-1/2 text-zinc-400"
+          className="pointer-events-none absolute left-3 top-1/2 h-5 w-5 -translate-y-1/2 text-zinc-500"
           aria-hidden
         />
         <input
@@ -188,7 +188,7 @@ export default function Explore() {
           onChange={(e) => update({ q: e.target.value })}
           placeholder={t('explore.searchPlaceholder')}
           aria-label={t('explore.searchPlaceholder')}
-          className="w-full rounded-xl border border-zinc-300 bg-white py-3 pl-11 pr-4 text-sm outline-none transition focus:border-rust focus:ring-2 focus:ring-rust/30 dark:border-zinc-700 dark:bg-zinc-900"
+          className="w-full rounded-md border border-zinc-300 bg-white py-3 pl-11 pr-4 text-sm outline-none transition focus:border-rust focus:ring-2 focus:ring-rust/30 dark:border-zinc-700 dark:bg-zinc-900"
         />
       </div>
 
@@ -197,7 +197,7 @@ export default function Explore() {
           type="button"
           onClick={() => setFiltersOpen((v) => !v)}
           aria-expanded={filtersOpen}
-          className="inline-flex items-center gap-2 rounded-lg border border-zinc-300 px-3 py-2 text-sm font-medium transition hover:border-rust dark:border-zinc-700 lg:hidden"
+          className="inline-flex items-center gap-2 rounded-md border border-zinc-300 px-3 py-2 text-sm font-medium transition hover:border-rust dark:border-zinc-700 lg:hidden"
         >
           <SlidersHorizontal className="h-4 w-4" aria-hidden />
           {filtersOpen ? t('explore.filters.hide') : t('explore.filters.show')}
@@ -211,7 +211,7 @@ export default function Explore() {
           </label>
           <select
             id="sort"
-            className="rounded-lg border border-zinc-300 bg-white px-3 py-2 text-sm outline-none focus:border-rust dark:border-zinc-700 dark:bg-zinc-900"
+            className="rounded-md border border-zinc-300 bg-white px-3 py-2 text-sm outline-none focus:border-rust dark:border-zinc-700 dark:bg-zinc-900"
             value={sort}
             onChange={(e) => update({ sort: e.target.value })}
           >
@@ -226,7 +226,7 @@ export default function Explore() {
 
       <div className="mt-4 grid gap-6 lg:grid-cols-[240px_1fr]">
         <aside
-          className={`${filtersOpen ? 'block' : 'hidden'} space-y-4 rounded-xl border border-zinc-200 bg-white p-4 dark:border-zinc-800 dark:bg-zinc-900 lg:block lg:self-start`}
+          className={`${filtersOpen ? 'block' : 'hidden'} space-y-4 rounded-lg border border-zinc-200 bg-white p-4 dark:border-zinc-800 dark:bg-zinc-900 lg:block lg:self-start lg:rounded-none lg:border-0 lg:border-r lg:bg-transparent lg:py-0 lg:pl-0 lg:pr-6 dark:lg:bg-transparent`}
         >
           {select(t('explore.filters.category'), category, (v) =>
             update({ category: v, subcategory: '' }),
@@ -238,8 +238,9 @@ export default function Explore() {
               })),
             ],
           )}
-          {subcategories.length > 0 &&
-            select(t('explore.filters.subcategory'), subcategory, (v) =>
+          {subcategories.length > 0 && (
+            <div className="ml-4 border-l border-zinc-200 pl-4 dark:border-zinc-800">
+              {select(t('explore.filters.subcategory'), subcategory, (v) =>
               update({ subcategory: v }),
               [
                 { value: '', label: t('explore.filters.all') },
@@ -248,7 +249,9 @@ export default function Explore() {
                   label: s.name[lang] || s.name.en,
                 })),
               ],
-            )}
+              )}
+            </div>
+          )}
           {select(t('explore.filters.type'), type, (v) => update({ type: v }), [
             { value: '', label: t('explore.filters.all') },
             ...TYPES.map((v) => ({ value: v, label: t(`types.${v}`) })),
@@ -296,7 +299,7 @@ export default function Explore() {
             <button
               type="button"
               onClick={() => setParams(sort !== 'most-stars' ? { sort } : {}, { replace: true })}
-              className="inline-flex items-center gap-1.5 text-sm font-medium text-rust hover:underline"
+              className="inline-flex items-center gap-2 text-sm font-medium text-rust hover:underline"
             >
               <RotateCcw className="h-4 w-4" aria-hidden />
               {t('explore.filters.clear')}
@@ -340,7 +343,7 @@ export default function Explore() {
                 type="button"
                 disabled={safePage <= 1}
                 onClick={() => update({ page: String(safePage - 1) })}
-                className="inline-flex items-center gap-1 rounded-lg border border-zinc-300 px-3 py-2 text-sm font-medium transition duration-200 enabled:hover:border-rust enabled:hover:-translate-y-px disabled:opacity-40 dark:border-zinc-700"
+                className="inline-flex items-center gap-1 rounded-md border border-zinc-300 px-3 py-2 text-sm font-medium transition duration-200 enabled:hover:border-rust enabled:hover:-translate-y-px disabled:opacity-40 dark:border-zinc-700"
               >
                 <ChevronLeft className="h-4 w-4" aria-hidden />
                 {t('explore.prev')}
@@ -352,7 +355,7 @@ export default function Explore() {
                 type="button"
                 disabled={safePage >= pages}
                 onClick={() => update({ page: String(safePage + 1) })}
-                className="inline-flex items-center gap-1 rounded-lg border border-zinc-300 px-3 py-2 text-sm font-medium transition duration-200 enabled:hover:border-rust enabled:hover:-translate-y-px disabled:opacity-40 dark:border-zinc-700"
+                className="inline-flex items-center gap-1 rounded-md border border-zinc-300 px-3 py-2 text-sm font-medium transition duration-200 enabled:hover:border-rust enabled:hover:-translate-y-px disabled:opacity-40 dark:border-zinc-700"
               >
                 {t('explore.next')}
                 <ChevronRight className="h-4 w-4" aria-hidden />

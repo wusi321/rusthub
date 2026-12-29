@@ -63,7 +63,7 @@ const MEDALS = [
     icon: Medal,
     ring: 'border-zinc-300 dark:border-zinc-500',
     badge: 'bg-zinc-300 text-zinc-800 dark:bg-zinc-400 dark:text-zinc-900',
-    text: 'text-zinc-400 dark:text-zinc-300',
+    text: 'text-zinc-500 dark:text-zinc-300',
   },
   {
     icon: Medal,
@@ -135,15 +135,15 @@ function PodiumCard({
   return (
     <Reveal delay={delay} className="h-full">
       <article
-        className={`group flex h-full flex-col rounded-2xl border-2 bg-white transition duration-300 hover:-translate-y-1 hover:shadow-lg hover:shadow-rust/5 dark:bg-zinc-900 ${medal.ring} ${
-          first ? 'p-6 sm:-mt-4 sm:pb-8' : 'p-5'
+        className={`group flex h-full flex-col rounded-xl border bg-white transition duration-300 hover:-translate-y-0.5 hover:shadow-card dark:bg-zinc-900 ${medal.ring} ${
+          first ? 'p-6 sm:-mt-4' : 'p-4'
         }`}
       >
         <div className="flex items-center justify-between">
           <span
-            className={`inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-xs font-bold ${medal.badge}`}
+            className={`inline-flex items-center gap-2 rounded-sm px-2 py-1 text-xs font-semibold ${medal.badge}`}
           >
-            <MedalIcon className="h-3.5 w-3.5" aria-hidden />
+            <MedalIcon className="h-4 w-4" aria-hidden />
             {t('rankings.rank', { rank })}
           </span>
           <a
@@ -151,12 +151,12 @@ function PodiumCard({
             target="_blank"
             rel="noreferrer"
             aria-label={`${project.full_name} on GitHub`}
-            className="rounded-md p-1 text-zinc-400 transition hover:text-rust"
+            className="rounded-md p-1 text-zinc-500 transition hover:text-rust"
           >
             <GithubIcon className="h-5 w-5" />
           </a>
         </div>
-        <h3 className={`mt-4 truncate font-bold ${first ? 'text-2xl' : 'text-xl'}`}>
+        <h3 className={`mt-4 truncate font-semibold tracking-tight ${first ? 'text-2xl' : 'text-xl'}`}>
           <Link to={`/${lang}/project/${project.slug}`} className="transition hover:text-rust">
             {project.name}
           </Link>
@@ -167,10 +167,10 @@ function PodiumCard({
         <p className="mt-2 line-clamp-2 flex-1 text-sm text-zinc-600 dark:text-zinc-300">
           {project.description ?? '—'}
         </p>
-        <div className="mt-4 flex flex-wrap gap-1.5">
+        <div className="mt-4 flex flex-wrap gap-2">
           <CategoryTags project={project} />
         </div>
-        <p className={`mt-4 font-mono font-bold tabular-nums ${first ? 'text-3xl' : 'text-2xl'} ${medal.text}`}>
+        <p className={`type-number mt-4 font-semibold ${first ? 'text-3xl' : 'text-2xl'} ${medal.text}`}>
           {entry.metric}
         </p>
         {entry.sub && (
@@ -197,8 +197,8 @@ function RankRow({
   const { project } = entry;
   return (
     <Reveal as="li" delay={delay}>
-      <div className="group flex flex-col gap-3 rounded-xl border border-zinc-200 bg-white px-4 py-3.5 transition duration-300 hover:-translate-y-0.5 hover:border-rust/60 hover:shadow-md hover:shadow-rust/5 dark:border-zinc-800 dark:bg-zinc-900 dark:hover:border-rust/60 sm:flex-row sm:items-center sm:gap-4 sm:px-5">
-        <span className="w-8 shrink-0 font-mono text-lg font-bold tabular-nums text-zinc-300 dark:text-zinc-600">
+      <div className="group flex flex-col gap-3 rounded-lg border border-zinc-200 bg-white px-4 py-3 transition duration-300 hover:-translate-y-0.5 hover:border-rust/60 hover:shadow-card dark:border-zinc-800 dark:bg-zinc-900 dark:hover:border-rust/60 sm:flex-row sm:items-center sm:gap-4 sm:px-4">
+        <span className="w-8 shrink-0 type-number text-lg font-semibold text-zinc-500 dark:text-zinc-400">
           {rank}
         </span>
         <div className="min-w-0 flex-1">
@@ -213,15 +213,15 @@ function RankRow({
           <p className="mt-0.5 line-clamp-1 text-sm text-zinc-500 dark:text-zinc-400">
             {project.description ?? '—'}
           </p>
-          <div className="mt-2 flex flex-wrap items-center gap-1.5">
+          <div className="mt-2 flex flex-wrap items-center gap-2">
             <CategoryTags project={project} />
           </div>
-          <div className="mt-2.5 max-w-md">
+          <div className="mt-2 max-w-md">
             <RankBar ratio={entry.ratio} delay={delay} />
           </div>
         </div>
         <div className="shrink-0 sm:text-right">
-          <p className="font-mono text-lg font-bold tabular-nums">{entry.metric}</p>
+          <p className="type-number text-lg font-semibold">{entry.metric}</p>
           {entry.sub && (
             <p className="mt-0.5 text-xs text-zinc-500 dark:text-zinc-400">{entry.sub}</p>
           )}
@@ -231,7 +231,7 @@ function RankRow({
           target="_blank"
           rel="noreferrer"
           aria-label={`${project.full_name} on GitHub`}
-          className="hidden shrink-0 rounded-md p-1 text-zinc-400 transition hover:text-rust sm:block"
+          className="hidden shrink-0 rounded-md p-1 text-zinc-500 transition hover:text-rust sm:block"
         >
           <GithubIcon className="h-5 w-5" />
         </a>
@@ -259,7 +259,7 @@ function Champions() {
         const Icon: LucideIcon = categoryIcon(cat.id);
         return (
           <Reveal key={cat.id} delay={(i % 3) * 70} className="h-full">
-            <article className="flex h-full flex-col rounded-xl border border-zinc-200 bg-white p-5 transition duration-300 hover:-translate-y-1 hover:border-rust/60 hover:shadow-lg hover:shadow-rust/5 dark:border-zinc-800 dark:bg-zinc-900 dark:hover:border-rust/60">
+            <article className="flex h-full flex-col rounded-lg border border-zinc-200 bg-white p-4 transition duration-300 hover:-translate-y-0.5 hover:border-rust/60 hover:shadow-card dark:border-zinc-800 dark:bg-zinc-900 dark:hover:border-rust/60">
               <div className="flex items-center justify-between gap-2">
                 <p className="flex items-center gap-2 text-sm font-semibold">
                   <Icon className="h-5 w-5 text-rust" aria-hidden />
@@ -269,11 +269,11 @@ function Champions() {
               </div>
               {champion ? (
                 <>
-                  <p className="mt-4 flex items-center gap-1.5 text-xs font-medium uppercase tracking-wide text-amber-600 dark:text-amber-400">
+                  <p className="mt-4 flex items-center gap-2 text-xs font-medium uppercase tracking-wide text-amber-600 dark:text-amber-400">
                     <Crown className="h-4 w-4" aria-hidden />
                     {t('rankings.champion')}
                   </p>
-                  <h3 className="mt-1 truncate text-xl font-bold">
+                  <h3 className="type-card-title mt-1 truncate text-xl">
                     <Link
                       to={`/${lang}/project/${champion.slug}`}
                       className="transition hover:text-rust"
@@ -287,7 +287,7 @@ function Champions() {
                   <p className="mt-2 line-clamp-2 flex-1 text-sm text-zinc-600 dark:text-zinc-300">
                     {champion.description ?? '—'}
                   </p>
-                  <p className="mt-4 inline-flex items-center gap-1.5 font-mono text-lg font-bold tabular-nums">
+                  <p className="mt-4 inline-flex items-center gap-2 type-number text-lg font-semibold">
                     <Star className="h-4 w-4 text-rust" aria-hidden />
                     {formatNumber(champion.stars)}
                     <span className="text-xs font-normal text-zinc-500 dark:text-zinc-400">
@@ -432,8 +432,8 @@ export default function Rankings() {
 
   return (
     <PageContainer>
-      <div className="py-10">
-        <h1 className="flex items-center gap-2.5 text-3xl font-bold tracking-tight">
+      <div className="py-8">
+        <h1 className="type-page-title flex items-center gap-2">
           <Trophy className="h-8 w-8 text-rust" aria-hidden />
           {t('rankings.heading')}
         </h1>
@@ -443,7 +443,7 @@ export default function Rankings() {
       </div>
 
       <div
-        className="mb-4 flex flex-wrap gap-1 rounded-xl border border-zinc-300 p-1 dark:border-zinc-700 sm:inline-flex"
+        className="mb-4 flex flex-wrap gap-1 rounded-lg border border-zinc-300 p-1 dark:border-zinc-700 sm:inline-flex"
         role="tablist"
         aria-label={t('rankings.heading')}
       >
@@ -454,7 +454,7 @@ export default function Rankings() {
             role="tab"
             aria-selected={tab === key}
             onClick={() => selectTab(key)}
-            className={`inline-flex items-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition duration-200 ${
+            className={`inline-flex items-center gap-2 rounded-md px-3 py-2 text-sm font-medium transition duration-200 ${
               tab === key
                 ? 'bg-rust text-white shadow-sm'
                 : 'text-zinc-500 hover:text-zinc-900 dark:text-zinc-400 dark:hover:text-white'
@@ -466,7 +466,7 @@ export default function Rankings() {
         ))}
       </div>
 
-      <p className="mb-8 flex items-start gap-1.5 text-sm text-zinc-500 dark:text-zinc-400">
+      <p className="mb-8 flex items-start gap-2 text-sm text-zinc-500 dark:text-zinc-400">
         <LayoutGrid className="mt-0.5 h-4 w-4 shrink-0 text-rust" aria-hidden />
         {t(`rankings.method.${tab}`, {
           top: TOP_N,
@@ -535,7 +535,7 @@ export default function Rankings() {
               ))}
             </ol>
           )}
-          <p className="mt-6 text-center text-xs text-zinc-400 dark:text-zinc-500">
+          <p className="mt-6 text-center text-xs text-zinc-500 dark:text-zinc-400">
             {t('rankings.showingTop', {
               shown: entries.length,
               total: formatNumber(allProjects.length),

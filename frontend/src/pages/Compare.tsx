@@ -113,8 +113,8 @@ export default function Compare() {
 
   return (
     <PageContainer>
-      <div className="py-10">
-        <h1 className="text-3xl font-bold tracking-tight">{t('compare.heading')}</h1>
+      <div className="py-8">
+        <h1 className="type-page-title">{t('compare.heading')}</h1>
         <p className="mt-2 max-w-2xl text-zinc-500 dark:text-zinc-400">
           {t('compare.subtitle')}
         </p>
@@ -123,7 +123,7 @@ export default function Compare() {
       <div className="flex flex-col items-stretch gap-4 sm:flex-row sm:items-end">
         {selector('a', t('compare.selectA'), a?.slug ?? '')}
         <ArrowLeftRight
-          className="mx-auto h-5 w-5 shrink-0 text-rust sm:mb-2.5"
+          className="mx-auto h-5 w-5 shrink-0 text-rust sm:mb-2"
           aria-hidden
         />
         {selector('b', t('compare.selectB'), b?.slug ?? '')}
@@ -131,15 +131,15 @@ export default function Compare() {
 
       <div className="mt-8">
         {a && b ? (
-          <div className="overflow-x-auto rounded-xl border border-zinc-200 bg-white dark:border-zinc-800 dark:bg-zinc-900">
+          <div className="overflow-x-auto rounded-lg border border-zinc-200 bg-white dark:border-zinc-800 dark:bg-zinc-900">
             <table className="w-full min-w-[640px] text-left text-sm">
               <thead>
                 <tr className="border-b border-zinc-200 dark:border-zinc-800">
-                  <th scope="col" className="w-44 px-5 py-4 font-medium text-zinc-500 dark:text-zinc-400">
+                  <th scope="col" className="w-44 px-4 py-4 font-medium text-zinc-500 dark:text-zinc-400">
                     {t('compare.field')}
                   </th>
-                  <th scope="col" className="px-5 py-4">{headerCell(a)}</th>
-                  <th scope="col" className="px-5 py-4">{headerCell(b)}</th>
+                  <th scope="col" className="px-4 py-4">{headerCell(a)}</th>
+                  <th scope="col" className="px-4 py-4">{headerCell(b)}</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-zinc-100 dark:divide-zinc-800">
@@ -147,12 +147,12 @@ export default function Compare() {
                   <tr key={row.label}>
                     <th
                       scope="row"
-                      className="px-5 py-3 align-top font-medium text-zinc-500 dark:text-zinc-400"
+                      className="px-4 py-3 align-top font-medium text-zinc-500 dark:text-zinc-400"
                     >
                       {row.label}
                     </th>
-                    <td className="px-5 py-3 align-top">{row.render(a)}</td>
-                    <td className="px-5 py-3 align-top">{row.render(b)}</td>
+                    <td className="px-4 py-3 align-top">{row.render(a)}</td>
+                    <td className="px-4 py-3 align-top">{row.render(b)}</td>
                   </tr>
                 ))}
               </tbody>

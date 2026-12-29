@@ -1,11 +1,11 @@
 import type { ReactNode, SVGProps } from 'react';
 import { useTranslation } from 'react-i18next';
-import { Inbox } from 'lucide-react';
+import { Hourglass, Inbox } from 'lucide-react';
 import type { ProjectStatus, ProjectType } from '../types';
 
 export function PageContainer({ children }: { children: ReactNode }) {
   return (
-    <main className="mx-auto w-full max-w-7xl px-4 pb-16 sm:px-6 lg:px-8">
+    <main className="mx-auto w-full max-w-7xl px-4 pb-12 sm:px-6 lg:px-8">
       {children}
     </main>
   );
@@ -21,11 +21,11 @@ export function SectionHeading({
   action?: ReactNode;
 }) {
   return (
-    <div className="mb-5 flex flex-wrap items-end justify-between gap-3">
+    <div className="mb-4 flex flex-wrap items-end justify-between gap-3">
       <div>
-        <h2 className="text-xl font-semibold tracking-tight sm:text-2xl">{title}</h2>
+        <h2 className="type-section-title">{title}</h2>
         {subtitle && (
-          <p className="mt-1 text-sm text-zinc-500 dark:text-zinc-400">{subtitle}</p>
+          <p className="type-aux mt-1">{subtitle}</p>
         )}
       </div>
       {action}
@@ -49,7 +49,7 @@ export function Badge({
   };
   return (
     <span
-      className={`inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-xs font-medium transition-colors duration-200 ${tones[tone]}`}
+      className={`inline-flex items-center gap-1 rounded-xs px-2 py-0.5 text-xs font-medium transition-colors duration-200 ${tones[tone]}`}
     >
       {children}
     </span>
@@ -72,13 +72,26 @@ export function StatusBadge({ status }: { status: ProjectStatus }) {
         : status === 'archived' || status === 'inactive'
           ? 'red'
           : 'zinc';
-  return <Badge tone={tone}>{t(`status.${status}`)}</Badge>;
+  const dot =
+    status === 'active'
+      ? 'bg-emerald-500'
+      : status === 'maintenance'
+        ? 'bg-amber-500'
+        : status === 'archived' || status === 'inactive'
+          ? 'bg-red-500'
+          : 'bg-zinc-400';
+  return (
+    <Badge tone={tone}>
+      <span className={`h-1.5 w-1.5 shrink-0 rounded-full ${dot}`} aria-hidden />
+      {t(`status.${status}`)}
+    </Badge>
+  );
 }
 
 export function EmptyState({ message }: { message: string }) {
   return (
-    <div className="flex flex-col items-center gap-3 rounded-xl border border-dashed border-zinc-300 px-6 py-14 text-center text-zinc-500 dark:border-zinc-700 dark:text-zinc-400">
-      <Inbox className="h-8 w-8" aria-hidden />
+    <div className="flex flex-col items-center gap-3 rounded-lg border border-dashed border-zinc-300 px-6 py-8 text-center text-zinc-500 dark:border-zinc-700 dark:text-zinc-400">
+      <Inbox className="h-5 w-5" strokeWidth={1.5} aria-hidden />
       <p className="text-sm">{message}</p>
     </div>
   );
@@ -86,15 +99,18 @@ export function EmptyState({ message }: { message: string }) {
 
 export function AccumulatingNotice({ title, detail }: { title: string; detail: string }) {
   return (
-    <div className="rounded-xl border border-amber-300/60 bg-amber-50 px-5 py-4 dark:border-amber-800/60 dark:bg-amber-950/40">
-      <p className="font-medium text-amber-800 dark:text-amber-200">{title}</p>
-      <p className="mt-1 text-sm text-amber-700 dark:text-amber-300">{detail}</p>
+    <div className="flex gap-3 rounded-lg border border-amber-300/60 bg-amber-50 px-4 py-4 dark:border-amber-800/60 dark:bg-amber-950/40">
+      <Hourglass className="mt-0.5 h-4 w-4 shrink-0 text-amber-600 dark:text-amber-400" aria-hidden />
+      <div>
+        <p className="text-sm font-medium text-amber-800 dark:text-amber-200">{title}</p>
+        <p className="mt-1 text-sm text-amber-700 dark:text-amber-300">{detail}</p>
+      </div>
     </div>
   );
 }
 
 export const inputClass =
-  'w-full rounded-lg border border-zinc-300 bg-white px-3 py-2 text-sm text-zinc-900 outline-none transition focus:border-rust focus:ring-2 focus:ring-rust/30 dark:border-zinc-700 dark:bg-zinc-900 dark:text-zinc-100';
+  'w-full rounded-md border border-zinc-300 bg-white px-3 py-2 text-sm text-zinc-900 outline-none transition focus:border-rust focus:ring-2 focus:ring-rust/30 dark:border-zinc-700 dark:bg-zinc-900 dark:text-zinc-100';
 
 export const labelClass =
   'mb-1 block text-xs font-medium uppercase tracking-wide text-zinc-500 dark:text-zinc-400';

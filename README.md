@@ -133,6 +133,8 @@ is used automatically — no extra secret needed.
   engine over topics/description/name, ten top-level categories with
   subcategories, inferred `project_type`/`rust_usage`/`replaces`/`platforms`,
   and the human review workflow.
+- UI design system: [docs/UI_DESIGN.md](docs/UI_DESIGN.md) — radius and
+  spacing ladders, type hierarchy, component mapping, do/don't rules.
 - Full original spec: [docs/DEVELOPMENT_PROMPT.md](docs/DEVELOPMENT_PROMPT.md).
 
 ## Contributors / 贡献者

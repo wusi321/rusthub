@@ -4,8 +4,20 @@
 
 @theme {
   --color-rust: #f74c00;
-  --color-rust-dark: #de4a00;
+  --color-rust-dark: #c2410c;
   --color-rust-light: #ff7a33;
+  /* Radius ladder (docs/UI_DESIGN.md): size-mapped, not one-size-fits-all.
+     xs=chips/badges, sm=segmented inner/icon tiles, md=buttons/inputs,
+     lg=cards/list containers, xl=large panels/podium. Inner radius =
+     outer radius - inset (e.g. segmented md 8 - p-0.5 inset 2 = sm 6). */
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  /* Two soft shadow levels only; no coloured glow. */
+  --shadow-card: 0 1px 2px rgb(0 0 0 / 0.04), 0 4px 16px rgb(0 0 0 / 0.06);
+  --shadow-raised: 0 2px 4px rgb(0 0 0 / 0.06), 0 8px 24px rgb(0 0 0 / 0.08);
   --font-sans: ui-sans-system, system-ui, -apple-system, "Segoe UI", Roboto,
     "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
@@ -17,6 +29,25 @@ html {
 
 body {
   @apply bg-zinc-50 text-zinc-900 antialiased dark:bg-zinc-950 dark:text-zinc-100;
+}
+
+/* ---- Type hierarchy (docs/UI_DESIGN.md) --------------------------------
+   One focal point per region: page title > section title > card title >
+   body > auxiliary. Weight is spent sparingly; numbers are tabular. */
+.type-page-title { @apply text-3xl font-bold tracking-tight; }
+.type-section-title { @apply text-xl font-semibold tracking-tight sm:text-2xl; }
+.type-card-title { @apply text-base font-semibold tracking-tight; }
+.type-body { @apply text-sm leading-6 text-zinc-600 dark:text-zinc-300; }
+.type-aux { @apply text-sm text-zinc-500 dark:text-zinc-400; }
+.type-caption { @apply text-xs text-zinc-500 dark:text-zinc-400; }
+.type-number { @apply font-mono tabular-nums tracking-tight; }
+
+/* Single-layer border card; inner regions use dividers, not nested cards. */
+.surface-card {
+  @apply rounded-lg border border-zinc-200 bg-white dark:border-zinc-800 dark:bg-zinc-900;
+}
+.surface-card-hover {
+  @apply transition duration-300 hover:-translate-y-0.5 hover:border-rust/50 hover:shadow-card;
 }
 
 /* Recharts inherits currentColor poorly in dark mode; keep axis text readable. */

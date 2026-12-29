@@ -27,8 +27,8 @@ function GrowthRow({ item, rank }: { item: Growth; rank: number }) {
   const lang = useLang();
   const { project } = item;
   return (
-    <li className="flex items-center gap-4 rounded-xl border border-zinc-200 bg-white px-5 py-4 dark:border-zinc-800 dark:bg-zinc-900">
-      <span className="w-8 shrink-0 text-center text-lg font-bold text-zinc-300 dark:text-zinc-600">
+    <li className="flex items-center gap-4 rounded-lg border border-zinc-200 bg-white px-4 py-4 dark:border-zinc-800 dark:bg-zinc-900">
+      <span className="w-8 shrink-0 text-center type-number text-lg font-semibold text-zinc-500 dark:text-zinc-400">
         {rank}
       </span>
       <div className="min-w-0 flex-1">
@@ -43,7 +43,7 @@ function GrowthRow({ item, rank }: { item: Growth; rank: number }) {
         <p className="mt-0.5 line-clamp-1 text-sm text-zinc-500 dark:text-zinc-400">
           {project.description ?? '—'}
         </p>
-        <p className="mt-1 text-xs text-zinc-400 dark:text-zinc-500">
+        <p className="mt-1 text-xs text-zinc-500 dark:text-zinc-400">
           {t('trending.updated', { time: formatRelative(project.pushed_at, lang) })}
           {' · '}
           {t('trending.since', { date: formatDate(item.baselineDate, lang) })}
@@ -58,7 +58,7 @@ function GrowthRow({ item, rank }: { item: Growth; rank: number }) {
           <TrendingUp className="h-4 w-4" aria-hidden />
           {t('trending.growth', { count: formatCompact(item.growth) })}
           {item.rate !== null && (
-            <span className="text-zinc-400 dark:text-zinc-500">
+            <span className="text-zinc-500 dark:text-zinc-400">
               ({t('trending.rate', { rate: item.rate.toFixed(1) })})
             </span>
           )}
@@ -69,7 +69,7 @@ function GrowthRow({ item, rank }: { item: Growth; rank: number }) {
         target="_blank"
         rel="noreferrer"
         aria-label={`${project.full_name} on GitHub`}
-        className="shrink-0 rounded-md p-1 text-zinc-400 transition hover:text-rust"
+        className="shrink-0 rounded-md p-1 text-zinc-500 transition hover:text-rust"
       >
         <GithubIcon className="h-5 w-5" />
       </a>
@@ -114,14 +114,14 @@ export default function Trending() {
 
   return (
     <PageContainer>
-      <div className="py-10">
-        <h1 className="text-3xl font-bold tracking-tight">{t('trending.heading')}</h1>
+      <div className="py-8">
+        <h1 className="type-page-title">{t('trending.heading')}</h1>
         <p className="mt-2 max-w-2xl text-zinc-500 dark:text-zinc-400">
           {t('trending.subtitle')}
         </p>
       </div>
 
-      <div className="mb-6 inline-flex rounded-xl border border-zinc-300 p-1 dark:border-zinc-700" role="tablist" aria-label={t('trending.heading')}>
+      <div className="mb-6 inline-flex rounded-lg border border-zinc-300 p-1 dark:border-zinc-700" role="tablist" aria-label={t('trending.heading')}>
         {PERIODS.map(({ days, key }) => (
           <button
             key={days}
@@ -129,7 +129,7 @@ export default function Trending() {
             role="tab"
             aria-selected={period === days}
             onClick={() => setPeriod(days)}
-            className={`rounded-lg px-4 py-2 text-sm font-medium transition ${
+            className={`rounded-md px-4 py-2 text-sm font-medium transition ${
               period === days
                 ? 'bg-rust text-white'
                 : 'text-zinc-500 hover:text-zinc-900 dark:text-zinc-400 dark:hover:text-white'
@@ -159,7 +159,7 @@ export default function Trending() {
       )}
 
       {fastest.length > 0 && (
-        <section className="mt-14">
+        <section className="mt-12">
           <SectionHeading title={t('trending.fastestGrowing')} />
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {fastest.map((g, i) => (
@@ -175,7 +175,7 @@ export default function Trending() {
         </section>
       )}
 
-      <section className="mt-14">
+      <section className="mt-12">
         <SectionHeading title={t('trending.newProjects')} />
         {newProjects.length === 0 ? (
           <EmptyState message={t('trending.empty')} />
@@ -190,7 +190,7 @@ export default function Trending() {
         )}
       </section>
 
-      <section className="mt-14">
+      <section className="mt-12">
         <SectionHeading title={t('trending.mostActive')} />
         {mostActive.length === 0 ? (
           <EmptyState message={t('trending.empty')} />

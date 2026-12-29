@@ -22,7 +22,7 @@ export default function ProjectCard({
   const { t } = useTranslation();
   const lang = useLang();
   return (
-    <article className="group flex h-full flex-col rounded-xl border border-zinc-200 bg-white p-5 transition duration-300 hover:-translate-y-1 hover:border-rust/60 hover:shadow-lg hover:shadow-rust/5 dark:border-zinc-800 dark:bg-zinc-900 dark:hover:border-rust/60">
+    <article className="group flex h-full flex-col rounded-lg border border-zinc-200 bg-white p-4 transition duration-300 hover:-translate-y-0.5 hover:border-rust/60 hover:shadow-card dark:border-zinc-800 dark:bg-zinc-900 dark:hover:border-rust/60">
       <div className="flex items-start justify-between gap-3">
         <div className="min-w-0">
           <h3 className="truncate font-semibold">
@@ -34,7 +34,7 @@ export default function ProjectCard({
             </Link>
             {project.verified && (
               <BadgeCheck
-                className="ml-1.5 inline h-4 w-4 align-[-2px] text-rust"
+                className="ml-2 inline h-4 w-4 align-[-2px] text-rust"
                 aria-label={t('project.verified')}
               />
             )}
@@ -48,7 +48,7 @@ export default function ProjectCard({
           target="_blank"
           rel="noreferrer"
           aria-label={`${project.full_name} on GitHub`}
-          className="shrink-0 rounded-md p-1 text-zinc-400 transition hover:text-rust"
+          className="shrink-0 rounded-md p-1 text-zinc-500 transition hover:text-rust"
         >
           <GithubIcon className="h-5 w-5" />
         </a>
@@ -67,7 +67,7 @@ export default function ProjectCard({
         </p>
       )}
 
-      <div className="mt-4 flex flex-wrap items-center gap-1.5">
+      <div className="mt-4 flex flex-wrap items-center gap-2">
         <TypeBadge type={project.project_type} />
         <StatusBadge status={project.status} />
         {project.category.slice(0, 2).map((c) => (

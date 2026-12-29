@@ -40,8 +40,8 @@ export default function Contributors() {
 
   return (
     <PageContainer>
-      <section className="py-12 sm:py-16">
-        <h1 className="text-3xl font-bold tracking-tight sm:text-4xl">
+      <section className="py-12 sm:py-12">
+        <h1 className="type-page-title sm:text-4xl">
           {t('contributors.heading')}
         </h1>
         <p className="mt-3 max-w-2xl text-zinc-500 dark:text-zinc-400">
@@ -53,7 +53,7 @@ export default function Contributors() {
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {contributors.map((c, i) => (
             <Reveal key={c.login} delay={Math.min(i, 5) * 70}>
-              <article className="group flex h-full flex-col rounded-xl border border-zinc-200 bg-white p-6 transition duration-300 hover:-translate-y-1 hover:border-rust/50 hover:shadow-lg hover:shadow-rust/5 dark:border-zinc-800 dark:bg-zinc-900 dark:hover:border-rust/50">
+              <article className="group flex h-full flex-col rounded-lg border border-zinc-200 bg-white p-4 transition duration-300 hover:-translate-y-0.5 hover:border-rust/50 hover:shadow-card dark:border-zinc-800 dark:bg-zinc-900 dark:hover:border-rust/50">
                 <div className="flex items-center gap-4">
                   <img
                     src={c.avatar_url}
@@ -68,7 +68,7 @@ export default function Contributors() {
                     <p className="text-sm font-medium text-rust">
                       {c.role[lang] || c.role.en}
                     </p>
-                    <p className="text-xs text-zinc-400 dark:text-zinc-500">
+                    <p className="text-xs text-zinc-500 dark:text-zinc-400">
                       {t('contributors.joined', {
                         date: formatDate(c.joined, lang),
                       })}
@@ -90,7 +90,7 @@ export default function Contributors() {
                   href={c.profile_url}
                   target="_blank"
                   rel="noreferrer"
-                  className="mt-5 inline-flex items-center gap-1.5 text-sm font-medium text-zinc-600 transition hover:text-rust dark:text-zinc-300"
+                  className="mt-4 inline-flex items-center gap-2 text-sm font-medium text-zinc-600 transition hover:text-rust dark:text-zinc-300"
                 >
                   <GithubIcon className="h-4 w-4" />@{c.login}
                 </a>
@@ -101,7 +101,7 @@ export default function Contributors() {
 
         {acknowledgements.length > 0 && (
           <Reveal className="mt-6">
-            <div className="rounded-xl border border-dashed border-zinc-300 px-5 py-4 dark:border-zinc-700">
+            <div className="rounded-lg border border-dashed border-zinc-300 px-4 py-4 dark:border-zinc-700">
               <h2 className="text-sm font-semibold uppercase tracking-wide text-zinc-500 dark:text-zinc-400">
                 {t('contributors.acknowledgements')}
               </h2>
@@ -121,7 +121,7 @@ export default function Contributors() {
         )}
       </section>
 
-      <section className="mt-16">
+      <section className="mt-12">
         <SectionHeading
           title={t('contributors.howTitle')}
           subtitle={t('contributors.howSubtitle')}
@@ -133,15 +133,13 @@ export default function Contributors() {
                 href={href}
                 target="_blank"
                 rel="noreferrer"
-                className="group flex h-full flex-col rounded-xl border border-zinc-200 bg-white p-5 transition duration-300 hover:-translate-y-1 hover:border-rust/50 hover:shadow-lg hover:shadow-rust/5 dark:border-zinc-800 dark:bg-zinc-900 dark:hover:border-rust/50"
+                className="group flex h-full flex-col rounded-lg border border-zinc-200 bg-white p-4 transition duration-300 hover:-translate-y-0.5 hover:border-rust/50 hover:shadow-card dark:border-zinc-800 dark:bg-zinc-900 dark:hover:border-rust/50"
               >
-                <span className="flex h-10 w-10 items-center justify-center rounded-lg bg-orange-50 text-rust transition duration-300 group-hover:bg-rust group-hover:text-white dark:bg-orange-950/60">
-                  <Icon className="h-5 w-5" aria-hidden />
-                </span>
+                <Icon className="h-5 w-5 text-rust" aria-hidden />
                 <h3 className="mt-4 font-semibold">
                   {t(`contributors.paths.${key}.title`)}
                 </h3>
-                <p className="mt-1.5 flex-1 text-sm text-zinc-500 dark:text-zinc-400">
+                <p className="mt-2 flex-1 text-sm text-zinc-500 dark:text-zinc-400">
                   {t(`contributors.paths.${key}.body`)}
                 </p>
                 <span className="mt-4 inline-flex items-center gap-1 text-sm font-medium text-rust">
@@ -159,12 +157,12 @@ export default function Contributors() {
         </div>
       </section>
 
-      <section className="mt-16">
+      <section className="mt-12">
         <SectionHeading title={t('contributors.flowTitle')} />
         <ol className="grid gap-4 md:grid-cols-3">
           {FLOW.map(({ key, icon: Icon }, i) => (
             <Reveal key={key} delay={i * 90} as="li">
-              <div className="relative h-full rounded-xl border border-zinc-200 bg-white p-5 dark:border-zinc-800 dark:bg-zinc-900">
+              <div className="relative h-full rounded-lg border border-zinc-200 bg-white p-4 dark:border-zinc-800 dark:bg-zinc-900">
                 <div className="flex items-center gap-3">
                   <span className="flex h-9 w-9 items-center justify-center rounded-full bg-rust font-mono text-sm font-bold text-white">
                     {i + 1}
@@ -179,7 +177,7 @@ export default function Contributors() {
                 </p>
                 {i < FLOW.length - 1 && (
                   <ArrowRight
-                    className="absolute -right-3.5 top-1/2 z-10 hidden h-5 w-5 -translate-y-1/2 text-zinc-300 dark:text-zinc-600 md:block"
+                    className="absolute -right-3 top-1/2 z-10 hidden h-5 w-5 -translate-y-1/2 text-zinc-500 dark:text-zinc-400 md:block"
                     aria-hidden
                   />
                 )}
@@ -189,13 +187,13 @@ export default function Contributors() {
         </ol>
       </section>
 
-      <Reveal className="mt-16">
-        <section className="rounded-2xl border border-rust/30 bg-orange-50/60 px-6 py-10 text-center dark:border-rust/25 dark:bg-orange-950/20">
+      <Reveal className="mt-12">
+        <section className="rounded-xl border border-rust/30 bg-orange-50/60 px-6 py-8 text-center dark:border-rust/25 dark:bg-orange-950/20">
           <GitPullRequestArrow
-            className="mx-auto h-8 w-8 text-rust"
+            className="mx-auto h-5 w-5 text-rust"
             aria-hidden
           />
-          <h2 className="mt-4 text-2xl font-bold tracking-tight">
+          <h2 className="mt-4 type-section-title">
             {t('contributors.ctaTitle')}
           </h2>
           <p className="mx-auto mt-2 max-w-xl text-sm text-zinc-600 dark:text-zinc-300">
@@ -205,7 +203,7 @@ export default function Contributors() {
             href={`${REPO}/blob/main/docs/CONTRIBUTING.md`}
             target="_blank"
             rel="noreferrer"
-            className="mt-6 inline-flex items-center gap-2 rounded-xl bg-rust px-5 py-3 text-sm font-medium text-white transition duration-300 hover:-translate-y-0.5 hover:bg-rust-dark hover:shadow-lg hover:shadow-rust/25"
+            className="mt-6 inline-flex items-center gap-2 rounded-md bg-rust px-4 py-3 text-sm font-medium text-white transition duration-300 hover:-translate-y-0.5 hover:bg-rust-dark hover:shadow-raised"
           >
             {t('contributors.ctaButton')}
             <ArrowRight className="h-4 w-4" aria-hidden />

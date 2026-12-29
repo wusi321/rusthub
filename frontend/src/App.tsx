@@ -46,7 +46,7 @@ function NotFound() {
   useSeo(t('common.notFoundTitle'), t('common.notFound'));
   return (
     <PageContainer>
-      <div className="py-16">
+      <div className="py-12">
         <EmptyState message={t('common.notFound')} />
         <p className="mt-6 text-center">
           <Link

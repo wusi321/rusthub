@@ -82,23 +82,23 @@ export default function Home() {
 
   return (
     <PageContainer>
-      <section className="relative overflow-hidden py-14 text-center sm:py-20">
+      <section className="relative overflow-hidden py-12">
         <RadarHero />
         <div className="relative">
-        <h1 className="mx-auto max-w-3xl text-4xl font-bold tracking-tight sm:text-5xl">
+        <h1 className="max-w-3xl text-4xl font-bold tracking-tight sm:text-5xl">
           Discover the <span className="text-rust">Rust</span> Ecosystem.
         </h1>
-        <p className="mx-auto mt-4 max-w-2xl text-base text-zinc-500 dark:text-zinc-400 sm:text-lg">
+        <p className="mt-4 max-w-2xl text-base leading-7 text-zinc-600 dark:text-zinc-300 sm:text-lg">
           {t('home.heroDescription')}
         </p>
         <form
           onSubmit={onSearch}
-          className="mx-auto mt-8 flex max-w-xl items-center gap-2"
+          className="mt-8 flex max-w-xl items-center gap-2"
           role="search"
         >
           <div className="relative flex-1">
             <Search
-              className="pointer-events-none absolute left-3 top-1/2 h-5 w-5 -translate-y-1/2 text-zinc-400"
+              className="pointer-events-none absolute left-3 top-1/2 h-5 w-5 -translate-y-1/2 text-zinc-500"
               aria-hidden
             />
             <input
@@ -106,12 +106,12 @@ export default function Home() {
               onChange={(e) => setQuery(e.target.value)}
               placeholder={t('home.heroSearchPlaceholder')}
               aria-label={t('home.heroSearchPlaceholder')}
-              className="w-full rounded-xl border border-zinc-300 bg-white py-3 pl-11 pr-4 text-sm outline-none transition focus:border-rust focus:ring-2 focus:ring-rust/30 dark:border-zinc-700 dark:bg-zinc-900"
+              className="w-full rounded-md border border-zinc-300 bg-white py-3 pl-11 pr-4 text-sm outline-none transition focus:border-rust focus:ring-2 focus:ring-rust/30 dark:border-zinc-700 dark:bg-zinc-900"
             />
           </div>
           <button
             type="submit"
-            className="shrink-0 rounded-xl bg-rust px-5 py-3 text-sm font-medium text-white transition duration-300 hover:-translate-y-0.5 hover:bg-rust-dark hover:shadow-lg hover:shadow-rust/25 active:translate-y-0"
+            className="shrink-0 rounded-md bg-rust px-4 py-3 text-sm font-medium text-white transition duration-300 hover:-translate-y-0.5 hover:bg-rust-dark hover:shadow-raised active:translate-y-0"
           >
             {t('home.search')}
           </button>
@@ -120,27 +120,34 @@ export default function Home() {
       </section>
 
       <section aria-label={t('home.stats.totalProjects')}>
-        <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
-          {statCards.map(({ icon: Icon, label, value }, i) => (
-            <Reveal key={label} delay={i * 80}>
-              <div className="h-full rounded-xl border border-zinc-200 bg-white p-5 transition duration-300 hover:-translate-y-1 hover:border-rust/50 hover:shadow-lg hover:shadow-rust/5 dark:border-zinc-800 dark:bg-zinc-900 dark:hover:border-rust/50">
-                <Icon className="h-5 w-5 text-rust" aria-hidden />
-                <p className="mt-3 font-mono text-2xl font-bold tracking-tight sm:text-3xl">
+        <Reveal>
+          <dl className="grid grid-cols-2 border-y border-zinc-200 dark:border-zinc-800 lg:grid-cols-4">
+            {statCards.map(({ icon: Icon, label, value }, i) => (
+              <div
+                key={label}
+                className={`px-4 py-6 ${i > 0 ? 'border-l border-zinc-200 dark:border-zinc-800' : ''} ${i >= 2 ? 'max-lg:border-t max-lg:border-zinc-200 dark:max-lg:border-zinc-800' : ''} ${i === 2 ? 'max-lg:border-l-0' : ''}`}
+              >
+                <dt className="flex items-center gap-2 text-sm text-zinc-500 dark:text-zinc-400">
+                  <Icon className="h-4 w-4 text-rust" aria-hidden />
+                  {label}
+                </dt>
+                <dd
+                  className={`type-number mt-2 ${i === 1 ? 'text-3xl font-semibold text-rust sm:text-4xl' : 'text-2xl font-semibold sm:text-3xl'}`}
+                >
                   <CountUp value={value} />
-                </p>
-                <p className="mt-1 text-sm text-zinc-500 dark:text-zinc-400">{label}</p>
+                </dd>
               </div>
-            </Reveal>
-          ))}
-        </div>
+            ))}
+          </dl>
+        </Reveal>
         {stats.generated_at && (
-          <p className="mt-3 text-right text-xs text-zinc-400 dark:text-zinc-500">
+          <p className="type-caption mt-3 text-right">
             {t('home.stats.generatedAt', { date: formatDate(stats.generated_at, lang) })}
           </p>
         )}
       </section>
 
-      <section className="mt-14">
+      <section className="mt-12">
         <SectionHeading
           title={t('home.trending')}
           subtitle={trending.accumulating ? t('home.trendingFallback') : t('home.trendingSubtitle')}
@@ -166,7 +173,7 @@ export default function Home() {
         )}
       </section>
 
-      <section className="mt-14">
+      <section className="mt-12">
         <SectionHeading
           title={t('home.rankingsTitle')}
           subtitle={t('home.rankingsSubtitle')}
@@ -183,22 +190,22 @@ export default function Home() {
           <EmptyState message={t('common.empty')} />
         ) : (
           <Reveal>
-            <ol className="divide-y divide-zinc-100 overflow-hidden rounded-xl border border-zinc-200 bg-white dark:divide-zinc-800 dark:border-zinc-800 dark:bg-zinc-900">
+            <ol className="divide-y divide-zinc-100 overflow-hidden rounded-lg border border-zinc-200 bg-white dark:divide-zinc-800 dark:border-zinc-800 dark:bg-zinc-900">
               {topStarred.map((project, i) => (
                 <li key={project.id}>
                   <Link
                     to={`/${lang}/project/${project.slug}`}
-                    className="group flex items-center gap-4 px-5 py-3.5 transition duration-300 hover:bg-orange-50/60 dark:hover:bg-zinc-800/60"
+                    className="group flex items-center gap-4 px-4 py-3 transition duration-300 hover:bg-orange-50/60 dark:hover:bg-zinc-800/60"
                   >
                     <span
-                      className={`flex w-8 shrink-0 items-center justify-center font-mono text-lg font-bold tabular-nums ${
+                      className={`flex w-8 shrink-0 items-center justify-center type-number text-lg font-semibold ${
                         i === 0
                           ? 'text-amber-500 dark:text-amber-400'
                           : i === 1
-                            ? 'text-zinc-400 dark:text-zinc-300'
+                            ? 'text-zinc-500 dark:text-zinc-300'
                             : i === 2
                               ? 'text-amber-700 dark:text-amber-500'
-                              : 'text-zinc-300 dark:text-zinc-600'
+                              : 'text-zinc-500 dark:text-zinc-400'
                       }`}
                     >
                       {i === 0 ? (
@@ -227,7 +234,7 @@ export default function Home() {
         )}
       </section>
 
-      <section className="mt-14">
+      <section className="mt-12">
         <SectionHeading
           title={t('home.recentlyAdded')}
           subtitle={t('home.recentlyAddedSubtitle')}
@@ -243,17 +250,33 @@ export default function Home() {
         {recentlyAdded.length === 0 ? (
           <EmptyState message={t('common.empty')} />
         ) : (
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {recentlyAdded.map((project, i) => (
-              <Reveal key={project.id} delay={(i % 3) * 80} className="h-full">
-                <ProjectCard project={project} />
-              </Reveal>
-            ))}
-          </div>
+          <Reveal>
+            <ul className="divide-y divide-zinc-100 border-y border-zinc-200 dark:divide-zinc-800 dark:border-zinc-800">
+              {recentlyAdded.map((project) => (
+                <li key={project.id}>
+                  <Link
+                    to={`/${lang}/project/${project.slug}`}
+                    className="group flex items-baseline gap-4 px-4 py-3 transition hover:bg-white dark:hover:bg-zinc-900"
+                  >
+                    <span className="w-40 shrink-0 truncate font-medium transition group-hover:text-rust sm:w-48">
+                      {project.name}
+                    </span>
+                    <span className="hidden min-w-0 flex-1 truncate text-sm text-zinc-500 dark:text-zinc-400 md:block">
+                      {project.description ?? project.full_name}
+                    </span>
+                    <span className="type-number ml-auto inline-flex shrink-0 items-center gap-1 text-sm">
+                      <Star className="h-4 w-4 text-rust" aria-hidden />
+                      {formatNumber(project.stars)}
+                    </span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </Reveal>
         )}
       </section>
 
-      <section className="mt-14">
+      <section className="mt-12">
         <SectionHeading
           title={t('home.categories')}
           subtitle={t('home.categoriesSubtitle')}
@@ -266,32 +289,42 @@ export default function Home() {
             </Link>
           }
         />
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
-          {categories.map((cat, i) => {
-            const Icon = categoryIcon(cat.id);
-            const count =
-              stats.by_category[cat.id] ??
-              allProjects.filter((p) => p.category.includes(cat.id)).length;
-            return (
-              <Reveal key={cat.id} delay={(i % 5) * 60} className="h-full">
-              <Link
-                to={`/${lang}/explore?category=${encodeURIComponent(cat.id)}`}
-                className="group block h-full rounded-xl border border-zinc-200 bg-white p-5 transition duration-300 hover:-translate-y-1 hover:border-rust/50 hover:shadow-lg hover:shadow-rust/5 dark:border-zinc-800 dark:bg-zinc-900 dark:hover:border-rust/50"
-              >
-                <Icon className="h-6 w-6 text-rust transition-transform duration-300 group-hover:scale-110" aria-hidden />
-                <p className="mt-3 font-semibold">{cat.name[lang] || cat.name.en}</p>
-                <p className="mt-1 text-sm text-zinc-500 dark:text-zinc-400">
-                  {t('home.projectsCount', { count: formatNumber(count) })}
-                </p>
-              </Link>
-              </Reveal>
-            );
-          })}
-        </div>
+        <Reveal>
+          <ul className="grid border-t border-zinc-200 dark:border-zinc-800 sm:grid-cols-2 lg:grid-cols-5">
+            {categories.map((cat) => {
+              const Icon = categoryIcon(cat.id);
+              const count =
+                stats.by_category[cat.id] ??
+                allProjects.filter((pr) => pr.category.includes(cat.id)).length;
+              return (
+                <li key={cat.id} className="border-b border-zinc-200 dark:border-zinc-800">
+                  <Link
+                    to={`/${lang}/explore?category=${encodeURIComponent(cat.id)}`}
+                    className="group flex items-center gap-3 px-4 py-4 transition hover:bg-white dark:hover:bg-zinc-900"
+                  >
+                    <Icon className="h-5 w-5 shrink-0 text-rust" aria-hidden />
+                    <span className="min-w-0 flex-1">
+                      <span className="block truncate text-sm font-medium transition group-hover:text-rust">
+                        {cat.name[lang] || cat.name.en}
+                      </span>
+                      <span className="type-caption block">
+                        {t('home.projectsCount', { count: formatNumber(count) })}
+                      </span>
+                    </span>
+                    <ArrowRight
+                      className="h-4 w-4 shrink-0 text-zinc-500 transition-transform duration-300 group-hover:translate-x-1 group-hover:text-rust"
+                      aria-hidden
+                    />
+                  </Link>
+                </li>
+              );
+            })}
+          </ul>
+        </Reveal>
       </section>
-      <Reveal className="mt-14">
-        <section className="rounded-2xl border border-zinc-200 bg-white px-6 py-10 text-center dark:border-zinc-800 dark:bg-zinc-900">
-          <h2 className="text-2xl font-bold tracking-tight">
+      <Reveal className="mt-12">
+        <section className="rounded-xl border border-zinc-200 bg-white px-6 py-8 text-center dark:border-zinc-800 dark:bg-zinc-900">
+          <h2 className="type-section-title">
             {t('home.contributorsTitle')}
           </h2>
           <p className="mx-auto mt-2 max-w-2xl text-sm text-zinc-500 dark:text-zinc-400">
@@ -305,7 +338,7 @@ export default function Home() {
                 target="_blank"
                 rel="noreferrer"
                 title={c.name}
-                className="-ml-2 first:ml-0 transition duration-300 hover:z-10 hover:-translate-y-1"
+                className="-ml-2 first:ml-0 transition duration-300 hover:z-10 hover:-translate-y-0.5"
               >
                 <img
                   src={c.avatar_url}
@@ -321,7 +354,7 @@ export default function Home() {
           <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
             <Link
               to={`/${lang}/contributors`}
-              className="inline-flex items-center gap-1.5 rounded-xl bg-rust px-5 py-2.5 text-sm font-medium text-white transition duration-300 hover:-translate-y-0.5 hover:bg-rust-dark hover:shadow-lg hover:shadow-rust/25"
+              className="inline-flex items-center gap-2 rounded-md bg-rust px-4 py-2 text-sm font-medium text-white transition duration-300 hover:-translate-y-0.5 hover:bg-rust-dark hover:shadow-raised"
             >
               {t('home.contributorsCta')}
               <ArrowRight className="h-4 w-4" aria-hidden />
@@ -330,7 +363,7 @@ export default function Home() {
               href="https://github.com/wusi321/rusthub/blob/main/docs/CONTRIBUTING.md"
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center gap-1.5 rounded-xl border border-zinc-300 px-5 py-2.5 text-sm font-medium transition duration-300 hover:-translate-y-0.5 hover:border-rust hover:text-rust dark:border-zinc-700"
+              className="inline-flex items-center gap-2 rounded-md border border-zinc-300 px-4 py-2 text-sm font-medium transition duration-300 hover:-translate-y-0.5 hover:border-rust hover:text-rust dark:border-zinc-700"
             >
               {t('home.contributorsJoin')}
             </a>

@@ -52,7 +52,7 @@ function Header() {
     <header className="sticky top-0 z-40 border-b border-zinc-200 bg-white/90 backdrop-blur dark:border-zinc-800 dark:bg-zinc-950/90">
       <div className="mx-auto flex h-16 w-full max-w-7xl items-center gap-3 px-4 sm:px-6 lg:px-8">
         <Link to={`/${lang}`} className="group flex shrink-0 items-center gap-2">
-          <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-rust text-white transition-transform duration-300 group-hover:rotate-[20deg]">
+          <span className="flex h-9 w-9 items-center justify-center rounded-md bg-rust text-white transition-transform duration-300 group-hover:rotate-[20deg]">
             <Radar className="h-5 w-5" aria-hidden />
           </span>
           <span className="text-lg font-bold tracking-tight">
@@ -75,7 +75,7 @@ function Header() {
 
         <form onSubmit={onSearch} className="relative ml-auto hidden min-w-0 flex-1 max-w-xs md:block">
           <Search
-            className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-zinc-400"
+            className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-zinc-500"
             aria-hidden
           />
           <input
@@ -83,19 +83,19 @@ function Header() {
             onChange={(e) => setQuery(e.target.value)}
             placeholder={t('nav.searchPlaceholder')}
             aria-label={t('nav.searchPlaceholder')}
-            className="w-full rounded-lg border border-zinc-300 bg-zinc-50 py-2 pl-9 pr-3 text-sm outline-none transition focus:border-rust focus:ring-2 focus:ring-rust/30 dark:border-zinc-700 dark:bg-zinc-900"
+            className="w-full rounded-md border border-zinc-300 bg-zinc-50 py-2 pl-9 pr-3 text-sm outline-none transition focus:border-rust focus:ring-2 focus:ring-rust/30 dark:border-zinc-700 dark:bg-zinc-900"
           />
         </form>
 
         <div className="ml-auto flex shrink-0 items-center gap-1 md:ml-0">
-          <div className="flex rounded-lg border border-zinc-300 p-0.5 text-xs font-medium dark:border-zinc-700" role="group" aria-label="Language">
+          <div className="flex rounded-md border border-zinc-300 p-0.5 text-xs font-medium dark:border-zinc-700" role="group" aria-label="Language">
             {(['en', 'zh'] as Lang[]).map((l) => (
               <button
                 key={l}
                 type="button"
                 onClick={() => switchLang(l)}
                 aria-pressed={lang === l}
-                className={`rounded-md px-2 py-1 transition ${
+                className={`rounded-sm px-2 py-1 transition ${
                   lang === l
                     ? 'bg-rust text-white'
                     : 'text-zinc-500 hover:text-zinc-900 dark:text-zinc-400 dark:hover:text-white'
@@ -109,7 +109,7 @@ function Header() {
             type="button"
             onClick={toggle}
             aria-label={t('nav.toggleTheme')}
-            className="rounded-lg p-2 text-zinc-500 transition hover:bg-zinc-100 hover:text-rust dark:text-zinc-400 dark:hover:bg-zinc-800"
+            className="rounded-md p-2 text-zinc-500 transition hover:bg-zinc-100 hover:text-rust dark:text-zinc-400 dark:hover:bg-zinc-800"
           >
             {theme === 'dark' ? <Sun className="h-5 w-5" /> : <Moon className="h-5 w-5" />}
           </button>
@@ -118,7 +118,7 @@ function Header() {
             onClick={() => setMenuOpen((v) => !v)}
             aria-label={t('nav.menu')}
             aria-expanded={menuOpen}
-            className="rounded-lg p-2 text-zinc-500 transition hover:bg-zinc-100 dark:text-zinc-400 dark:hover:bg-zinc-800 lg:hidden"
+            className="rounded-md p-2 text-zinc-500 transition hover:bg-zinc-100 dark:text-zinc-400 dark:hover:bg-zinc-800 lg:hidden"
           >
             {menuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
           </button>
@@ -128,13 +128,13 @@ function Header() {
       {menuOpen && (
         <nav className="page-enter border-t border-zinc-200 px-4 py-3 dark:border-zinc-800 lg:hidden" aria-label="Mobile">
           <form onSubmit={onSearch} className="relative mb-2 md:hidden">
-            <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-zinc-400" aria-hidden />
+            <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-zinc-500" aria-hidden />
             <input
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               placeholder={t('nav.searchPlaceholder')}
               aria-label={t('nav.searchPlaceholder')}
-              className="w-full rounded-lg border border-zinc-300 bg-zinc-50 py-2 pl-9 pr-3 text-sm outline-none focus:border-rust dark:border-zinc-700 dark:bg-zinc-900"
+              className="w-full rounded-md border border-zinc-300 bg-zinc-50 py-2 pl-9 pr-3 text-sm outline-none focus:border-rust dark:border-zinc-700 dark:bg-zinc-900"
             />
           </form>
           <div className="flex flex-col">
@@ -160,10 +160,10 @@ function Footer() {
   const lang = useLang();
   return (
     <footer className="border-t border-zinc-200 dark:border-zinc-800">
-      <div className="mx-auto grid w-full max-w-7xl gap-8 px-4 py-10 sm:px-6 md:grid-cols-3 lg:px-8">
+      <div className="mx-auto grid w-full max-w-7xl gap-8 px-4 py-8 sm:px-6 md:grid-cols-3 lg:px-8">
         <div>
           <p className="flex items-center gap-2 font-bold">
-            <span className="flex h-7 w-7 items-center justify-center rounded-md bg-rust text-white">
+            <span className="flex h-8 w-8 items-center justify-center rounded-sm bg-rust text-white">
               <Radar className="h-4 w-4" aria-hidden />
             </span>
             Rust<span className="-ml-2 text-rust">Radar</span>
@@ -190,7 +190,7 @@ function Footer() {
             href="https://github.com/wusi321/rusthub"
             target="_blank"
             rel="noreferrer"
-            className="mt-3 inline-flex items-center gap-1.5 font-medium text-zinc-600 transition hover:text-rust dark:text-zinc-300"
+            className="mt-3 inline-flex items-center gap-2 font-medium text-zinc-600 transition hover:text-rust dark:text-zinc-300"
           >
             <GithubIcon className="h-4 w-4" aria-hidden /> GitHub
           </a>

@@ -32,7 +32,7 @@ const StarChart = lazy(() => import('../components/StarChart'));
 
 function InfoRow({ label, children }: { label: string; children: ReactNode }) {
   return (
-    <div className="flex items-start justify-between gap-4 py-2.5">
+    <div className="flex items-start justify-between gap-4 py-2">
       <dt className="shrink-0 text-sm text-zinc-500 dark:text-zinc-400">{label}</dt>
       <dd className="text-right text-sm font-medium">{children}</dd>
     </div>
@@ -41,7 +41,7 @@ function InfoRow({ label, children }: { label: string; children: ReactNode }) {
 
 function Card({ title, children }: { title: string; children: ReactNode }) {
   return (
-    <section className="rounded-xl border border-zinc-200 bg-white p-5 dark:border-zinc-800 dark:bg-zinc-900">
+    <section className="rounded-lg border border-zinc-200 bg-white p-4 dark:border-zinc-800 dark:bg-zinc-900">
       <h2 className="mb-2 text-base font-semibold">{title}</h2>
       {children}
     </section>
@@ -89,7 +89,7 @@ export default function ProjectDetail() {
   if (!project) {
     return (
       <PageContainer>
-        <div className="py-16">
+        <div className="py-12">
           <EmptyState message={`${t('project.notFound')} — ${t('project.notFoundDetail')}`} />
           <p className="mt-6 text-center">
             <Link to={`/${lang}/explore`} className="font-medium text-rust hover:underline">
@@ -125,7 +125,7 @@ export default function ProjectDetail() {
 
         <div className="mt-4 flex flex-wrap items-start justify-between gap-4">
           <div className="min-w-0">
-            <h1 className="flex flex-wrap items-center gap-2 text-3xl font-bold tracking-tight">
+            <h1 className="type-page-title flex flex-wrap items-center gap-2">
               {project.name}
               {project.verified && (
                 <span className="inline-flex items-center gap-1 text-sm font-medium text-rust">
@@ -142,7 +142,7 @@ export default function ProjectDetail() {
                 {project.description}
               </p>
             )}
-            <div className="mt-4 flex flex-wrap gap-1.5">
+            <div className="mt-4 flex flex-wrap gap-2">
               <TypeBadge type={project.project_type} />
               <StatusBadge status={project.status} />
               <Badge>{t(`rustUsage.${project.rust_usage}`)}</Badge>
@@ -161,7 +161,7 @@ export default function ProjectDetail() {
               href={project.github_url}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center gap-2 rounded-lg bg-rust px-4 py-2.5 text-sm font-medium text-white transition hover:bg-rust-dark"
+              className="inline-flex items-center gap-2 rounded-md bg-rust px-4 py-2 text-sm font-medium text-white transition hover:bg-rust-dark"
             >
               <GithubIcon className="h-4 w-4" aria-hidden /> GitHub
             </a>
@@ -170,14 +170,14 @@ export default function ProjectDetail() {
                 href={project.homepage}
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex items-center gap-2 rounded-lg border border-zinc-300 px-4 py-2.5 text-sm font-medium transition hover:border-rust dark:border-zinc-700"
+                className="inline-flex items-center gap-2 rounded-md border border-zinc-300 px-4 py-2 text-sm font-medium transition hover:border-rust dark:border-zinc-700"
               >
                 <Globe className="h-4 w-4" aria-hidden /> {t('project.homepage')}
               </a>
             )}
             <Link
               to={`/${lang}/compare?a=${encodeURIComponent(project.slug)}`}
-              className="inline-flex items-center gap-2 rounded-lg border border-zinc-300 px-4 py-2.5 text-sm font-medium transition hover:border-rust dark:border-zinc-700"
+              className="inline-flex items-center gap-2 rounded-md border border-zinc-300 px-4 py-2 text-sm font-medium transition hover:border-rust dark:border-zinc-700"
             >
               <ArrowLeftRight className="h-4 w-4" aria-hidden /> {t('project.compareWith')}
             </Link>
@@ -185,20 +185,26 @@ export default function ProjectDetail() {
         </div>
       </div>
 
-      <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
-        {statCards.map(({ icon: Icon, label, value }) => (
+      <dl className="grid grid-cols-2 border-y border-zinc-200 dark:border-zinc-800 lg:grid-cols-4">
+        {statCards.map(({ icon: Icon, label, value }, i) => (
           <div
             key={label}
-            className="rounded-xl border border-zinc-200 bg-white p-5 dark:border-zinc-800 dark:bg-zinc-900"
+            className={`px-4 py-6 ${i > 0 ? 'border-l border-zinc-200 dark:border-zinc-800' : ''} ${i >= 2 ? 'max-lg:border-t max-lg:border-zinc-200 dark:max-lg:border-zinc-800' : ''} ${i === 2 ? 'max-lg:border-l-0' : ''}`}
           >
-            <Icon className="h-5 w-5 text-rust" aria-hidden />
-            <p className="mt-3 text-2xl font-bold tracking-tight">{value}</p>
-            <p className="mt-1 text-sm text-zinc-500 dark:text-zinc-400">{label}</p>
+            <dt className="flex items-center gap-2 text-sm text-zinc-500 dark:text-zinc-400">
+              <Icon className="h-4 w-4 text-rust" aria-hidden />
+              {label}
+            </dt>
+            <dd
+              className={`type-number mt-2 ${i === 0 ? 'text-3xl font-semibold text-rust' : 'text-2xl font-semibold'}`}
+            >
+              {value}
+            </dd>
           </div>
         ))}
-      </div>
+      </dl>
 
-      <div className="mt-6 grid gap-6 lg:grid-cols-2">
+      <div className="mt-8 grid gap-6 lg:grid-cols-2">
         <Card title={t('project.basicInfo')}>
           <dl className="divide-y divide-zinc-100 dark:divide-zinc-800">
             <InfoRow label={t('project.type')}>{t(`types.${project.project_type}`)}</InfoRow>
@@ -216,7 +222,7 @@ export default function ProjectDetail() {
               <p className="mb-2 text-sm text-zinc-500 dark:text-zinc-400">
                 {t('project.topics')}
               </p>
-              <div className="flex flex-wrap gap-1.5">
+              <div className="flex flex-wrap gap-2">
                 {project.topics.map((topic) => (
                   <Link
                     key={topic}
@@ -280,7 +286,7 @@ export default function ProjectDetail() {
                 <p className="mb-2 text-sm text-zinc-500 dark:text-zinc-400">
                   {t('project.alsoReplacedBy')}
                 </p>
-                <div className="flex flex-wrap gap-1.5">
+                <div className="flex flex-wrap gap-2">
                   {sameReplacement.map((p) => (
                     <Link key={p.id} to={`/${lang}/project/${p.slug}`}>
                       <Badge tone="rust">{p.name}</Badge>
@@ -293,10 +299,10 @@ export default function ProjectDetail() {
         </div>
       )}
 
-      <section className="mt-10">
+      <section className="mt-8">
         <SectionHeading title={t('project.activity')} />
         {series.length >= 2 ? (
-          <div className="rounded-xl border border-zinc-200 bg-white p-5 dark:border-zinc-800 dark:bg-zinc-900">
+          <div className="rounded-lg border border-zinc-200 bg-white p-4 dark:border-zinc-800 dark:bg-zinc-900">
             <Suspense fallback={<p className="text-sm text-zinc-500">{t('common.loading')}</p>}>
               <StarChart data={series} />
             </Suspense>
