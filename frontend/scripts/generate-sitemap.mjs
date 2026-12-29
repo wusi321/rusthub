@@ -13,7 +13,7 @@ import { fileURLToPath } from 'node:url';
 const frontendDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const siteUrl = (process.env.VITE_SITE_URL || 'https://wusi321.github.io/rusthub').replace(/\/$/, '');
 const langs = ['en', 'zh'];
-const staticPaths = ['', '/explore', '/trending', '/categories', '/compare', '/about'];
+const staticPaths = ['', '/explore', '/trending', '/categories', '/compare', '/contributors', '/about'];
 
 let slugs = [];
 try {

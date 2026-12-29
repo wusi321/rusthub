@@ -17,6 +17,7 @@ import Categories from './pages/Categories';
 import ProjectDetail from './pages/ProjectDetail';
 import Compare from './pages/Compare';
 import About from './pages/About';
+import Contributors from './pages/Contributors';
 import { EmptyState, PageContainer } from './components/ui';
 import { useSeo } from './lib/seo';
 
@@ -71,6 +72,7 @@ export default function App() {
         <Route path="project/:slug" element={<ProjectDetail />} />
         <Route path="compare" element={<Compare />} />
         <Route path="about" element={<About />} />
+        <Route path="contributors" element={<Contributors />} />
         <Route path="*" element={<NotFound />} />
       </Route>
       <Route path="*" element={<Navigate to="/en" replace />} />

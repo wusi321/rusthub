@@ -101,3 +101,23 @@ export interface HistorySnapshot {
 }
 
 export type Lang = 'en' | 'zh';
+
+export interface Contributor {
+  login: string;
+  name: string;
+  avatar_url: string;
+  profile_url: string;
+  role: LocalizedText;
+  contributions: LocalizedText[];
+  joined: string; // YYYY-MM-DD
+}
+
+export interface Acknowledgement {
+  name: string;
+  note: LocalizedText;
+}
+
+export interface ContributorsData {
+  contributors: Contributor[];
+  acknowledgements: Acknowledgement[];
+}

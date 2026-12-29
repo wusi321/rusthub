@@ -36,10 +36,14 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
     }
   }, [theme]);
 
-  const toggle = useCallback(
-    () => setTheme((t) => (t === 'dark' ? 'light' : 'dark')),
-    [],
-  );
+  const toggle = useCallback(() => {
+    // Brief scoped colour transition for the switch moment only; removed
+    // right after so it can't interfere with other animations.
+    const root = document.documentElement;
+    root.classList.add('theme-fade');
+    window.setTimeout(() => root.classList.remove('theme-fade'), 350);
+    setTheme((t) => (t === 'dark' ? 'light' : 'dark'));
+  }, []);
 
   return (
     <ThemeContext.Provider value={{ theme, toggle }}>

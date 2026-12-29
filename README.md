@@ -135,6 +135,18 @@ is used automatically — no extra secret needed.
   and the human review workflow.
 - Full original spec: [docs/DEVELOPMENT_PROMPT.md](docs/DEVELOPMENT_PROMPT.md).
 
+## Contributors / 贡献者
+
+<a href="https://github.com/wusi321"><img src="https://github.com/wusi321.png" width="56" height="56" alt="wusi321" /></a>
+
+- **wusi321** — Creator & Maintainer
+
+Full list, roles and how to join: the site's Contributors page
+(`/en/contributors`, `/zh/contributors`), backed by
+[`data/published/contributors.json`](data/published/contributors.json).
+AI assistance is credited there under Acknowledgements, separately from
+human contributors.
+
 ## Contributing / 贡献
 
 Suggest projects, fix manual fields, or improve collector/frontend — see

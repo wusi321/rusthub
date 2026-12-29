@@ -1,0 +1,34 @@
+{
+  "contributors": [
+    {
+      "login": "wusi321",
+      "name": "wusi321",
+      "avatar_url": "https://github.com/wusi321.png",
+      "profile_url": "https://github.com/wusi321",
+      "role": {
+        "en": "Creator & Maintainer",
+        "zh": "创建者与维护者"
+      },
+      "contributions": [
+        {
+          "en": "Project vision, repository and release management",
+          "zh": "项目方向、仓库与版本管理"
+        },
+        {
+          "en": "Seed project curation and review",
+          "zh": "种子项目策展与审核"
+        }
+      ],
+      "joined": "2026-12-29"
+    }
+  ],
+  "acknowledgements": [
+    {
+      "name": "wusi (Muse)",
+      "note": {
+        "en": "AI assistant that helped build the initial frontend, collector and this site's interface polish. Listed here for transparency — not a human contributor.",
+        "zh": "协助构建了首版前端、采集器与本次界面优化的 AI 助手。列在此处以示透明——并非真人贡献者。"
+      }
+    }
+  ]
+}

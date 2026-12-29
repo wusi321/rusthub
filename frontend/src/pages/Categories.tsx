@@ -7,6 +7,7 @@ import { categories, categoryIcon } from '../lib/categories';
 import { formatCompact, formatNumber } from '../lib/format';
 import { useSeo } from '../lib/seo';
 import { useLang } from '../components/ProjectCard';
+import { Reveal } from '../lib/motion';
 import { Badge, PageContainer } from '../components/ui';
 import type { Project } from '../types';
 
@@ -35,7 +36,7 @@ export default function Categories() {
       </div>
 
       <div className="grid gap-4 md:grid-cols-2">
-        {categories.map((cat) => {
+        {categories.map((cat, i) => {
           const Icon = categoryIcon(cat.id);
           const projects = byCategory.get(cat.id) ?? [];
           const count = siteStatistics.by_category[cat.id] ?? projects.length;
@@ -45,13 +46,11 @@ export default function Categories() {
           )[0];
           const description = cat.description[lang] || cat.description.en;
           return (
-            <article
-              key={cat.id}
-              className="flex flex-col rounded-xl border border-zinc-200 bg-white p-6 dark:border-zinc-800 dark:bg-zinc-900"
-            >
+            <Reveal key={cat.id} delay={(i % 2) * 80} className="h-full">
+            <article className="group flex h-full flex-col rounded-xl border border-zinc-200 bg-white p-6 transition duration-300 hover:-translate-y-1 hover:border-rust/50 hover:shadow-lg hover:shadow-rust/5 dark:border-zinc-800 dark:bg-zinc-900 dark:hover:border-rust/50">
               <div className="flex items-start justify-between gap-3">
                 <div className="flex items-center gap-3">
-                  <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-orange-50 text-rust dark:bg-orange-950/60">
+                  <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-orange-50 text-rust transition duration-300 group-hover:bg-rust group-hover:text-white dark:bg-orange-950/60">
                     <Icon className="h-6 w-6" aria-hidden />
                   </span>
                   <div>
@@ -129,6 +128,7 @@ export default function Categories() {
                 </div>
               </dl>
             </article>
+            </Reveal>
           );
         })}
       </div>

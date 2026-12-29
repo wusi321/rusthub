@@ -22,7 +22,7 @@ export default function ProjectCard({
   const { t } = useTranslation();
   const lang = useLang();
   return (
-    <article className="group flex flex-col rounded-xl border border-zinc-200 bg-white p-5 transition hover:border-rust/50 hover:shadow-sm dark:border-zinc-800 dark:bg-zinc-900 dark:hover:border-rust/50">
+    <article className="group flex h-full flex-col rounded-xl border border-zinc-200 bg-white p-5 transition duration-300 hover:-translate-y-1 hover:border-rust/60 hover:shadow-lg hover:shadow-rust/5 dark:border-zinc-800 dark:bg-zinc-900 dark:hover:border-rust/60">
       <div className="flex items-start justify-between gap-3">
         <div className="min-w-0">
           <h3 className="truncate font-semibold">
@@ -79,11 +79,11 @@ export default function ProjectCard({
       </div>
 
       <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-1 border-t border-zinc-100 pt-3 text-sm text-zinc-500 dark:border-zinc-800 dark:text-zinc-400">
-        <span className="inline-flex items-center gap-1" title={t('common.stars')}>
-          <Star className="h-4 w-4 text-rust" aria-hidden />
+        <span className="inline-flex items-center gap-1 font-mono tabular-nums" title={t('common.stars')}>
+          <Star className="h-4 w-4 text-rust transition-transform duration-300 group-hover:scale-125" aria-hidden />
           {formatCompact(project.stars)}
         </span>
-        <span className="inline-flex items-center gap-1" title={t('common.forks')}>
+        <span className="inline-flex items-center gap-1 font-mono tabular-nums" title={t('common.forks')}>
           <GitFork className="h-4 w-4" aria-hidden />
           {formatCompact(project.forks)}
         </span>

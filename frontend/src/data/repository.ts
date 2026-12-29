@@ -1,5 +1,6 @@
 import type {
   Category,
+  ContributorsData,
   HistorySnapshot,
   Project,
   Statistics,
@@ -26,6 +27,7 @@ export interface ProjectRepository {
   getCategories(): Promise<Category[]>;
   getStatistics(): Promise<Statistics>;
   getHistory(): Promise<HistorySnapshot[]>;
+  getContributors(): Promise<ContributorsData>;
 }
 
 const projectModules = import.meta.glob<Project[]>(
@@ -38,6 +40,10 @@ const categoryModules = import.meta.glob<Category[]>(
 );
 const statisticsModules = import.meta.glob<Statistics>(
   '../../../data/published/statistics.json',
+  { eager: true, import: 'default' },
+);
+const contributorModules = import.meta.glob<ContributorsData>(
+  '../../../data/published/contributors.json',
   { eager: true, import: 'default' },
 );
 const historyModules = import.meta.glob<HistorySnapshot>(
@@ -86,6 +92,11 @@ function computeStatistics(list: Project[]): Statistics {
 
 const statistics: Statistics = publishedStatistics ?? computeStatistics(projects);
 
+const contributorsData: ContributorsData = firstValue(contributorModules) ?? {
+  contributors: [],
+  acknowledgements: [],
+};
+
 export const repository: ProjectRepository = {
   async getAll() {
     return projects;
@@ -113,6 +124,9 @@ export const repository: ProjectRepository = {
   async getHistory() {
     return history;
   },
+  async getContributors() {
+    return contributorsData;
+  },
 };
 
 export function matchesQuery(p: Project, q: string): boolean {
@@ -139,3 +153,4 @@ export const allProjects = projects;
 export const allCategories = categories;
 export const siteStatistics = statistics;
 export const starHistory = history;
+export const siteContributors = contributorsData;

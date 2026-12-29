@@ -9,12 +9,19 @@ import {
   Star,
   TrendingUp,
 } from 'lucide-react';
-import { allProjects, siteStatistics, starHistory } from '../data/repository';
+import {
+  allProjects,
+  siteContributors,
+  siteStatistics,
+  starHistory,
+} from '../data/repository';
 import { categories, categoryIcon } from '../lib/categories';
 import { computeGrowth } from '../lib/trending';
-import { formatCompact, formatDate, formatNumber } from '../lib/format';
+import { formatDate, formatNumber } from '../lib/format';
 import { useSeo } from '../lib/seo';
 import ProjectCard, { useLang } from '../components/ProjectCard';
+import RadarHero from '../components/RadarHero';
+import { CountUp, Reveal } from '../lib/motion';
 import { EmptyState, PageContainer, SectionHeading } from '../components/ui';
 
 export default function Home() {
@@ -69,7 +76,9 @@ export default function Home() {
 
   return (
     <PageContainer>
-      <section className="py-14 text-center sm:py-20">
+      <section className="relative overflow-hidden py-14 text-center sm:py-20">
+        <RadarHero />
+        <div className="relative">
         <h1 className="mx-auto max-w-3xl text-4xl font-bold tracking-tight sm:text-5xl">
           Discover the <span className="text-rust">Rust</span> Ecosystem.
         </h1>
@@ -96,26 +105,26 @@ export default function Home() {
           </div>
           <button
             type="submit"
-            className="shrink-0 rounded-xl bg-rust px-5 py-3 text-sm font-medium text-white transition hover:bg-rust-dark"
+            className="shrink-0 rounded-xl bg-rust px-5 py-3 text-sm font-medium text-white transition duration-300 hover:-translate-y-0.5 hover:bg-rust-dark hover:shadow-lg hover:shadow-rust/25 active:translate-y-0"
           >
             {t('home.search')}
           </button>
         </form>
+        </div>
       </section>
 
       <section aria-label={t('home.stats.totalProjects')}>
         <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
-          {statCards.map(({ icon: Icon, label, value }) => (
-            <div
-              key={label}
-              className="rounded-xl border border-zinc-200 bg-white p-5 dark:border-zinc-800 dark:bg-zinc-900"
-            >
-              <Icon className="h-5 w-5 text-rust" aria-hidden />
-              <p className="mt-3 text-2xl font-bold tracking-tight sm:text-3xl">
-                {formatCompact(value)}
-              </p>
-              <p className="mt-1 text-sm text-zinc-500 dark:text-zinc-400">{label}</p>
-            </div>
+          {statCards.map(({ icon: Icon, label, value }, i) => (
+            <Reveal key={label} delay={i * 80}>
+              <div className="h-full rounded-xl border border-zinc-200 bg-white p-5 transition duration-300 hover:-translate-y-1 hover:border-rust/50 hover:shadow-lg hover:shadow-rust/5 dark:border-zinc-800 dark:bg-zinc-900 dark:hover:border-rust/50">
+                <Icon className="h-5 w-5 text-rust" aria-hidden />
+                <p className="mt-3 font-mono text-2xl font-bold tracking-tight sm:text-3xl">
+                  <CountUp value={value} />
+                </p>
+                <p className="mt-1 text-sm text-zinc-500 dark:text-zinc-400">{label}</p>
+              </div>
+            </Reveal>
           ))}
         </div>
         {stats.generated_at && (
@@ -142,8 +151,10 @@ export default function Home() {
           <EmptyState message={t('common.empty')} />
         ) : (
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {trending.items.map(({ project, growth }) => (
-              <ProjectCard key={project.id} project={project} growth={growth} />
+            {trending.items.map(({ project, growth }, i) => (
+              <Reveal key={project.id} delay={(i % 3) * 80} className="h-full">
+                <ProjectCard project={project} growth={growth} />
+              </Reveal>
             ))}
           </div>
         )}
@@ -166,8 +177,10 @@ export default function Home() {
           <EmptyState message={t('common.empty')} />
         ) : (
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {recentlyAdded.map((project) => (
-              <ProjectCard key={project.id} project={project} />
+            {recentlyAdded.map((project, i) => (
+              <Reveal key={project.id} delay={(i % 3) * 80} className="h-full">
+                <ProjectCard project={project} />
+              </Reveal>
             ))}
           </div>
         )}
@@ -187,27 +200,76 @@ export default function Home() {
           }
         />
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
-          {categories.map((cat) => {
+          {categories.map((cat, i) => {
             const Icon = categoryIcon(cat.id);
             const count =
               stats.by_category[cat.id] ??
               allProjects.filter((p) => p.category.includes(cat.id)).length;
             return (
+              <Reveal key={cat.id} delay={(i % 5) * 60} className="h-full">
               <Link
-                key={cat.id}
                 to={`/${lang}/explore?category=${encodeURIComponent(cat.id)}`}
-                className="rounded-xl border border-zinc-200 bg-white p-5 transition hover:border-rust/50 hover:shadow-sm dark:border-zinc-800 dark:bg-zinc-900"
+                className="group block h-full rounded-xl border border-zinc-200 bg-white p-5 transition duration-300 hover:-translate-y-1 hover:border-rust/50 hover:shadow-lg hover:shadow-rust/5 dark:border-zinc-800 dark:bg-zinc-900 dark:hover:border-rust/50"
               >
-                <Icon className="h-6 w-6 text-rust" aria-hidden />
+                <Icon className="h-6 w-6 text-rust transition-transform duration-300 group-hover:scale-110" aria-hidden />
                 <p className="mt-3 font-semibold">{cat.name[lang] || cat.name.en}</p>
                 <p className="mt-1 text-sm text-zinc-500 dark:text-zinc-400">
                   {t('home.projectsCount', { count: formatNumber(count) })}
                 </p>
               </Link>
+              </Reveal>
             );
           })}
         </div>
       </section>
+      <Reveal className="mt-14">
+        <section className="rounded-2xl border border-zinc-200 bg-white px-6 py-10 text-center dark:border-zinc-800 dark:bg-zinc-900">
+          <h2 className="text-2xl font-bold tracking-tight">
+            {t('home.contributorsTitle')}
+          </h2>
+          <p className="mx-auto mt-2 max-w-2xl text-sm text-zinc-500 dark:text-zinc-400">
+            {t('home.contributorsSubtitle')}
+          </p>
+          <div className="mt-6 flex items-center justify-center">
+            {siteContributors.contributors.slice(0, 8).map((c) => (
+              <a
+                key={c.login}
+                href={c.profile_url}
+                target="_blank"
+                rel="noreferrer"
+                title={c.name}
+                className="-ml-2 first:ml-0 transition duration-300 hover:z-10 hover:-translate-y-1"
+              >
+                <img
+                  src={c.avatar_url}
+                  alt={c.name}
+                  loading="lazy"
+                  width={44}
+                  height={44}
+                  className="h-11 w-11 rounded-full border-2 border-white object-cover dark:border-zinc-900"
+                />
+              </a>
+            ))}
+          </div>
+          <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
+            <Link
+              to={`/${lang}/contributors`}
+              className="inline-flex items-center gap-1.5 rounded-xl bg-rust px-5 py-2.5 text-sm font-medium text-white transition duration-300 hover:-translate-y-0.5 hover:bg-rust-dark hover:shadow-lg hover:shadow-rust/25"
+            >
+              {t('home.contributorsCta')}
+              <ArrowRight className="h-4 w-4" aria-hidden />
+            </Link>
+            <a
+              href="https://github.com/wusi321/rusthub/blob/main/docs/CONTRIBUTING.md"
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-1.5 rounded-xl border border-zinc-300 px-5 py-2.5 text-sm font-medium transition duration-300 hover:-translate-y-0.5 hover:border-rust hover:text-rust dark:border-zinc-700"
+            >
+              {t('home.contributorsJoin')}
+            </a>
+          </div>
+        </section>
+      </Reveal>
     </PageContainer>
   );
 }

@@ -7,6 +7,7 @@ import { computeGrowth, type Growth, type PeriodDays } from '../lib/trending';
 import { formatCompact, formatDate, formatNumber, formatRelative } from '../lib/format';
 import { useSeo } from '../lib/seo';
 import ProjectCard, { useLang } from '../components/ProjectCard';
+import { Reveal } from '../lib/motion';
 import {
   AccumulatingNotice,
   EmptyState,
@@ -161,12 +162,14 @@ export default function Trending() {
         <section className="mt-14">
           <SectionHeading title={t('trending.fastestGrowing')} />
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {fastest.map((g) => (
+            {fastest.map((g, i) => (
+              <Reveal key={g.project.id} delay={(i % 3) * 70} className="h-full">
               <ProjectCard
                 key={g.project.id}
                 project={g.project}
                 growth={{ growth: g.growth, rate: g.rate }}
               />
+              </Reveal>
             ))}
           </div>
         </section>
@@ -178,8 +181,10 @@ export default function Trending() {
           <EmptyState message={t('trending.empty')} />
         ) : (
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {newProjects.map((p) => (
-              <ProjectCard key={p.id} project={p} />
+            {newProjects.map((p, i) => (
+              <Reveal key={p.id} delay={(i % 3) * 70} className="h-full">
+                <ProjectCard project={p} />
+              </Reveal>
             ))}
           </div>
         )}
@@ -191,8 +196,10 @@ export default function Trending() {
           <EmptyState message={t('trending.empty')} />
         ) : (
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {mostActive.map((p) => (
-              <ProjectCard key={p.id} project={p} />
+            {mostActive.map((p, i) => (
+              <Reveal key={p.id} delay={(i % 3) * 70} className="h-full">
+                <ProjectCard project={p} />
+              </Reveal>
             ))}
           </div>
         )}

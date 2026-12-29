@@ -8,6 +8,7 @@ import { growthByProjectId } from '../lib/trending';
 import { formatNumber } from '../lib/format';
 import { useSeo } from '../lib/seo';
 import ProjectCard, { useLang } from '../components/ProjectCard';
+import { Reveal } from '../lib/motion';
 import {
   AccumulatingNotice,
   EmptyState,
@@ -316,17 +317,18 @@ export default function Explore() {
             <EmptyState message={t('explore.empty')} />
           ) : (
             <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
-              {pageItems.map((project) => {
+              {pageItems.map((project, i) => {
                 const g =
                   (sort === 'trending' || sort === 'fastest-growing')
                     ? growth7?.get(project.id)
                     : undefined;
                 return (
-                  <ProjectCard
-                    key={project.id}
-                    project={project}
-                    growth={g ? { growth: g.growth, rate: g.rate } : undefined}
-                  />
+                  <Reveal key={project.id} delay={(i % 3) * 60} className="h-full">
+                    <ProjectCard
+                      project={project}
+                      growth={g ? { growth: g.growth, rate: g.rate } : undefined}
+                    />
+                  </Reveal>
                 );
               })}
             </div>
@@ -338,7 +340,7 @@ export default function Explore() {
                 type="button"
                 disabled={safePage <= 1}
                 onClick={() => update({ page: String(safePage - 1) })}
-                className="inline-flex items-center gap-1 rounded-lg border border-zinc-300 px-3 py-2 text-sm font-medium transition enabled:hover:border-rust disabled:opacity-40 dark:border-zinc-700"
+                className="inline-flex items-center gap-1 rounded-lg border border-zinc-300 px-3 py-2 text-sm font-medium transition duration-200 enabled:hover:border-rust enabled:hover:-translate-y-px disabled:opacity-40 dark:border-zinc-700"
               >
                 <ChevronLeft className="h-4 w-4" aria-hidden />
                 {t('explore.prev')}
@@ -350,7 +352,7 @@ export default function Explore() {
                 type="button"
                 disabled={safePage >= pages}
                 onClick={() => update({ page: String(safePage + 1) })}
-                className="inline-flex items-center gap-1 rounded-lg border border-zinc-300 px-3 py-2 text-sm font-medium transition enabled:hover:border-rust disabled:opacity-40 dark:border-zinc-700"
+                className="inline-flex items-center gap-1 rounded-lg border border-zinc-300 px-3 py-2 text-sm font-medium transition duration-200 enabled:hover:border-rust enabled:hover:-translate-y-px disabled:opacity-40 dark:border-zinc-700"
               >
                 {t('explore.next')}
                 <ChevronRight className="h-4 w-4" aria-hidden />
