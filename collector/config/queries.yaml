@@ -1,0 +1,29 @@
+# Discovery search queries (GitHub Search API syntax).
+# Hits are only *candidates*: they land in data/pending/candidates.json and
+# must be approved by a human before publishing. A search hit alone never
+# proves a project is a Rust rewrite/alternative.
+queries:
+  - query: "language:Rust stars:>200"
+    max_results: 100
+  - query: "language:Rust alternative stars:>50"
+    max_results: 50
+  - query: "language:Rust replacement stars:>50"
+    max_results: 50
+  - query: "language:Rust rewrite stars:>50"
+    max_results: 50
+  - query: "language:Rust reimplementation stars:>50"
+    max_results: 50
+  - query: "language:Rust port stars:>50"
+    max_results: 50
+  - query: "language:Rust topic:cli stars:>100"
+    max_results: 50
+  - query: "language:Rust topic:terminal stars:>100"
+    max_results: 50
+  - query: "language:Rust topic:database stars:>100"
+    max_results: 50
+  - query: "language:Rust topic:networking stars:>100"
+    max_results: 50
+  - query: "language:Rust topic:machine-learning stars:>100"
+    max_results: 50
+  - query: "language:Rust topic:embedded stars:>100"
+    max_results: 50

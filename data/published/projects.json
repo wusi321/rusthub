@@ -1,0 +1,2341 @@
+[
+  {
+    "id": "tauri",
+    "slug": "tauri",
+    "name": "tauri",
+    "full_name": "tauri-apps/tauri",
+    "description": "Build smaller, faster, and more secure desktop and mobile applications with a web frontend.",
+    "homepage": "https://tauri.app",
+    "github_url": "https://github.com/tauri-apps/tauri",
+    "language": "Rust",
+    "category": [
+      "desktop-gui",
+      "developer-tools"
+    ],
+    "subcategory": [
+      "app-framework"
+    ],
+    "project_type": "alternative",
+    "rust_usage": "rust-core",
+    "replaces": [
+      "electron"
+    ],
+    "stars": 114348,
+    "forks": 4354,
+    "open_issues": 1532,
+    "watchers": 620,
+    "license": "Apache-2.0",
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "topics": [
+      "app-framework",
+      "cross-platform",
+      "desktop",
+      "gui",
+      "high-performance",
+      "mobile",
+      "rust",
+      "web-frontend",
+      "webview"
+    ],
+    "created_at": "2019-07-13T09:09:37Z",
+    "pushed_at": "2026-12-28T15:10:22Z",
+    "updated_at": "2026-12-29T12:05:32Z",
+    "latest_release": {
+      "tag_name": "tauri-driver-v3.0.0-alpha.2",
+      "published_at": "2026-12-13T03:17:55Z",
+      "html_url": "https://github.com/tauri-apps/tauri/releases/tag/tauri-driver-v3.0.0-alpha.2"
+    },
+    "status": "active",
+    "verified": true,
+    "added_at": "2026-12-29",
+    "review_status": "approved",
+    "data_source": "github",
+    "last_fetched_at": "2026-12-29T12:09:06Z"
+  },
+  {
+    "id": "zed",
+    "slug": "zed",
+    "name": "zed",
+    "full_name": "zed-industries/zed",
+    "description": "Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
+    "homepage": "https://zed.dev",
+    "github_url": "https://github.com/zed-industries/zed",
+    "language": "Rust",
+    "category": [
+      "developer-tools",
+      "desktop-gui"
+    ],
+    "subcategory": [
+      "editor",
+      "ide"
+    ],
+    "project_type": "new",
+    "rust_usage": "rust-core",
+    "replaces": [],
+    "stars": 97805,
+    "forks": 12286,
+    "open_issues": 2885,
+    "watchers": 326,
+    "license": "NOASSERTION",
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "topics": [
+      "gpui",
+      "rust-lang",
+      "text-editor",
+      "zed"
+    ],
+    "created_at": "2021-02-20T03:01:06Z",
+    "pushed_at": "2026-12-29T02:43:49Z",
+    "updated_at": "2026-12-29T11:40:10Z",
+    "latest_release": {
+      "tag_name": "v1.33.0",
+      "published_at": "2026-12-16T17:49:42Z",
+      "html_url": "https://github.com/zed-industries/zed/releases/tag/v1.33.0"
+    },
+    "status": "active",
+    "verified": true,
+    "added_at": "2026-12-29",
+    "review_status": "approved",
+    "data_source": "github",
+    "last_fetched_at": "2026-12-29T12:09:06Z"
+  },
+  {
+    "id": "uv",
+    "slug": "uv",
+    "name": "uv",
+    "full_name": "astral-sh/uv",
+    "description": "An extremely fast Python package and project manager, written in Rust.",
+    "homepage": "https://docs.astral.sh/uv",
+    "github_url": "https://github.com/astral-sh/uv",
+    "language": "Rust",
+    "category": [
+      "developer-tools"
+    ],
+    "subcategory": [
+      "package-manager",
+      "python-tooling"
+    ],
+    "project_type": "alternative",
+    "rust_usage": "pure-rust",
+    "replaces": [
+      "pip",
+      "pip-tools",
+      "virtualenv"
+    ],
+    "stars": 94032,
+    "forks": 3985,
+    "open_issues": 3180,
+    "watchers": 276,
+    "license": "Apache-2.0",
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "topics": [
+      "packaging",
+      "python",
+      "resolver",
+      "uv"
+    ],
+    "created_at": "2023-10-02T20:24:11Z",
+    "pushed_at": "2026-12-24T18:38:23Z",
+    "updated_at": "2026-12-29T12:04:41Z",
+    "latest_release": {
+      "tag_name": "0.14.0",
+      "published_at": "2026-12-17T22:59:47Z",
+      "html_url": "https://github.com/astral-sh/uv/releases/tag/0.14.0"
+    },
+    "status": "active",
+    "verified": true,
+    "added_at": "2026-12-29",
+    "review_status": "approved",
+    "data_source": "github",
+    "last_fetched_at": "2026-12-29T12:09:06Z"
+  },
+  {
+    "id": "ripgrep",
+    "slug": "ripgrep",
+    "name": "ripgrep",
+    "full_name": "BurntSushi/ripgrep",
+    "description": "ripgrep recursively searches directories for a regex pattern while respecting your gitignore",
+    "homepage": null,
+    "github_url": "https://github.com/BurntSushi/ripgrep",
+    "language": "Rust",
+    "category": [
+      "terminal-cli",
+      "developer-tools"
+    ],
+    "subcategory": [
+      "search",
+      "text-processing"
+    ],
+    "project_type": "alternative",
+    "rust_usage": "pure-rust",
+    "replaces": [
+      "grep"
+    ],
+    "stars": 71375,
+    "forks": 3136,
+    "open_issues": 135,
+    "watchers": 373,
+    "license": "Unlicense",
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "topics": [
+      "cli",
+      "command-line",
+      "command-line-tool",
+      "gitignore",
+      "grep",
+      "recursively-search",
+      "regex",
+      "ripgrep",
+      "rust",
+      "search"
+    ],
+    "created_at": "2016-03-11T02:02:33Z",
+    "pushed_at": "2026-12-23T18:01:37Z",
+    "updated_at": "2026-12-29T12:06:11Z",
+    "latest_release": {
+      "tag_name": "16.0.0",
+      "published_at": "2026-11-22T22:59:48Z",
+      "html_url": "https://github.com/BurntSushi/ripgrep/releases/tag/16.0.0"
+    },
+    "status": "active",
+    "verified": true,
+    "added_at": "2026-12-29",
+    "review_status": "approved",
+    "data_source": "github",
+    "last_fetched_at": "2026-12-29T12:09:06Z"
+  },
+  {
+    "id": "alacritty",
+    "slug": "alacritty",
+    "name": "alacritty",
+    "full_name": "alacritty/alacritty",
+    "description": "A cross-platform, OpenGL terminal emulator.",
+    "homepage": "https://alacritty.org",
+    "github_url": "https://github.com/alacritty/alacritty",
+    "language": "Rust",
+    "category": [
+      "terminal-cli",
+      "desktop-gui"
+    ],
+    "subcategory": [
+      "terminal-emulator"
+    ],
+    "project_type": "new",
+    "rust_usage": "pure-rust",
+    "replaces": [],
+    "stars": 66745,
+    "forks": 3771,
+    "open_issues": 349,
+    "watchers": 504,
+    "license": "Apache-2.0",
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "topics": [
+      "bsd",
+      "gpu",
+      "linux",
+      "macos",
+      "opengl",
+      "rust",
+      "terminal",
+      "terminal-emulators",
+      "vte",
+      "windows"
+    ],
+    "created_at": "2016-02-18T05:02:30Z",
+    "pushed_at": "2026-12-20T22:00:23Z",
+    "updated_at": "2026-12-29T12:00:02Z",
+    "latest_release": {
+      "tag_name": "v0.17.0",
+      "published_at": "2026-04-06T19:24:18Z",
+      "html_url": "https://github.com/alacritty/alacritty/releases/tag/v0.17.0"
+    },
+    "status": "active",
+    "verified": true,
+    "added_at": "2026-12-29",
+    "review_status": "approved",
+    "data_source": "github",
+    "last_fetched_at": "2026-12-29T12:09:06Z"
+  },
+  {
+    "id": "bat",
+    "slug": "bat",
+    "name": "bat",
+    "full_name": "sharkdp/bat",
+    "description": "A cat(1) clone with wings.",
+    "homepage": null,
+    "github_url": "https://github.com/sharkdp/bat",
+    "language": "Rust",
+    "category": [
+      "terminal-cli"
+    ],
+    "subcategory": [
+      "text-processing"
+    ],
+    "project_type": "alternative",
+    "rust_usage": "pure-rust",
+    "replaces": [
+      "cat"
+    ],
+    "stars": 61968,
+    "forks": 2023,
+    "open_issues": 688,
+    "watchers": 325,
+    "license": "Apache-2.0",
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "topics": [
+      "cli",
+      "command-line",
+      "git",
+      "hacktoberfest",
+      "rust",
+      "syntax-highlighting",
+      "terminal",
+      "tool"
+    ],
+    "created_at": "2018-04-21T10:52:23Z",
+    "pushed_at": "2026-12-29T10:14:24Z",
+    "updated_at": "2026-12-29T11:45:31Z",
+    "latest_release": {
+      "tag_name": "v0.27.0",
+      "published_at": "2026-11-28T07:21:06Z",
+      "html_url": "https://github.com/sharkdp/bat/releases/tag/v0.27.0"
+    },
+    "status": "active",
+    "verified": true,
+    "added_at": "2026-12-29",
+    "review_status": "approved",
+    "data_source": "github",
+    "last_fetched_at": "2026-12-29T12:09:06Z"
+  },
+  {
+    "id": "starship",
+    "slug": "starship",
+    "name": "starship",
+    "full_name": "starship/starship",
+    "description": "☄🌌️  The minimal, blazing-fast, and infinitely customizable prompt for any shell!",
+    "homepage": "https://starship.rs",
+    "github_url": "https://github.com/starship/starship",
+    "language": "Rust",
+    "category": [
+      "terminal-cli"
+    ],
+    "subcategory": [
+      "shell"
+    ],
+    "project_type": "new",
+    "rust_usage": "pure-rust",
+    "replaces": [],
+    "stars": 61478,
+    "forks": 2832,
+    "open_issues": 1057,
+    "watchers": 265,
+    "license": "ISC",
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "topics": [
+      "bash",
+      "fish",
+      "fish-prompt",
+      "fish-theme",
+      "oh-my-zsh",
+      "powershell",
+      "rust",
+      "shell-prompt",
+      "starship",
+      "zsh",
+      "zsh-prompt",
+      "zsh-theme"
+    ],
+    "created_at": "2019-04-02T03:23:12Z",
+    "pushed_at": "2026-12-29T00:17:01Z",
+    "updated_at": "2026-12-29T11:42:08Z",
+    "latest_release": {
+      "tag_name": "v1.28.1",
+      "published_at": "2026-12-19T17:42:17Z",
+      "html_url": "https://github.com/starship/starship/releases/tag/v1.28.1"
+    },
+    "status": "active",
+    "verified": true,
+    "added_at": "2026-12-29",
+    "review_status": "approved",
+    "data_source": "github",
+    "last_fetched_at": "2026-12-29T12:09:06Z"
+  },
+  {
+    "id": "meilisearch",
+    "slug": "meilisearch",
+    "name": "meilisearch",
+    "full_name": "meilisearch/meilisearch",
+    "description": "A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications.",
+    "homepage": "https://www.meilisearch.com",
+    "github_url": "https://github.com/meilisearch/meilisearch",
+    "language": "Rust",
+    "category": [
+      "database-storage"
+    ],
+    "subcategory": [
+      "search-engine"
+    ],
+    "project_type": "alternative",
+    "rust_usage": "pure-rust",
+    "replaces": [
+      "elasticsearch"
+    ],
+    "stars": 60366,
+    "forks": 2829,
+    "open_issues": 325,
+    "watchers": 291,
+    "license": "NOASSERTION",
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "topics": [
+      "ai",
+      "api",
+      "app-search",
+      "database",
+      "enterprise-search",
+      "faceting",
+      "full-text-search",
+      "fuzzy-search",
+      "geosearch",
+      "hybrid-search",
+      "instantsearch",
+      "search",
+      "search-as-you-type",
+      "search-engine",
+      "semantic-search",
+      "site-search",
+      "typo-tolerance",
+      "vector-database",
+      "vector-search",
+      "vectors"
+    ],
+    "created_at": "2018-04-23T11:45:28Z",
+    "pushed_at": "2026-12-29T08:27:44Z",
+    "updated_at": "2026-12-29T11:39:30Z",
+    "latest_release": {
+      "tag_name": "v1.60.2",
+      "published_at": "2026-12-17T13:57:52Z",
+      "html_url": "https://github.com/meilisearch/meilisearch/releases/tag/v1.60.2"
+    },
+    "status": "active",
+    "verified": true,
+    "added_at": "2026-12-29",
+    "review_status": "approved",
+    "data_source": "github",
+    "last_fetched_at": "2026-12-29T12:09:06Z"
+  },
+  {
+    "id": "ruff",
+    "slug": "ruff",
+    "name": "ruff",
+    "full_name": "astral-sh/ruff",
+    "description": "An extremely fast Python linter and code formatter, written in Rust.",
+    "homepage": "https://docs.astral.sh/ruff",
+    "github_url": "https://github.com/astral-sh/ruff",
+    "language": "Rust",
+    "category": [
+      "developer-tools"
+    ],
+    "subcategory": [
+      "linter",
+      "formatter",
+      "python-tooling"
+    ],
+    "project_type": "alternative",
+    "rust_usage": "pure-rust",
+    "replaces": [
+      "flake8",
+      "black",
+      "isort"
+    ],
+    "stars": 52300,
+    "forks": 2885,
+    "open_issues": 2391,
+    "watchers": 241,
+    "license": "MIT",
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "topics": [
+      "linter",
+      "pep8",
+      "python",
+      "python3",
+      "ruff",
+      "rust",
+      "rustpython",
+      "static-analysis",
+      "static-code-analysis",
+      "style-guide",
+      "styleguide"
+    ],
+    "created_at": "2022-08-09T17:17:44Z",
+    "pushed_at": "2026-12-27T17:51:58Z",
+    "updated_at": "2026-12-29T12:02:27Z",
+    "latest_release": {
+      "tag_name": "0.17.8",
+      "published_at": "2026-12-17T17:08:56Z",
+      "html_url": "https://github.com/astral-sh/ruff/releases/tag/0.17.8"
+    },
+    "status": "active",
+    "verified": true,
+    "added_at": "2026-12-29",
+    "review_status": "approved",
+    "data_source": "github",
+    "last_fetched_at": "2026-12-29T12:09:06Z"
+  },
+  {
+    "id": "helix",
+    "slug": "helix",
+    "name": "helix",
+    "full_name": "helix-editor/helix",
+    "description": "A post-modern modal text editor.",
+    "homepage": "https://helix-editor.com",
+    "github_url": "https://github.com/helix-editor/helix",
+    "language": "Rust",
+    "category": [
+      "developer-tools",
+      "terminal-cli"
+    ],
+    "subcategory": [
+      "editor"
+    ],
+    "project_type": "alternative",
+    "rust_usage": "pure-rust",
+    "replaces": [
+      "vim",
+      "neovim"
+    ],
+    "stars": 47488,
+    "forks": 4041,
+    "open_issues": 1855,
+    "watchers": 231,
+    "license": "MPL-2.0",
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "topics": [
+      "kakoune",
+      "rust",
+      "text-editor",
+      "vim"
+    ],
+    "created_at": "2020-06-01T04:26:56Z",
+    "pushed_at": "2026-11-30T06:30:31Z",
+    "updated_at": "2026-12-29T11:01:08Z",
+    "latest_release": {
+      "tag_name": "25.07.1",
+      "published_at": "2025-07-18T15:13:19Z",
+      "html_url": "https://github.com/helix-editor/helix/releases/tag/25.07.1"
+    },
+    "status": "active",
+    "verified": true,
+    "added_at": "2026-12-29",
+    "review_status": "approved",
+    "data_source": "github",
+    "last_fetched_at": "2026-12-29T12:09:06Z"
+  },
+  {
+    "id": "fd",
+    "slug": "fd",
+    "name": "fd",
+    "full_name": "sharkdp/fd",
+    "description": "A simple, fast and user-friendly alternative to 'find'",
+    "homepage": null,
+    "github_url": "https://github.com/sharkdp/fd",
+    "language": "Rust",
+    "category": [
+      "terminal-cli"
+    ],
+    "subcategory": [
+      "file-management",
+      "search"
+    ],
+    "project_type": "alternative",
+    "rust_usage": "pure-rust",
+    "replaces": [
+      "find"
+    ],
+    "stars": 45678,
+    "forks": 1333,
+    "open_issues": 201,
+    "watchers": 208,
+    "license": "Apache-2.0",
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "topics": [
+      "cli",
+      "command-line",
+      "filesystem",
+      "hacktoberfest",
+      "regex",
+      "rust",
+      "search",
+      "terminal",
+      "tool"
+    ],
+    "created_at": "2017-05-09T21:27:10Z",
+    "pushed_at": "2026-12-29T08:04:01Z",
+    "updated_at": "2026-12-29T11:59:15Z",
+    "latest_release": {
+      "tag_name": "v10.5.2",
+      "published_at": "2026-11-07T07:23:35Z",
+      "html_url": "https://github.com/sharkdp/fd/releases/tag/v10.5.2"
+    },
+    "status": "active",
+    "verified": true,
+    "added_at": "2026-12-29",
+    "review_status": "approved",
+    "data_source": "github",
+    "last_fetched_at": "2026-12-29T12:09:06Z"
+  },
+  {
+    "id": "nushell",
+    "slug": "nushell",
+    "name": "nushell",
+    "full_name": "nushell/nushell",
+    "description": "A new type of shell",
+    "homepage": "https://www.nushell.sh/",
+    "github_url": "https://github.com/nushell/nushell",
+    "language": "Rust",
+    "category": [
+      "terminal-cli"
+    ],
+    "subcategory": [
+      "shell"
+    ],
+    "project_type": "alternative",
+    "rust_usage": "pure-rust",
+    "replaces": [
+      "bash",
+      "zsh"
+    ],
+    "stars": 41476,
+    "forks": 2427,
+    "open_issues": 560,
+    "watchers": 206,
+    "license": "MIT",
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "topics": [
+      "nushell",
+      "rust",
+      "shell"
+    ],
+    "created_at": "2019-05-10T16:59:42Z",
+    "pushed_at": "2026-12-29T02:45:05Z",
+    "updated_at": "2026-12-29T11:40:06Z",
+    "latest_release": {
+      "tag_name": "0.118.0",
+      "published_at": "2026-12-19T23:36:30Z",
+      "html_url": "https://github.com/nushell/nushell/releases/tag/0.118.0"
+    },
+    "status": "active",
+    "verified": true,
+    "added_at": "2026-12-29",
+    "review_status": "approved",
+    "data_source": "github",
+    "last_fetched_at": "2026-12-29T12:09:06Z"
+  },
+  {
+    "id": "zoxide",
+    "slug": "zoxide",
+    "name": "zoxide",
+    "full_name": "ajeetdsouza/zoxide",
+    "description": "A smarter cd command. Supports all major shells.",
+    "homepage": "https://crates.io/crates/zoxide",
+    "github_url": "https://github.com/ajeetdsouza/zoxide",
+    "language": "Rust",
+    "category": [
+      "terminal-cli"
+    ],
+    "subcategory": [
+      "shell",
+      "file-management"
+    ],
+    "project_type": "alternative",
+    "rust_usage": "pure-rust",
+    "replaces": [
+      "cd"
+    ],
+    "stars": 41343,
+    "forks": 1091,
+    "open_issues": 185,
+    "watchers": 128,
+    "license": "MIT",
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "topics": [
+      "autojump",
+      "bash",
+      "cli",
+      "command-line",
+      "command-line-tool",
+      "elvish",
+      "fasd",
+      "fish",
+      "fish-shell",
+      "fzf",
+      "hacktoberfest",
+      "jump",
+      "nushell",
+      "powershell",
+      "rust",
+      "shell",
+      "xonsh",
+      "xontrib",
+      "z",
+      "zsh"
+    ],
+    "created_at": "2020-03-05T13:11:40Z",
+    "pushed_at": "2026-12-03T10:33:45Z",
+    "updated_at": "2026-12-29T10:57:13Z",
+    "latest_release": {
+      "tag_name": "v0.11.0",
+      "published_at": "2026-12-03T10:33:45Z",
+      "html_url": "https://github.com/ajeetdsouza/zoxide/releases/tag/v0.11.0"
+    },
+    "status": "active",
+    "verified": true,
+    "added_at": "2026-12-29",
+    "review_status": "approved",
+    "data_source": "github",
+    "last_fetched_at": "2026-12-29T12:09:06Z"
+  },
+  {
+    "id": "polars",
+    "slug": "polars",
+    "name": "polars",
+    "full_name": "pola-rs/polars",
+    "description": "Extremely fast Query Engine for DataFrames, written in Rust",
+    "homepage": "https://docs.polars.io",
+    "github_url": "https://github.com/pola-rs/polars",
+    "language": "Rust",
+    "category": [
+      "ai-ml",
+      "database-storage"
+    ],
+    "subcategory": [
+      "dataframe",
+      "data-processing"
+    ],
+    "project_type": "alternative",
+    "rust_usage": "rust-core",
+    "replaces": [
+      "pandas"
+    ],
+    "stars": 40945,
+    "forks": 3362,
+    "open_issues": 3070,
+    "watchers": 218,
+    "license": "MIT",
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "topics": [
+      "arrow",
+      "dataframe",
+      "dataframe-library",
+      "dataframes",
+      "out-of-core",
+      "polars",
+      "python",
+      "rust"
+    ],
+    "created_at": "2020-05-13T19:45:33Z",
+    "pushed_at": "2026-12-29T11:04:18Z",
+    "updated_at": "2026-12-29T12:00:24Z",
+    "latest_release": {
+      "tag_name": "py-2.2.0",
+      "published_at": "2026-11-24T18:19:22Z",
+      "html_url": "https://github.com/pola-rs/polars/releases/tag/py-2.2.0"
+    },
+    "status": "active",
+    "verified": true,
+    "added_at": "2026-12-29",
+    "review_status": "approved",
+    "data_source": "github",
+    "last_fetched_at": "2026-12-29T12:09:06Z"
+  },
+  {
+    "id": "dioxus",
+    "slug": "dioxus",
+    "name": "dioxus",
+    "full_name": "DioxusLabs/dioxus",
+    "description": "Fullstack app framework for web, desktop, and mobile.",
+    "homepage": "https://dioxuslabs.com",
+    "github_url": "https://github.com/DioxusLabs/dioxus",
+    "language": "Rust",
+    "category": [
+      "desktop-gui",
+      "web-backend"
+    ],
+    "subcategory": [
+      "ui-framework"
+    ],
+    "project_type": "new",
+    "rust_usage": "pure-rust",
+    "replaces": [],
+    "stars": 40285,
+    "forks": 2048,
+    "open_issues": 1044,
+    "watchers": 204,
+    "license": "Apache-2.0",
+    "platforms": [
+      "linux",
+      "windows",
+      "macos",
+      "web"
+    ],
+    "topics": [
+      "android",
+      "css",
+      "desktop",
+      "html",
+      "ios",
+      "native",
+      "react",
+      "rust",
+      "ssr",
+      "ui",
+      "virtualdom",
+      "wasm",
+      "web"
+    ],
+    "created_at": "2021-01-15T01:57:26Z",
+    "pushed_at": "2026-12-22T12:53:55Z",
+    "updated_at": "2026-12-29T09:23:49Z",
+    "latest_release": {
+      "tag_name": "v0.7.12",
+      "published_at": "2026-12-10T13:58:01Z",
+      "html_url": "https://github.com/DioxusLabs/dioxus/releases/tag/v0.7.12"
+    },
+    "status": "active",
+    "verified": true,
+    "added_at": "2026-12-29",
+    "review_status": "approved",
+    "data_source": "github",
+    "last_fetched_at": "2026-12-29T12:09:06Z"
+  },
+  {
+    "id": "firecracker",
+    "slug": "firecracker",
+    "name": "firecracker",
+    "full_name": "firecracker-microvm/firecracker",
+    "description": "Secure and fast microVMs for serverless computing.",
+    "homepage": "http://firecracker-microvm.io",
+    "github_url": "https://github.com/firecracker-microvm/firecracker",
+    "language": "Rust",
+    "category": [
+      "system-os"
+    ],
+    "subcategory": [
+      "virtualization"
+    ],
+    "project_type": "new",
+    "rust_usage": "pure-rust",
+    "replaces": [],
+    "stars": 38785,
+    "forks": 2843,
+    "open_issues": 196,
+    "watchers": 355,
+    "license": "Apache-2.0",
+    "platforms": [
+      "linux"
+    ],
+    "topics": [
+      "containers",
+      "minimalist",
+      "open-source",
+      "oversubscription",
+      "rust",
+      "sandbox",
+      "serverless",
+      "virtual-machine",
+      "virtualization"
+    ],
+    "created_at": "2017-10-19T06:18:47Z",
+    "pushed_at": "2026-12-28T16:54:15Z",
+    "updated_at": "2026-12-29T11:06:48Z",
+    "latest_release": {
+      "tag_name": "v1.19.0",
+      "published_at": "2026-12-17T16:41:08Z",
+      "html_url": "https://github.com/firecracker-microvm/firecracker/releases/tag/v1.19.0"
+    },
+    "status": "active",
+    "verified": true,
+    "added_at": "2026-12-29",
+    "review_status": "approved",
+    "data_source": "github",
+    "last_fetched_at": "2026-12-29T12:09:06Z"
+  },
+  {
+    "id": "just",
+    "slug": "just",
+    "name": "just",
+    "full_name": "casey/just",
+    "description": "🤖 Just a command runner",
+    "homepage": "https://just.systems",
+    "github_url": "https://github.com/casey/just",
+    "language": "Rust",
+    "category": [
+      "developer-tools"
+    ],
+    "subcategory": [
+      "task-runner",
+      "build-tool"
+    ],
+    "project_type": "alternative",
+    "rust_usage": "pure-rust",
+    "replaces": [
+      "make"
+    ],
+    "stars": 37247,
+    "forks": 911,
+    "open_issues": 167,
+    "watchers": 103,
+    "license": "CC0-1.0",
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "topics": [],
+    "created_at": "2016-06-17T06:08:08Z",
+    "pushed_at": "2026-12-29T03:25:00Z",
+    "updated_at": "2026-12-29T06:34:40Z",
+    "latest_release": {
+      "tag_name": "1.60.0",
+      "published_at": "2026-12-20T03:39:28Z",
+      "html_url": "https://github.com/casey/just/releases/tag/1.60.0"
+    },
+    "status": "active",
+    "verified": true,
+    "added_at": "2026-12-29",
+    "review_status": "approved",
+    "data_source": "github",
+    "last_fetched_at": "2026-12-29T12:09:06Z"
+  },
+  {
+    "id": "qdrant",
+    "slug": "qdrant",
+    "name": "qdrant",
+    "full_name": "qdrant/qdrant",
+    "description": "Qdrant - High-performance, massive-scale Vector Database and Vector Search Engine for the next generation of AI. Also available in the cloud https://cloud.qdrant.io/",
+    "homepage": "https://qdrant.tech",
+    "github_url": "https://github.com/qdrant/qdrant",
+    "language": "Rust",
+    "category": [
+      "ai-ml",
+      "database-storage"
+    ],
+    "subcategory": [
+      "vector-database"
+    ],
+    "project_type": "new",
+    "rust_usage": "pure-rust",
+    "replaces": [],
+    "stars": 36226,
+    "forks": 2990,
+    "open_issues": 999,
+    "watchers": 167,
+    "license": "Apache-2.0",
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "topics": [
+      "ai-search",
+      "ai-search-engine",
+      "embeddings-similarity",
+      "hnsw",
+      "hybrid-search",
+      "image-search",
+      "knn-algorithm",
+      "machine-learning",
+      "mlops",
+      "nearest-neighbor-search",
+      "neural-network",
+      "neural-search",
+      "recommender-system",
+      "search",
+      "search-engine",
+      "search-engines",
+      "similarity-search",
+      "vector-database",
+      "vector-search",
+      "vector-search-engine"
+    ],
+    "created_at": "2020-05-30T21:37:01Z",
+    "pushed_at": "2026-12-29T08:37:11Z",
+    "updated_at": "2026-12-29T11:36:12Z",
+    "latest_release": {
+      "tag_name": "v1.21.0",
+      "published_at": "2026-12-21T17:30:50Z",
+      "html_url": "https://github.com/qdrant/qdrant/releases/tag/v1.21.0"
+    },
+    "status": "active",
+    "verified": true,
+    "added_at": "2026-12-29",
+    "review_status": "approved",
+    "data_source": "github",
+    "last_fetched_at": "2026-12-29T12:09:06Z"
+  },
+  {
+    "id": "tokio",
+    "slug": "tokio",
+    "name": "tokio",
+    "full_name": "tokio-rs/tokio",
+    "description": "A runtime for writing reliable asynchronous applications with Rust. Provides I/O, networking, scheduling, timers, ...",
+    "homepage": "https://tokio.rs",
+    "github_url": "https://github.com/tokio-rs/tokio",
+    "language": "Rust",
+    "category": [
+      "developer-tools",
+      "networking"
+    ],
+    "subcategory": [
+      "async-runtime"
+    ],
+    "project_type": "new",
+    "rust_usage": "pure-rust",
+    "replaces": [],
+    "stars": 34296,
+    "forks": 3571,
+    "open_issues": 489,
+    "watchers": 381,
+    "license": "MIT",
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "topics": [
+      "asynchronous",
+      "networking",
+      "rust"
+    ],
+    "created_at": "2016-09-09T22:31:36Z",
+    "pushed_at": "2026-12-29T00:16:29Z",
+    "updated_at": "2026-12-29T11:12:03Z",
+    "latest_release": {
+      "tag_name": "tokio-1.55.1",
+      "published_at": "2026-12-27T19:17:39Z",
+      "html_url": "https://github.com/tokio-rs/tokio/releases/tag/tokio-1.55.1"
+    },
+    "status": "active",
+    "verified": true,
+    "added_at": "2026-12-29",
+    "review_status": "approved",
+    "data_source": "github",
+    "last_fetched_at": "2026-12-29T12:09:06Z"
+  },
+  {
+    "id": "swc",
+    "slug": "swc",
+    "name": "swc",
+    "full_name": "swc-project/swc",
+    "description": "Rust-based platform for the Web",
+    "homepage": "https://swc.rs",
+    "github_url": "https://github.com/swc-project/swc",
+    "language": "Rust",
+    "category": [
+      "developer-tools"
+    ],
+    "subcategory": [
+      "javascript-tooling",
+      "compiler"
+    ],
+    "project_type": "alternative",
+    "rust_usage": "pure-rust",
+    "replaces": [
+      "babel"
+    ],
+    "stars": 34241,
+    "forks": 1533,
+    "open_issues": 372,
+    "watchers": 158,
+    "license": "Apache-2.0",
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "topics": [
+      "babel",
+      "compiler",
+      "ecmascript",
+      "ecmascript-parser",
+      "javascript",
+      "parser",
+      "rust",
+      "swc",
+      "typescript",
+      "typescript-compiler",
+      "typescript-parser"
+    ],
+    "created_at": "2017-12-22T11:40:14Z",
+    "pushed_at": "2026-12-29T07:10:17Z",
+    "updated_at": "2026-12-29T08:28:01Z",
+    "latest_release": {
+      "tag_name": "v1.16.32",
+      "published_at": "2026-12-20T12:53:15Z",
+      "html_url": "https://github.com/swc-project/swc/releases/tag/v1.16.32"
+    },
+    "status": "active",
+    "verified": true,
+    "added_at": "2026-12-29",
+    "review_status": "approved",
+    "data_source": "github",
+    "last_fetched_at": "2026-12-29T12:09:06Z"
+  },
+  {
+    "id": "surrealdb",
+    "slug": "surrealdb",
+    "name": "surrealdb",
+    "full_name": "surrealdb/surrealdb",
+    "description": "A scalable, distributed, collaborative, document-graph database, for the realtime web",
+    "homepage": "https://surrealdb.com",
+    "github_url": "https://github.com/surrealdb/surrealdb",
+    "language": "Rust",
+    "category": [
+      "database-storage"
+    ],
+    "subcategory": [
+      "database"
+    ],
+    "project_type": "new",
+    "rust_usage": "pure-rust",
+    "replaces": [],
+    "stars": 33491,
+    "forks": 1431,
+    "open_issues": 493,
+    "watchers": 221,
+    "license": "NOASSERTION",
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "topics": [
+      "backend-as-a-service",
+      "cloud-database",
+      "database",
+      "database-as-a-service",
+      "developer-tools",
+      "devtools",
+      "distributed",
+      "distributed-database",
+      "document-database",
+      "graph-database",
+      "iot-database",
+      "nosql",
+      "realtime-database",
+      "serverless",
+      "sql",
+      "surreal",
+      "surrealdb",
+      "web"
+    ],
+    "created_at": "2021-12-09T15:03:29Z",
+    "pushed_at": "2026-12-06T00:34:26Z",
+    "updated_at": "2026-12-29T01:58:47Z",
+    "latest_release": {
+      "tag_name": "v4.0.2",
+      "published_at": "2026-12-04T11:01:47Z",
+      "html_url": "https://github.com/surrealdb/surrealdb/releases/tag/v4.0.2"
+    },
+    "status": "active",
+    "verified": true,
+    "added_at": "2026-12-29",
+    "review_status": "approved",
+    "data_source": "github",
+    "last_fetched_at": "2026-12-29T12:09:06Z"
+  },
+  {
+    "id": "delta",
+    "slug": "delta",
+    "name": "delta",
+    "full_name": "dandavison/delta",
+    "description": "An interface for git, diff, blame, grep/ripgrep, and local code review",
+    "homepage": "https://dandavison.github.io/delta/",
+    "github_url": "https://github.com/dandavison/delta",
+    "language": "Rust",
+    "category": [
+      "terminal-cli",
+      "developer-tools"
+    ],
+    "subcategory": [
+      "version-control",
+      "text-processing"
+    ],
+    "project_type": "alternative",
+    "rust_usage": "pure-rust",
+    "replaces": [
+      "diff"
+    ],
+    "stars": 33191,
+    "forks": 727,
+    "open_issues": 441,
+    "watchers": 178,
+    "license": "MIT",
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "topics": [
+      "color-themes",
+      "delta",
+      "diff",
+      "git",
+      "git-delta",
+      "pager",
+      "rust",
+      "syntax-highlighter",
+      "tui"
+    ],
+    "created_at": "2019-06-24T15:00:13Z",
+    "pushed_at": "2026-12-29T10:16:10Z",
+    "updated_at": "2026-12-29T11:13:35Z",
+    "latest_release": {
+      "tag_name": "0.25.0",
+      "published_at": "2026-12-18T15:15:22Z",
+      "html_url": "https://github.com/dandavison/delta/releases/tag/0.25.0"
+    },
+    "status": "active",
+    "verified": true,
+    "added_at": "2026-12-29",
+    "review_status": "approved",
+    "data_source": "github",
+    "last_fetched_at": "2026-12-29T12:09:06Z"
+  },
+  {
+    "id": "wezterm",
+    "slug": "wezterm",
+    "name": "wezterm",
+    "full_name": "wezterm/wezterm",
+    "description": "A GPU-accelerated cross-platform terminal emulator and multiplexer written by @wez and implemented in Rust",
+    "homepage": "https://wezterm.org/",
+    "github_url": "https://github.com/wezterm/wezterm",
+    "language": "Rust",
+    "category": [
+      "terminal-cli",
+      "desktop-gui"
+    ],
+    "subcategory": [
+      "terminal-emulator"
+    ],
+    "project_type": "new",
+    "rust_usage": "rust-core",
+    "replaces": [],
+    "stars": 30149,
+    "forks": 2062,
+    "open_issues": 2084,
+    "watchers": 169,
+    "license": "NOASSERTION",
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "topics": [
+      "rust",
+      "serial",
+      "serial-port",
+      "terminal",
+      "terminal-emulator",
+      "terminal-emulators"
+    ],
+    "created_at": "2018-02-07T05:35:46Z",
+    "pushed_at": "2026-12-28T05:11:57Z",
+    "updated_at": "2026-12-29T11:30:16Z",
+    "latest_release": {
+      "tag_name": "20240203-110809-5046fc22",
+      "published_at": "2024-02-03T18:32:26Z",
+      "html_url": "https://github.com/wezterm/wezterm/releases/tag/20240203-110809-5046fc22"
+    },
+    "status": "active",
+    "verified": true,
+    "added_at": "2026-12-29",
+    "review_status": "approved",
+    "data_source": "github",
+    "last_fetched_at": "2026-12-29T12:09:06Z"
+  },
+  {
+    "id": "hyperfine",
+    "slug": "hyperfine",
+    "name": "hyperfine",
+    "full_name": "sharkdp/hyperfine",
+    "description": "A command-line benchmarking tool",
+    "homepage": null,
+    "github_url": "https://github.com/sharkdp/hyperfine",
+    "language": "Rust",
+    "category": [
+      "developer-tools",
+      "terminal-cli"
+    ],
+    "subcategory": [
+      "benchmarking"
+    ],
+    "project_type": "alternative",
+    "rust_usage": "pure-rust",
+    "replaces": [
+      "time"
+    ],
+    "stars": 29573,
+    "forks": 610,
+    "open_issues": 115,
+    "watchers": 103,
+    "license": "Apache-2.0",
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "topics": [
+      "benchmark",
+      "cli",
+      "command-line",
+      "rust",
+      "terminal",
+      "tool"
+    ],
+    "created_at": "2018-01-13T15:49:54Z",
+    "pushed_at": "2026-11-01T03:02:36Z",
+    "updated_at": "2026-12-29T11:03:55Z",
+    "latest_release": {
+      "tag_name": "v2.0.0",
+      "published_at": "2026-10-07T21:13:36Z",
+      "html_url": "https://github.com/sharkdp/hyperfine/releases/tag/v2.0.0"
+    },
+    "status": "active",
+    "verified": true,
+    "added_at": "2026-12-29",
+    "review_status": "approved",
+    "data_source": "github",
+    "last_fetched_at": "2026-12-29T12:09:06Z"
+  },
+  {
+    "id": "axum",
+    "slug": "axum",
+    "name": "axum",
+    "full_name": "tokio-rs/axum",
+    "description": "HTTP routing and request-handling library for Rust that focuses on ergonomics and modularity",
+    "homepage": null,
+    "github_url": "https://github.com/tokio-rs/axum",
+    "language": "Rust",
+    "category": [
+      "web-backend"
+    ],
+    "subcategory": [
+      "web-framework"
+    ],
+    "project_type": "new",
+    "rust_usage": "pure-rust",
+    "replaces": [],
+    "stars": 28372,
+    "forks": 1609,
+    "open_issues": 118,
+    "watchers": 143,
+    "license": "MIT",
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "topics": [
+      "http",
+      "routing",
+      "rust"
+    ],
+    "created_at": "2021-05-30T09:22:25Z",
+    "pushed_at": "2026-12-29T10:28:12Z",
+    "updated_at": "2026-12-29T11:24:24Z",
+    "latest_release": {
+      "tag_name": "axum-extra-v0.12.7",
+      "published_at": "2026-12-22T13:28:49Z",
+      "html_url": "https://github.com/tokio-rs/axum/releases/tag/axum-extra-v0.12.7"
+    },
+    "status": "active",
+    "verified": true,
+    "added_at": "2026-12-29",
+    "review_status": "approved",
+    "data_source": "github",
+    "last_fetched_at": "2026-12-29T12:09:06Z"
+  },
+  {
+    "id": "biome",
+    "slug": "biome",
+    "name": "biome",
+    "full_name": "biomejs/biome",
+    "description": "A toolchain for web projects, aimed to provide functionalities to maintain them. Biome offers formatter and linter, usable via CLI and LSP.",
+    "homepage": "https://biomejs.dev",
+    "github_url": "https://github.com/biomejs/biome",
+    "language": "Rust",
+    "category": [
+      "developer-tools",
+      "web-backend"
+    ],
+    "subcategory": [
+      "linter",
+      "formatter",
+      "javascript-tooling"
+    ],
+    "project_type": "alternative",
+    "rust_usage": "pure-rust",
+    "replaces": [
+      "eslint",
+      "prettier"
+    ],
+    "stars": 26610,
+    "forks": 1441,
+    "open_issues": 584,
+    "watchers": 135,
+    "license": "Apache-2.0",
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "topics": [
+      "css",
+      "formatter",
+      "javascript",
+      "json",
+      "jsx",
+      "linter",
+      "static-code-analysis",
+      "typescript",
+      "web"
+    ],
+    "created_at": "2023-07-27T20:30:22Z",
+    "pushed_at": "2026-12-29T11:52:07Z",
+    "updated_at": "2026-12-29T11:13:32Z",
+    "latest_release": {
+      "tag_name": "@biomejs/biome@2.6.12",
+      "published_at": "2026-12-22T20:09:05Z",
+      "html_url": "https://github.com/biomejs/biome/releases/tag/%40biomejs/biome%402.6.12"
+    },
+    "status": "active",
+    "verified": true,
+    "added_at": "2026-12-29",
+    "review_status": "approved",
+    "data_source": "github",
+    "last_fetched_at": "2026-12-29T12:09:06Z"
+  },
+  {
+    "id": "actix-web",
+    "slug": "actix-web",
+    "name": "actix-web",
+    "full_name": "actix/actix-web",
+    "description": "Actix Web is a powerful, pragmatic, and extremely fast web framework for Rust.",
+    "homepage": "https://actix.rs",
+    "github_url": "https://github.com/actix/actix-web",
+    "language": "Rust",
+    "category": [
+      "web-backend"
+    ],
+    "subcategory": [
+      "web-framework"
+    ],
+    "project_type": "new",
+    "rust_usage": "pure-rust",
+    "replaces": [],
+    "stars": 25101,
+    "forks": 1957,
+    "open_issues": 159,
+    "watchers": 291,
+    "license": "Apache-2.0",
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "topics": [
+      "actix",
+      "actix-web",
+      "async",
+      "rust",
+      "web",
+      "web-development",
+      "websockets"
+    ],
+    "created_at": "2017-09-30T15:30:02Z",
+    "pushed_at": "2026-12-29T11:58:21Z",
+    "updated_at": "2026-12-29T04:40:40Z",
+    "latest_release": {
+      "tag_name": "actix-web-v4.25.1",
+      "published_at": "2026-12-28T19:23:02Z",
+      "html_url": "https://github.com/actix/actix-web/releases/tag/actix-web-v4.25.1"
+    },
+    "status": "active",
+    "verified": true,
+    "added_at": "2026-12-29",
+    "review_status": "approved",
+    "data_source": "github",
+    "last_fetched_at": "2026-12-29T12:09:06Z"
+  },
+  {
+    "id": "coreutils",
+    "slug": "coreutils",
+    "name": "coreutils",
+    "full_name": "uutils/coreutils",
+    "description": "Cross-platform Rust rewrite of the GNU coreutils",
+    "homepage": "https://uutils.org",
+    "github_url": "https://github.com/uutils/coreutils",
+    "language": "Rust",
+    "category": [
+      "system-os",
+      "terminal-cli"
+    ],
+    "subcategory": [
+      "core-utilities"
+    ],
+    "project_type": "rewrite",
+    "rust_usage": "pure-rust",
+    "replaces": [
+      "gnu-coreutils"
+    ],
+    "stars": 24587,
+    "forks": 2354,
+    "open_issues": 1579,
+    "watchers": 191,
+    "license": "MIT",
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "topics": [
+      "busybox",
+      "command-line-tool",
+      "coreutils",
+      "cross-platform",
+      "gnu-coreutils",
+      "rust"
+    ],
+    "created_at": "2013-08-02T16:22:56Z",
+    "pushed_at": "2026-12-29T03:30:16Z",
+    "updated_at": "2026-12-29T09:54:37Z",
+    "latest_release": {
+      "tag_name": "0.13.0",
+      "published_at": "2026-11-20T06:53:26Z",
+      "html_url": "https://github.com/uutils/coreutils/releases/tag/0.13.0"
+    },
+    "status": "active",
+    "verified": true,
+    "added_at": "2026-12-29",
+    "review_status": "approved",
+    "data_source": "github",
+    "last_fetched_at": "2026-12-29T12:09:06Z"
+  },
+  {
+    "id": "eza",
+    "slug": "eza",
+    "name": "eza",
+    "full_name": "eza-community/eza",
+    "description": "A modern alternative to ls",
+    "homepage": "https://eza.rocks",
+    "github_url": "https://github.com/eza-community/eza",
+    "language": "Rust",
+    "category": [
+      "terminal-cli"
+    ],
+    "subcategory": [
+      "file-management"
+    ],
+    "project_type": "alternative",
+    "rust_usage": "pure-rust",
+    "replaces": [
+      "ls"
+    ],
+    "stars": 24498,
+    "forks": 624,
+    "open_issues": 528,
+    "watchers": 88,
+    "license": "EUPL-1.2",
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "topics": [
+      "color",
+      "command-line",
+      "files",
+      "hacktoberfest",
+      "icons",
+      "ls",
+      "nerd-fonts",
+      "rust",
+      "terminal",
+      "tools"
+    ],
+    "created_at": "2023-07-28T08:35:55Z",
+    "pushed_at": "2026-08-06T19:53:22Z",
+    "updated_at": "2026-12-29T11:49:11Z",
+    "latest_release": {
+      "tag_name": "v0.23.5",
+      "published_at": "2026-07-09T10:21:04Z",
+      "html_url": "https://github.com/eza-community/eza/releases/tag/v0.23.5"
+    },
+    "status": "active",
+    "verified": true,
+    "added_at": "2026-12-29",
+    "review_status": "approved",
+    "data_source": "github",
+    "last_fetched_at": "2026-12-29T12:09:06Z"
+  },
+  {
+    "id": "oxc",
+    "slug": "oxc",
+    "name": "oxc",
+    "full_name": "oxc-project/oxc",
+    "description": "⚓ A collection of high-performance JavaScript tools.",
+    "homepage": "https://oxc.rs",
+    "github_url": "https://github.com/oxc-project/oxc",
+    "language": "Rust",
+    "category": [
+      "developer-tools"
+    ],
+    "subcategory": [
+      "javascript-tooling",
+      "compiler"
+    ],
+    "project_type": "new",
+    "rust_usage": "pure-rust",
+    "replaces": [],
+    "stars": 24078,
+    "forks": 1597,
+    "open_issues": 1416,
+    "watchers": 89,
+    "license": "MIT",
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "topics": [
+      "compiler",
+      "javascript",
+      "linter",
+      "minifier",
+      "parser",
+      "transpiler",
+      "typescript"
+    ],
+    "created_at": "2023-02-09T05:46:51Z",
+    "pushed_at": "2026-12-29T11:41:47Z",
+    "updated_at": "2026-12-29T11:34:04Z",
+    "latest_release": {
+      "tag_name": "oxlint_v1.100.0",
+      "published_at": "2026-12-28T10:09:58Z",
+      "html_url": "https://github.com/oxc-project/oxc/releases/tag/oxlint_v1.100.0"
+    },
+    "status": "active",
+    "verified": true,
+    "added_at": "2026-12-29",
+    "review_status": "approved",
+    "data_source": "github",
+    "last_fetched_at": "2026-12-29T12:09:06Z"
+  },
+  {
+    "id": "leptos",
+    "slug": "leptos",
+    "name": "leptos",
+    "full_name": "leptos-rs/leptos",
+    "description": "Build fast web applications with Rust.",
+    "homepage": "https://leptos.dev",
+    "github_url": "https://github.com/leptos-rs/leptos",
+    "language": "Rust",
+    "category": [
+      "web-backend"
+    ],
+    "subcategory": [
+      "web-framework",
+      "ui-framework"
+    ],
+    "project_type": "new",
+    "rust_usage": "pure-rust",
+    "replaces": [],
+    "stars": 21673,
+    "forks": 940,
+    "open_issues": 115,
+    "watchers": 99,
+    "license": "MIT",
+    "platforms": [
+      "web",
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "topics": [
+      "dom",
+      "fine-grained",
+      "isomorphic",
+      "reactive",
+      "rust",
+      "ssr",
+      "web",
+      "webassembly"
+    ],
+    "created_at": "2022-07-31T20:40:30Z",
+    "pushed_at": "2026-12-28T18:09:30Z",
+    "updated_at": "2026-12-29T01:35:45Z",
+    "latest_release": {
+      "tag_name": "v0.8.23",
+      "published_at": "2026-10-31T16:24:33Z",
+      "html_url": "https://github.com/leptos-rs/leptos/releases/tag/v0.8.23"
+    },
+    "status": "active",
+    "verified": true,
+    "added_at": "2026-12-29",
+    "review_status": "approved",
+    "data_source": "github",
+    "last_fetched_at": "2026-12-29T12:09:06Z"
+  },
+  {
+    "id": "libsql",
+    "slug": "libsql",
+    "name": "libsql",
+    "full_name": "tursodatabase/libsql",
+    "description": "libSQL is a fork of SQLite that is both Open Source, and Open Contributions.",
+    "homepage": "https://turso.tech/libsql",
+    "github_url": "https://github.com/tursodatabase/libsql",
+    "language": "C",
+    "category": [
+      "database-storage"
+    ],
+    "subcategory": [
+      "database"
+    ],
+    "project_type": "port",
+    "rust_usage": "rust-core",
+    "replaces": [
+      "sqlite"
+    ],
+    "stars": 17521,
+    "forks": 593,
+    "open_issues": 539,
+    "watchers": 84,
+    "license": "MIT",
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "topics": [
+      "database",
+      "embedded-database",
+      "rust",
+      "sqlite",
+      "webassembly"
+    ],
+    "created_at": "2022-09-29T18:56:16Z",
+    "pushed_at": "2026-12-16T17:23:58Z",
+    "updated_at": "2026-12-29T11:51:37Z",
+    "latest_release": {
+      "tag_name": "libsql-server-v0.24.32",
+      "published_at": "2025-02-14T12:59:35Z",
+      "html_url": "https://github.com/tursodatabase/libsql/releases/tag/libsql-server-v0.24.32"
+    },
+    "status": "active",
+    "verified": true,
+    "added_at": "2026-12-29",
+    "review_status": "approved",
+    "data_source": "github",
+    "last_fetched_at": "2026-12-29T12:09:06Z"
+  },
+  {
+    "id": "clap",
+    "slug": "clap",
+    "name": "clap",
+    "full_name": "clap-rs/clap",
+    "description": "A full featured, fast Command Line Argument Parser for Rust",
+    "homepage": "docs.rs/clap",
+    "github_url": "https://github.com/clap-rs/clap",
+    "language": "Rust",
+    "category": [
+      "developer-tools",
+      "terminal-cli"
+    ],
+    "subcategory": [
+      "cli-library",
+      "library"
+    ],
+    "project_type": "new",
+    "rust_usage": "pure-rust",
+    "replaces": [],
+    "stars": 17094,
+    "forks": 1362,
+    "open_issues": 477,
+    "watchers": 122,
+    "license": "Apache-2.0",
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "topics": [
+      "argument-parser",
+      "argument-parsing",
+      "command-line",
+      "command-line-parser",
+      "parsed-arguments",
+      "positional-arguments",
+      "rust",
+      "subcommands"
+    ],
+    "created_at": "2015-02-25T13:36:33Z",
+    "pushed_at": "2026-12-27T20:25:44Z",
+    "updated_at": "2026-12-29T04:54:40Z",
+    "latest_release": {
+      "tag_name": "v4.6.10",
+      "published_at": "2026-11-24T21:41:41Z",
+      "html_url": "https://github.com/clap-rs/clap/releases/tag/v4.6.10"
+    },
+    "status": "active",
+    "verified": true,
+    "added_at": "2026-12-29",
+    "review_status": "approved",
+    "data_source": "github",
+    "last_fetched_at": "2026-12-29T12:09:06Z"
+  },
+  {
+    "id": "redox",
+    "slug": "redox",
+    "name": "redox",
+    "full_name": "redox-os/redox",
+    "description": "Mirror of https://gitlab.redox-os.org/redox-os/redox",
+    "homepage": null,
+    "github_url": "https://github.com/redox-os/redox",
+    "language": "Rust",
+    "category": [
+      "system-os"
+    ],
+    "subcategory": [
+      "operating-system"
+    ],
+    "project_type": "new",
+    "rust_usage": "pure-rust",
+    "replaces": [],
+    "stars": 16868,
+    "forks": 1046,
+    "open_issues": 183,
+    "watchers": 602,
+    "license": "MIT",
+    "platforms": [
+      "linux"
+    ],
+    "topics": [
+      "bsd",
+      "freebsd",
+      "gnu",
+      "gnu-hurd",
+      "linux",
+      "microkernel",
+      "minix",
+      "open-source",
+      "openbsd",
+      "operating-system",
+      "plan9",
+      "posix",
+      "redox",
+      "rust",
+      "sel4"
+    ],
+    "created_at": "2015-04-20T17:35:19Z",
+    "pushed_at": "2026-12-29T08:17:32Z",
+    "updated_at": "2026-12-29T11:54:02Z",
+    "latest_release": {
+      "tag_name": "0.9.0",
+      "published_at": "2025-09-22T02:27:02Z",
+      "html_url": "https://github.com/redox-os/redox/releases/tag/0.9.0"
+    },
+    "status": "active",
+    "verified": true,
+    "added_at": "2026-12-29",
+    "review_status": "approved",
+    "data_source": "github",
+    "last_fetched_at": "2026-12-29T12:09:06Z"
+  },
+  {
+    "id": "tantivy",
+    "slug": "tantivy",
+    "name": "tantivy",
+    "full_name": "quickwit-oss/tantivy",
+    "description": "Tantivy is a full-text search engine library inspired by Apache Lucene and written in Rust",
+    "homepage": null,
+    "github_url": "https://github.com/quickwit-oss/tantivy",
+    "language": "Rust",
+    "category": [
+      "database-storage"
+    ],
+    "subcategory": [
+      "search-engine",
+      "library"
+    ],
+    "project_type": "alternative",
+    "rust_usage": "pure-rust",
+    "replaces": [
+      "lucene"
+    ],
+    "stars": 16657,
+    "forks": 1113,
+    "open_issues": 600,
+    "watchers": 138,
+    "license": "MIT",
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "topics": [
+      "rust",
+      "search-engine"
+    ],
+    "created_at": "2016-01-11T08:32:16Z",
+    "pushed_at": "2026-12-29T12:04:42Z",
+    "updated_at": "2026-12-29T09:42:30Z",
+    "latest_release": {
+      "tag_name": "0.26.1",
+      "published_at": "2026-05-10T18:38:25Z",
+      "html_url": "https://github.com/quickwit-oss/tantivy/releases/tag/0.26.1"
+    },
+    "status": "active",
+    "verified": true,
+    "added_at": "2026-12-29",
+    "review_status": "approved",
+    "data_source": "github",
+    "last_fetched_at": "2026-12-29T12:09:06Z"
+  },
+  {
+    "id": "tokei",
+    "slug": "tokei",
+    "name": "tokei",
+    "full_name": "XAMPPRocky/tokei",
+    "description": "Count your code, quickly.",
+    "homepage": null,
+    "github_url": "https://github.com/XAMPPRocky/tokei",
+    "language": "Rust",
+    "category": [
+      "developer-tools",
+      "terminal-cli"
+    ],
+    "subcategory": [
+      "code-statistics"
+    ],
+    "project_type": "alternative",
+    "rust_usage": "pure-rust",
+    "replaces": [
+      "cloc"
+    ],
+    "stars": 15266,
+    "forks": 746,
+    "open_issues": 274,
+    "watchers": 46,
+    "license": "NOASSERTION",
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "topics": [
+      "badge",
+      "cli",
+      "cloc",
+      "code",
+      "command-line-tool",
+      "linux",
+      "macos",
+      "rust",
+      "sloc",
+      "statistics",
+      "tokei",
+      "windows"
+    ],
+    "created_at": "2015-05-26T20:55:45Z",
+    "pushed_at": "2026-09-06T17:28:57Z",
+    "updated_at": "2026-12-29T11:12:17Z",
+    "latest_release": {
+      "tag_name": "v15.0.0",
+      "published_at": "2026-09-06T17:29:00Z",
+      "html_url": "https://github.com/XAMPPRocky/tokei/releases/tag/v15.0.0"
+    },
+    "status": "active",
+    "verified": true,
+    "added_at": "2026-12-29",
+    "review_status": "approved",
+    "data_source": "github",
+    "last_fetched_at": "2026-12-29T12:09:06Z"
+  },
+  {
+    "id": "bottom",
+    "slug": "bottom",
+    "name": "bottom",
+    "full_name": "ClementTsang/bottom",
+    "description": "Yet another cross-platform graphical process/system monitor.",
+    "homepage": "https://bottom.pages.dev",
+    "github_url": "https://github.com/ClementTsang/bottom",
+    "language": "Rust",
+    "category": [
+      "terminal-cli",
+      "system-os"
+    ],
+    "subcategory": [
+      "system-monitor"
+    ],
+    "project_type": "alternative",
+    "rust_usage": "pure-rust",
+    "replaces": [
+      "top",
+      "htop"
+    ],
+    "stars": 14485,
+    "forks": 417,
+    "open_issues": 94,
+    "watchers": 56,
+    "license": "MIT",
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "topics": [
+      "bottom",
+      "btm",
+      "cli",
+      "cross-platform",
+      "monitoring",
+      "rust",
+      "terminal",
+      "top",
+      "tui"
+    ],
+    "created_at": "2019-08-28T23:43:30Z",
+    "pushed_at": "2026-12-29T05:11:00Z",
+    "updated_at": "2026-12-29T10:30:11Z",
+    "latest_release": {
+      "tag_name": "0.16.1",
+      "published_at": "2026-12-25T21:36:59Z",
+      "html_url": "https://github.com/ClementTsang/bottom/releases/tag/0.16.1"
+    },
+    "status": "active",
+    "verified": true,
+    "added_at": "2026-12-29",
+    "review_status": "approved",
+    "data_source": "github",
+    "last_fetched_at": "2026-12-29T12:09:06Z"
+  },
+  {
+    "id": "rspack",
+    "slug": "rspack",
+    "name": "rspack",
+    "full_name": "web-infra-dev/rspack",
+    "description": "Fast Rust-based bundler for the web with a modernized webpack API 🦀",
+    "homepage": "https://rspack.rs",
+    "github_url": "https://github.com/web-infra-dev/rspack",
+    "language": "Rust",
+    "category": [
+      "developer-tools"
+    ],
+    "subcategory": [
+      "javascript-tooling",
+      "bundler"
+    ],
+    "project_type": "alternative",
+    "rust_usage": "rust-core",
+    "replaces": [
+      "webpack"
+    ],
+    "stars": 13039,
+    "forks": 917,
+    "open_issues": 346,
+    "watchers": 54,
+    "license": "MIT",
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "topics": [
+      "build-tool",
+      "bundler",
+      "compiler",
+      "esm",
+      "javascript",
+      "jsx",
+      "loaders",
+      "module-bundler",
+      "rspack",
+      "rstack",
+      "rust",
+      "typescript",
+      "web",
+      "web-performance",
+      "webpack"
+    ],
+    "created_at": "2022-04-01T08:45:30Z",
+    "pushed_at": "2026-12-29T12:05:07Z",
+    "updated_at": "2026-12-29T09:29:06Z",
+    "latest_release": {
+      "tag_name": "v2.3.7",
+      "published_at": "2026-12-08T08:06:18Z",
+      "html_url": "https://github.com/web-infra-dev/rspack/releases/tag/v2.3.7"
+    },
+    "status": "active",
+    "verified": true,
+    "added_at": "2026-12-29",
+    "review_status": "approved",
+    "data_source": "github",
+    "last_fetched_at": "2026-12-29T12:09:06Z"
+  },
+  {
+    "id": "dust",
+    "slug": "dust",
+    "name": "dust",
+    "full_name": "bootandy/dust",
+    "description": "A more intuitive version of du in rust",
+    "homepage": null,
+    "github_url": "https://github.com/bootandy/dust",
+    "language": "Rust",
+    "category": [
+      "terminal-cli"
+    ],
+    "subcategory": [
+      "file-management",
+      "disk-usage"
+    ],
+    "project_type": "alternative",
+    "rust_usage": "pure-rust",
+    "replaces": [
+      "du"
+    ],
+    "stars": 12902,
+    "forks": 350,
+    "open_issues": 26,
+    "watchers": 36,
+    "license": "Apache-2.0",
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "topics": [],
+    "created_at": "2018-03-16T19:49:52Z",
+    "pushed_at": "2026-12-23T10:07:31Z",
+    "updated_at": "2026-12-29T11:10:53Z",
+    "latest_release": {
+      "tag_name": "v1.2.8",
+      "published_at": "2026-11-25T10:41:22Z",
+      "html_url": "https://github.com/bootandy/dust/releases/tag/v1.2.8"
+    },
+    "status": "active",
+    "verified": true,
+    "added_at": "2026-12-29",
+    "review_status": "approved",
+    "data_source": "github",
+    "last_fetched_at": "2026-12-29T12:09:06Z"
+  },
+  {
+    "id": "serde",
+    "slug": "serde",
+    "name": "serde",
+    "full_name": "serde-rs/serde",
+    "description": "Serialization framework for Rust",
+    "homepage": "https://serde.rs/",
+    "github_url": "https://github.com/serde-rs/serde",
+    "language": "Rust",
+    "category": [
+      "developer-tools"
+    ],
+    "subcategory": [
+      "serialization",
+      "library"
+    ],
+    "project_type": "new",
+    "rust_usage": "pure-rust",
+    "replaces": [],
+    "stars": 11326,
+    "forks": 1125,
+    "open_issues": 418,
+    "watchers": 123,
+    "license": "Apache-2.0",
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "topics": [
+      "derive",
+      "no-std",
+      "rust",
+      "serde"
+    ],
+    "created_at": "2013-11-13T15:22:58Z",
+    "pushed_at": "2026-12-24T02:23:09Z",
+    "updated_at": "2026-12-29T10:03:03Z",
+    "latest_release": {
+      "tag_name": "v1.0.230",
+      "published_at": "2026-12-08T22:31:08Z",
+      "html_url": "https://github.com/serde-rs/serde/releases/tag/v1.0.230"
+    },
+    "status": "active",
+    "verified": true,
+    "added_at": "2026-12-29",
+    "review_status": "approved",
+    "data_source": "github",
+    "last_fetched_at": "2026-12-29T12:09:06Z"
+  },
+  {
+    "id": "watchexec",
+    "slug": "watchexec",
+    "name": "watchexec",
+    "full_name": "watchexec/watchexec",
+    "description": "Executes commands in response to file modifications",
+    "homepage": "https://watchexec.github.io",
+    "github_url": "https://github.com/watchexec/watchexec",
+    "language": "Rust",
+    "category": [
+      "developer-tools"
+    ],
+    "subcategory": [
+      "file-watcher"
+    ],
+    "project_type": "new",
+    "rust_usage": "pure-rust",
+    "replaces": [],
+    "stars": 7442,
+    "forks": 238,
+    "open_issues": 28,
+    "watchers": 27,
+    "license": "Apache-2.0",
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "topics": [
+      "command-line",
+      "developer-tools",
+      "file-watchers",
+      "linux",
+      "macos",
+      "rust",
+      "windows"
+    ],
+    "created_at": "2016-09-18T20:41:31Z",
+    "pushed_at": "2026-12-29T09:06:34Z",
+    "updated_at": "2026-12-29T03:18:33Z",
+    "latest_release": {
+      "tag_name": "v2.10.0",
+      "published_at": "2026-12-28T07:07:30Z",
+      "html_url": "https://github.com/watchexec/watchexec/releases/tag/v2.10.0"
+    },
+    "status": "active",
+    "verified": true,
+    "added_at": "2026-12-29",
+    "review_status": "approved",
+    "data_source": "github",
+    "last_fetched_at": "2026-12-29T12:09:06Z"
+  },
+  {
+    "id": "procs",
+    "slug": "procs",
+    "name": "procs",
+    "full_name": "dalance/procs",
+    "description": "A modern replacement for ps written in Rust",
+    "homepage": null,
+    "github_url": "https://github.com/dalance/procs",
+    "language": "Rust",
+    "category": [
+      "terminal-cli",
+      "system-os"
+    ],
+    "subcategory": [
+      "process-management"
+    ],
+    "project_type": "alternative",
+    "rust_usage": "pure-rust",
+    "replaces": [
+      "ps"
+    ],
+    "stars": 6335,
+    "forks": 252,
+    "open_issues": 62,
+    "watchers": 24,
+    "license": "MIT",
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "topics": [
+      "cli",
+      "process",
+      "rust"
+    ],
+    "created_at": "2019-01-28T12:19:23Z",
+    "pushed_at": "2026-12-28T20:02:06Z",
+    "updated_at": "2026-12-27T10:00:20Z",
+    "latest_release": {
+      "tag_name": "v0.14.12",
+      "published_at": "2026-06-25T10:12:30Z",
+      "html_url": "https://github.com/dalance/procs/releases/tag/v0.14.12"
+    },
+    "status": "active",
+    "verified": true,
+    "added_at": "2026-12-29",
+    "review_status": "approved",
+    "data_source": "github",
+    "last_fetched_at": "2026-12-29T12:09:06Z"
+  }
+]

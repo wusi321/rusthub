@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wusi321.github.io/rusthub/sitemap.xml

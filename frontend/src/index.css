@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-rust: #f74c00;
+  --color-rust-dark: #de4a00;
+  --color-rust-light: #ff7a33;
+  --font-sans: ui-sans-system, system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-zinc-50 text-zinc-900 antialiased dark:bg-zinc-950 dark:text-zinc-100;
+}
+
+/* Recharts inherits currentColor poorly in dark mode; keep axis text readable. */
+.recharts-cartesian-axis-tick text {
+  fill: currentColor;
+  opacity: 0.65;
+  font-size: 12px;
+}

@@ -1,0 +1,335 @@
+# Category definitions. Ids are part of the data contract;
+# classifier.py subcategory ids must exist here.
+categories:
+- id: system-os
+  name:
+    en: System & OS
+    zh: 系统与操作系统
+  description:
+    en: Operating systems, kernels, virtualization and core system services.
+    zh: 操作系统、内核、虚拟化与核心系统服务。
+  subcategories:
+  - id: operating-systems
+    name:
+      en: Operating Systems
+      zh: 操作系统
+    description:
+      en: Operating Systems
+      zh: 操作系统
+  - id: virtualization
+    name:
+      en: Virtualization
+      zh: 虚拟化
+    description:
+      en: Virtualization
+      zh: 虚拟化
+  - id: file-systems
+    name:
+      en: File Systems
+      zh: 文件系统
+    description:
+      en: File Systems
+      zh: 文件系统
+  - id: system-services
+    name:
+      en: System Services
+      zh: 系统服务
+    description:
+      en: System Services
+      zh: 系统服务
+- id: developer-tools
+  name:
+    en: Developer Tools
+    zh: 开发工具
+  description:
+    en: Compilers, editors, linters, build tools and package managers.
+    zh: 编译器、编辑器、代码检查、构建工具与包管理器。
+  subcategories:
+  - id: compilers
+    name:
+      en: Compilers & Bundlers
+      zh: 编译器与打包工具
+    description:
+      en: Compilers & Bundlers
+      zh: 编译器与打包工具
+  - id: linters-formatters
+    name:
+      en: Linters & Formatters
+      zh: 代码检查与格式化
+    description:
+      en: Linters & Formatters
+      zh: 代码检查与格式化
+  - id: package-managers
+    name:
+      en: Package Managers
+      zh: 包管理器
+    description:
+      en: Package Managers
+      zh: 包管理器
+  - id: build-tools
+    name:
+      en: Build Tools
+      zh: 构建工具
+    description:
+      en: Build Tools
+      zh: 构建工具
+  - id: editors
+    name:
+      en: Editors & IDEs
+      zh: 编辑器与 IDE
+    description:
+      en: Editors & IDEs
+      zh: 编辑器与 IDE
+  - id: version-control
+    name:
+      en: Version Control
+      zh: 版本控制
+    description:
+      en: Version Control
+      zh: 版本控制
+- id: terminal-cli
+  name:
+    en: Terminal & CLI
+    zh: 终端与命令行
+  description:
+    en: Shells, terminal emulators and command-line utilities.
+    zh: Shell、终端模拟器与命令行工具。
+  subcategories:
+  - id: shell
+    name:
+      en: Shells
+      zh: Shell
+    description:
+      en: Shells
+      zh: Shell
+  - id: terminal-emulators
+    name:
+      en: Terminal Emulators
+      zh: 终端模拟器
+    description:
+      en: Terminal Emulators
+      zh: 终端模拟器
+  - id: file-management
+    name:
+      en: File Management
+      zh: 文件管理
+    description:
+      en: File Management
+      zh: 文件管理
+  - id: text-processing
+    name:
+      en: Text Processing
+      zh: 文本处理
+    description:
+      en: Text Processing
+      zh: 文本处理
+  - id: system-monitoring
+    name:
+      en: System Monitoring
+      zh: 系统监控
+    description:
+      en: System Monitoring
+      zh: 系统监控
+  - id: cli-utilities
+    name:
+      en: CLI Utilities
+      zh: 命令行实用工具
+    description:
+      en: CLI Utilities
+      zh: 命令行实用工具
+- id: networking
+  name:
+    en: Networking
+    zh: 网络
+  description:
+    en: HTTP, DNS, proxies and network tooling.
+    zh: HTTP、DNS、代理与网络工具。
+  subcategories:
+  - id: http
+    name:
+      en: HTTP
+      zh: HTTP
+    description:
+      en: HTTP
+      zh: HTTP
+  - id: dns
+    name:
+      en: DNS
+      zh: DNS
+    description:
+      en: DNS
+      zh: DNS
+  - id: proxy
+    name:
+      en: Proxy & VPN
+      zh: 代理与 VPN
+    description:
+      en: Proxy & VPN
+      zh: 代理与 VPN
+  - id: network-tools
+    name:
+      en: Network Tools
+      zh: 网络工具
+    description:
+      en: Network Tools
+      zh: 网络工具
+- id: database-storage
+  name:
+    en: Database & Storage
+    zh: 数据库与存储
+  description:
+    en: Databases, search engines, storage engines and data processing.
+    zh: 数据库、搜索引擎、存储引擎与数据处理。
+  subcategories:
+  - id: databases
+    name:
+      en: Databases
+      zh: 数据库
+    description:
+      en: Databases
+      zh: 数据库
+  - id: search-engines
+    name:
+      en: Search Engines
+      zh: 搜索引擎
+    description:
+      en: Search Engines
+      zh: 搜索引擎
+  - id: storage-engines
+    name:
+      en: Storage Engines
+      zh: 存储引擎
+    description:
+      en: Storage Engines
+      zh: 存储引擎
+  - id: data-processing
+    name:
+      en: Data Processing
+      zh: 数据处理
+    description:
+      en: Data Processing
+      zh: 数据处理
+- id: desktop-gui
+  name:
+    en: Desktop & GUI
+    zh: 桌面与图形界面
+  description:
+    en: GUI frameworks and desktop applications.
+    zh: GUI 框架与桌面应用。
+  subcategories:
+  - id: gui-frameworks
+    name:
+      en: GUI Frameworks
+      zh: GUI 框架
+    description:
+      en: GUI Frameworks
+      zh: GUI 框架
+  - id: desktop-apps
+    name:
+      en: Desktop Apps
+      zh: 桌面应用
+    description:
+      en: Desktop Apps
+      zh: 桌面应用
+- id: web-backend
+  name:
+    en: Web & Backend
+    zh: Web 与后端
+  description:
+    en: Web frameworks, async runtimes and backend infrastructure.
+    zh: Web 框架、异步运行时与后端基础设施。
+  subcategories:
+  - id: web-frameworks
+    name:
+      en: Web Frameworks
+      zh: Web 框架
+    description:
+      en: Web Frameworks
+      zh: Web 框架
+  - id: frontend-frameworks
+    name:
+      en: Frontend Frameworks
+      zh: 前端框架
+    description:
+      en: Frontend Frameworks
+      zh: 前端框架
+  - id: async-runtime
+    name:
+      en: Async Runtime
+      zh: 异步运行时
+    description:
+      en: Async Runtime
+      zh: 异步运行时
+  - id: serialization
+    name:
+      en: Serialization
+      zh: 序列化
+    description:
+      en: Serialization
+      zh: 序列化
+- id: ai-ml
+  name:
+    en: AI & Machine Learning
+    zh: 人工智能与机器学习
+  description:
+    en: Machine learning, inference and AI tooling.
+    zh: 机器学习、推理与 AI 工具。
+  subcategories:
+  - id: machine-learning
+    name:
+      en: Machine Learning
+      zh: 机器学习
+    description:
+      en: Machine Learning
+      zh: 机器学习
+  - id: inference
+    name:
+      en: Inference
+      zh: 推理
+    description:
+      en: Inference
+      zh: 推理
+- id: security
+  name:
+    en: Security
+    zh: 安全
+  description:
+    en: Cryptography, authentication and security tools.
+    zh: 密码学、身份认证与安全工具。
+  subcategories:
+  - id: cryptography
+    name:
+      en: Cryptography
+      zh: 密码学
+    description:
+      en: Cryptography
+      zh: 密码学
+  - id: security-tools
+    name:
+      en: Security Tools
+      zh: 安全工具
+    description:
+      en: Security Tools
+      zh: 安全工具
+- id: embedded-iot
+  name:
+    en: Embedded & IoT
+    zh: 嵌入式与物联网
+  description:
+    en: Embedded systems, firmware, IoT and robotics.
+    zh: 嵌入式系统、固件、物联网与机器人。
+  subcategories:
+  - id: embedded
+    name:
+      en: Embedded
+      zh: 嵌入式
+    description:
+      en: Embedded
+      zh: 嵌入式
+  - id: iot
+    name:
+      en: IoT & Robotics
+      zh: 物联网与机器人
+    description:
+      en: IoT & Robotics
+      zh: 物联网与机器人

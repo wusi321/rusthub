@@ -1,0 +1,846 @@
+[
+  {
+    "id": "system-os",
+    "name": {
+      "en": "System & OS",
+      "zh": "系统与操作系统"
+    },
+    "description": {
+      "en": "Operating systems, virtualization and system utilities.",
+      "zh": "操作系统、虚拟化与系统工具。"
+    },
+    "subcategories": [
+      {
+        "id": "operating-system",
+        "name": {
+          "en": "Operating System",
+          "zh": "操作系统"
+        },
+        "description": {
+          "en": "Operating System",
+          "zh": "操作系统"
+        }
+      },
+      {
+        "id": "virtualization",
+        "name": {
+          "en": "Virtualization",
+          "zh": "虚拟化"
+        },
+        "description": {
+          "en": "Virtualization",
+          "zh": "虚拟化"
+        }
+      },
+      {
+        "id": "core-utilities",
+        "name": {
+          "en": "Core Utilities",
+          "zh": "核心工具集"
+        },
+        "description": {
+          "en": "Core Utilities",
+          "zh": "核心工具集"
+        }
+      },
+      {
+        "id": "system-monitor",
+        "name": {
+          "en": "System Monitor",
+          "zh": "系统监控"
+        },
+        "description": {
+          "en": "System Monitor",
+          "zh": "系统监控"
+        }
+      },
+      {
+        "id": "process-management",
+        "name": {
+          "en": "Process Management",
+          "zh": "进程管理"
+        },
+        "description": {
+          "en": "Process Management",
+          "zh": "进程管理"
+        }
+      },
+      {
+        "id": "init",
+        "name": {
+          "en": "Init System",
+          "zh": "初始化系统"
+        },
+        "description": {
+          "en": "Init System",
+          "zh": "初始化系统"
+        }
+      }
+    ],
+    "project_count": 5
+  },
+  {
+    "id": "developer-tools",
+    "name": {
+      "en": "Developer Tools",
+      "zh": "开发者工具"
+    },
+    "description": {
+      "en": "Compilers, linters, editors and build tooling.",
+      "zh": "编译器、检查工具、编辑器与构建工具。"
+    },
+    "subcategories": [
+      {
+        "id": "editor",
+        "name": {
+          "en": "Editor",
+          "zh": "编辑器"
+        },
+        "description": {
+          "en": "Editor",
+          "zh": "编辑器"
+        }
+      },
+      {
+        "id": "ide",
+        "name": {
+          "en": "IDE",
+          "zh": "集成开发环境"
+        },
+        "description": {
+          "en": "IDE",
+          "zh": "集成开发环境"
+        }
+      },
+      {
+        "id": "compiler",
+        "name": {
+          "en": "Compiler",
+          "zh": "编译器"
+        },
+        "description": {
+          "en": "Compiler",
+          "zh": "编译器"
+        }
+      },
+      {
+        "id": "linter",
+        "name": {
+          "en": "Linter",
+          "zh": "代码检查"
+        },
+        "description": {
+          "en": "Linter",
+          "zh": "代码检查"
+        }
+      },
+      {
+        "id": "formatter",
+        "name": {
+          "en": "Formatter",
+          "zh": "格式化"
+        },
+        "description": {
+          "en": "Formatter",
+          "zh": "格式化"
+        }
+      },
+      {
+        "id": "javascript-tooling",
+        "name": {
+          "en": "JavaScript Tooling",
+          "zh": "JavaScript 工具链"
+        },
+        "description": {
+          "en": "JavaScript Tooling",
+          "zh": "JavaScript 工具链"
+        }
+      },
+      {
+        "id": "python-tooling",
+        "name": {
+          "en": "Python Tooling",
+          "zh": "Python 工具链"
+        },
+        "description": {
+          "en": "Python Tooling",
+          "zh": "Python 工具链"
+        }
+      },
+      {
+        "id": "package-manager",
+        "name": {
+          "en": "Package Manager",
+          "zh": "包管理器"
+        },
+        "description": {
+          "en": "Package Manager",
+          "zh": "包管理器"
+        }
+      },
+      {
+        "id": "bundler",
+        "name": {
+          "en": "Bundler",
+          "zh": "打包工具"
+        },
+        "description": {
+          "en": "Bundler",
+          "zh": "打包工具"
+        }
+      },
+      {
+        "id": "task-runner",
+        "name": {
+          "en": "Task Runner",
+          "zh": "任务运行器"
+        },
+        "description": {
+          "en": "Task Runner",
+          "zh": "任务运行器"
+        }
+      },
+      {
+        "id": "build-tool",
+        "name": {
+          "en": "Build Tool",
+          "zh": "构建工具"
+        },
+        "description": {
+          "en": "Build Tool",
+          "zh": "构建工具"
+        }
+      },
+      {
+        "id": "file-watcher",
+        "name": {
+          "en": "File Watcher",
+          "zh": "文件监听"
+        },
+        "description": {
+          "en": "File Watcher",
+          "zh": "文件监听"
+        }
+      },
+      {
+        "id": "benchmarking",
+        "name": {
+          "en": "Benchmarking",
+          "zh": "性能基准"
+        },
+        "description": {
+          "en": "Benchmarking",
+          "zh": "性能基准"
+        }
+      },
+      {
+        "id": "code-statistics",
+        "name": {
+          "en": "Code Statistics",
+          "zh": "代码统计"
+        },
+        "description": {
+          "en": "Code Statistics",
+          "zh": "代码统计"
+        }
+      },
+      {
+        "id": "version-control",
+        "name": {
+          "en": "Version Control",
+          "zh": "版本控制"
+        },
+        "description": {
+          "en": "Version Control",
+          "zh": "版本控制"
+        }
+      },
+      {
+        "id": "async-runtime",
+        "name": {
+          "en": "Async Runtime",
+          "zh": "异步运行时"
+        },
+        "description": {
+          "en": "Async Runtime",
+          "zh": "异步运行时"
+        }
+      },
+      {
+        "id": "serialization",
+        "name": {
+          "en": "Serialization",
+          "zh": "序列化"
+        },
+        "description": {
+          "en": "Serialization",
+          "zh": "序列化"
+        }
+      },
+      {
+        "id": "cli-library",
+        "name": {
+          "en": "CLI Library",
+          "zh": "CLI 库"
+        },
+        "description": {
+          "en": "CLI Library",
+          "zh": "CLI 库"
+        }
+      },
+      {
+        "id": "library",
+        "name": {
+          "en": "Library",
+          "zh": "库"
+        },
+        "description": {
+          "en": "Library",
+          "zh": "库"
+        }
+      }
+    ],
+    "project_count": 18
+  },
+  {
+    "id": "terminal-cli",
+    "name": {
+      "en": "Terminal & CLI",
+      "zh": "终端与命令行"
+    },
+    "description": {
+      "en": "Shells, terminal emulators and command-line utilities.",
+      "zh": "Shell、终端模拟器与命令行工具。"
+    },
+    "subcategories": [
+      {
+        "id": "shell",
+        "name": {
+          "en": "Shell",
+          "zh": "Shell"
+        },
+        "description": {
+          "en": "Shell",
+          "zh": "Shell"
+        }
+      },
+      {
+        "id": "terminal-emulator",
+        "name": {
+          "en": "Terminal Emulator",
+          "zh": "终端模拟器"
+        },
+        "description": {
+          "en": "Terminal Emulator",
+          "zh": "终端模拟器"
+        }
+      },
+      {
+        "id": "search",
+        "name": {
+          "en": "Search",
+          "zh": "搜索"
+        },
+        "description": {
+          "en": "Search",
+          "zh": "搜索"
+        }
+      },
+      {
+        "id": "file-management",
+        "name": {
+          "en": "File Management",
+          "zh": "文件管理"
+        },
+        "description": {
+          "en": "File Management",
+          "zh": "文件管理"
+        }
+      },
+      {
+        "id": "text-processing",
+        "name": {
+          "en": "Text Processing",
+          "zh": "文本处理"
+        },
+        "description": {
+          "en": "Text Processing",
+          "zh": "文本处理"
+        }
+      },
+      {
+        "id": "disk-usage",
+        "name": {
+          "en": "Disk Usage",
+          "zh": "磁盘用量"
+        },
+        "description": {
+          "en": "Disk Usage",
+          "zh": "磁盘用量"
+        }
+      },
+      {
+        "id": "system-monitor",
+        "name": {
+          "en": "System Monitor",
+          "zh": "系统监控"
+        },
+        "description": {
+          "en": "System Monitor",
+          "zh": "系统监控"
+        }
+      },
+      {
+        "id": "process-management",
+        "name": {
+          "en": "Process Management",
+          "zh": "进程管理"
+        },
+        "description": {
+          "en": "Process Management",
+          "zh": "进程管理"
+        }
+      }
+    ],
+    "project_count": 18
+  },
+  {
+    "id": "networking",
+    "name": {
+      "en": "Networking",
+      "zh": "网络"
+    },
+    "description": {
+      "en": "Proxies, DNS, HTTP and network infrastructure.",
+      "zh": "代理、DNS、HTTP 与网络基础设施。"
+    },
+    "subcategories": [
+      {
+        "id": "proxy",
+        "name": {
+          "en": "Proxy",
+          "zh": "代理"
+        },
+        "description": {
+          "en": "Proxy",
+          "zh": "代理"
+        }
+      },
+      {
+        "id": "dns",
+        "name": {
+          "en": "DNS",
+          "zh": "DNS"
+        },
+        "description": {
+          "en": "DNS",
+          "zh": "DNS"
+        }
+      },
+      {
+        "id": "http-server",
+        "name": {
+          "en": "HTTP Server",
+          "zh": "HTTP 服务器"
+        },
+        "description": {
+          "en": "HTTP Server",
+          "zh": "HTTP 服务器"
+        }
+      },
+      {
+        "id": "async-runtime",
+        "name": {
+          "en": "Async Runtime",
+          "zh": "异步运行时"
+        },
+        "description": {
+          "en": "Async Runtime",
+          "zh": "异步运行时"
+        }
+      }
+    ],
+    "project_count": 1
+  },
+  {
+    "id": "database-storage",
+    "name": {
+      "en": "Database & Storage",
+      "zh": "数据库与存储"
+    },
+    "description": {
+      "en": "Databases, search engines and storage systems.",
+      "zh": "数据库、搜索引擎与存储系统。"
+    },
+    "subcategories": [
+      {
+        "id": "database",
+        "name": {
+          "en": "Database",
+          "zh": "数据库"
+        },
+        "description": {
+          "en": "Database",
+          "zh": "数据库"
+        }
+      },
+      {
+        "id": "search-engine",
+        "name": {
+          "en": "Search Engine",
+          "zh": "搜索引擎"
+        },
+        "description": {
+          "en": "Search Engine",
+          "zh": "搜索引擎"
+        }
+      },
+      {
+        "id": "vector-database",
+        "name": {
+          "en": "Vector Database",
+          "zh": "向量数据库"
+        },
+        "description": {
+          "en": "Vector Database",
+          "zh": "向量数据库"
+        }
+      },
+      {
+        "id": "dataframe",
+        "name": {
+          "en": "DataFrame",
+          "zh": "数据帧"
+        },
+        "description": {
+          "en": "DataFrame",
+          "zh": "数据帧"
+        }
+      },
+      {
+        "id": "data-processing",
+        "name": {
+          "en": "Data Processing",
+          "zh": "数据处理"
+        },
+        "description": {
+          "en": "Data Processing",
+          "zh": "数据处理"
+        }
+      },
+      {
+        "id": "library",
+        "name": {
+          "en": "Library",
+          "zh": "库"
+        },
+        "description": {
+          "en": "Library",
+          "zh": "库"
+        }
+      }
+    ],
+    "project_count": 6
+  },
+  {
+    "id": "desktop-gui",
+    "name": {
+      "en": "Desktop & GUI",
+      "zh": "桌面与图形界面"
+    },
+    "description": {
+      "en": "GUI frameworks and desktop applications.",
+      "zh": "图形界面框架与桌面应用。"
+    },
+    "subcategories": [
+      {
+        "id": "app-framework",
+        "name": {
+          "en": "App Framework",
+          "zh": "应用框架"
+        },
+        "description": {
+          "en": "App Framework",
+          "zh": "应用框架"
+        }
+      },
+      {
+        "id": "ui-framework",
+        "name": {
+          "en": "UI Framework",
+          "zh": "UI 框架"
+        },
+        "description": {
+          "en": "UI Framework",
+          "zh": "UI 框架"
+        }
+      },
+      {
+        "id": "editor",
+        "name": {
+          "en": "Editor",
+          "zh": "编辑器"
+        },
+        "description": {
+          "en": "Editor",
+          "zh": "编辑器"
+        }
+      },
+      {
+        "id": "ide",
+        "name": {
+          "en": "IDE",
+          "zh": "集成开发环境"
+        },
+        "description": {
+          "en": "IDE",
+          "zh": "集成开发环境"
+        }
+      },
+      {
+        "id": "terminal-emulator",
+        "name": {
+          "en": "Terminal Emulator",
+          "zh": "终端模拟器"
+        },
+        "description": {
+          "en": "Terminal Emulator",
+          "zh": "终端模拟器"
+        }
+      }
+    ],
+    "project_count": 5
+  },
+  {
+    "id": "web-backend",
+    "name": {
+      "en": "Web & Backend",
+      "zh": "Web 与后端"
+    },
+    "description": {
+      "en": "Web frameworks and backend services.",
+      "zh": "Web 框架与后端服务。"
+    },
+    "subcategories": [
+      {
+        "id": "web-framework",
+        "name": {
+          "en": "Web Framework",
+          "zh": "Web 框架"
+        },
+        "description": {
+          "en": "Web Framework",
+          "zh": "Web 框架"
+        }
+      },
+      {
+        "id": "ui-framework",
+        "name": {
+          "en": "UI Framework",
+          "zh": "UI 框架"
+        },
+        "description": {
+          "en": "UI Framework",
+          "zh": "UI 框架"
+        }
+      },
+      {
+        "id": "linter",
+        "name": {
+          "en": "Linter",
+          "zh": "代码检查"
+        },
+        "description": {
+          "en": "Linter",
+          "zh": "代码检查"
+        }
+      },
+      {
+        "id": "formatter",
+        "name": {
+          "en": "Formatter",
+          "zh": "格式化"
+        },
+        "description": {
+          "en": "Formatter",
+          "zh": "格式化"
+        }
+      },
+      {
+        "id": "javascript-tooling",
+        "name": {
+          "en": "JavaScript Tooling",
+          "zh": "JavaScript 工具链"
+        },
+        "description": {
+          "en": "JavaScript Tooling",
+          "zh": "JavaScript 工具链"
+        }
+      }
+    ],
+    "project_count": 5
+  },
+  {
+    "id": "ai-ml",
+    "name": {
+      "en": "AI & Machine Learning",
+      "zh": "人工智能与机器学习"
+    },
+    "description": {
+      "en": "ML frameworks, inference and data science.",
+      "zh": "机器学习框架、推理与数据科学。"
+    },
+    "subcategories": [
+      {
+        "id": "dataframe",
+        "name": {
+          "en": "DataFrame",
+          "zh": "数据帧"
+        },
+        "description": {
+          "en": "DataFrame",
+          "zh": "数据帧"
+        }
+      },
+      {
+        "id": "data-processing",
+        "name": {
+          "en": "Data Processing",
+          "zh": "数据处理"
+        },
+        "description": {
+          "en": "Data Processing",
+          "zh": "数据处理"
+        }
+      },
+      {
+        "id": "vector-database",
+        "name": {
+          "en": "Vector Database",
+          "zh": "向量数据库"
+        },
+        "description": {
+          "en": "Vector Database",
+          "zh": "向量数据库"
+        }
+      },
+      {
+        "id": "inference",
+        "name": {
+          "en": "Inference",
+          "zh": "推理"
+        },
+        "description": {
+          "en": "Inference",
+          "zh": "推理"
+        }
+      },
+      {
+        "id": "ml-framework",
+        "name": {
+          "en": "ML Framework",
+          "zh": "机器学习框架"
+        },
+        "description": {
+          "en": "ML Framework",
+          "zh": "机器学习框架"
+        }
+      }
+    ],
+    "project_count": 2
+  },
+  {
+    "id": "security",
+    "name": {
+      "en": "Security",
+      "zh": "安全"
+    },
+    "description": {
+      "en": "Cryptography, auditing and security tooling.",
+      "zh": "密码学、审计与安全工具。"
+    },
+    "subcategories": [
+      {
+        "id": "cryptography",
+        "name": {
+          "en": "Cryptography",
+          "zh": "密码学"
+        },
+        "description": {
+          "en": "Cryptography",
+          "zh": "密码学"
+        }
+      },
+      {
+        "id": "auditing",
+        "name": {
+          "en": "Auditing",
+          "zh": "审计"
+        },
+        "description": {
+          "en": "Auditing",
+          "zh": "审计"
+        }
+      },
+      {
+        "id": "password-manager",
+        "name": {
+          "en": "Password Manager",
+          "zh": "密码管理器"
+        },
+        "description": {
+          "en": "Password Manager",
+          "zh": "密码管理器"
+        }
+      }
+    ],
+    "project_count": 0
+  },
+  {
+    "id": "embedded-iot",
+    "name": {
+      "en": "Embedded & IoT",
+      "zh": "嵌入式与物联网"
+    },
+    "description": {
+      "en": "Embedded runtimes, firmware and IoT.",
+      "zh": "嵌入式运行时、固件与物联网。"
+    },
+    "subcategories": [
+      {
+        "id": "firmware",
+        "name": {
+          "en": "Firmware",
+          "zh": "固件"
+        },
+        "description": {
+          "en": "Firmware",
+          "zh": "固件"
+        }
+      },
+      {
+        "id": "rtos",
+        "name": {
+          "en": "RTOS",
+          "zh": "实时操作系统"
+        },
+        "description": {
+          "en": "RTOS",
+          "zh": "实时操作系统"
+        }
+      },
+      {
+        "id": "hal",
+        "name": {
+          "en": "HAL",
+          "zh": "硬件抽象层"
+        },
+        "description": {
+          "en": "HAL",
+          "zh": "硬件抽象层"
+        }
+      }
+    ],
+    "project_count": 0
+  }
+]

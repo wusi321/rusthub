@@ -1,0 +1,48 @@
+# Seed list for `python -m collector.main seed`.
+# Each entry is fetched live from the GitHub API (real data only — nothing
+# here is fabricated), auto-classified, marked verified/approved and written
+# to data/published/. Optional per-seed overrides (category, replaces,
+# platforms, ...) may be added later; manual fields survive later updates.
+seeds:
+  - full_name: BurntSushi/ripgrep
+  - full_name: sharkdp/fd
+  - full_name: sharkdp/bat
+  - full_name: eza-community/eza
+  - full_name: dandavison/delta
+  - full_name: ajeetdsouza/zoxide
+  - full_name: starship/starship
+  - full_name: alacritty/alacritty
+  - full_name: wezterm/wezterm
+  - full_name: helix-editor/helix
+  - full_name: zed-industries/zed
+  - full_name: nushell/nushell
+  - full_name: biomejs/biome
+  - full_name: oxc-project/oxc
+  - full_name: swc-project/swc
+  - full_name: web-infra-dev/rspack
+  - full_name: tauri-apps/tauri
+  - full_name: DioxusLabs/dioxus
+  - full_name: leptos-rs/leptos
+  - full_name: tokio-rs/axum
+  - full_name: actix/actix-web
+  - full_name: tokio-rs/tokio
+  - full_name: serde-rs/serde
+  - full_name: clap-rs/clap
+  - full_name: astral-sh/uv
+  - full_name: astral-sh/ruff
+  - full_name: pola-rs/polars
+  - full_name: quickwit-oss/tantivy
+  - full_name: meilisearch/meilisearch
+  - full_name: qdrant/qdrant
+  - full_name: surrealdb/surrealdb
+  - full_name: tursodatabase/libsql
+  - full_name: firecracker-microvm/firecracker
+  - full_name: redox-os/redox
+  - full_name: uutils/coreutils
+  - full_name: ClementTsang/bottom
+  - full_name: dalance/procs
+  - full_name: bootandy/dust
+  - full_name: XAMPPRocky/tokei
+  - full_name: sharkdp/hyperfine
+  - full_name: casey/just
+  - full_name: watchexec/watchexec

@@ -1,0 +1,5 @@
+# Python 3.11+
+httpx>=0.27
+pydantic>=2.6
+PyYAML>=6.0
+# Tests only (not needed to run the collector): pytest>=8
