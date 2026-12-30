@@ -1,0 +1,299 @@
+{
+  "date": "2026-12-30",
+  "projects": [
+    {
+      "id": "actix-web",
+      "full_name": "actix/actix-web",
+      "stars": 25086,
+      "forks": 1957,
+      "open_issues": 166
+    },
+    {
+      "id": "alacritty",
+      "full_name": "alacritty/alacritty",
+      "stars": 66746,
+      "forks": 3770,
+      "open_issues": 349
+    },
+    {
+      "id": "axum",
+      "full_name": "tokio-rs/axum",
+      "stars": 28377,
+      "forks": 1610,
+      "open_issues": 118
+    },
+    {
+      "id": "bat",
+      "full_name": "sharkdp/bat",
+      "stars": 61980,
+      "forks": 2026,
+      "open_issues": 695
+    },
+    {
+      "id": "biome",
+      "full_name": "biomejs/biome",
+      "stars": 26600,
+      "forks": 1439,
+      "open_issues": 593
+    },
+    {
+      "id": "bottom",
+      "full_name": "ClementTsang/bottom",
+      "stars": 14489,
+      "forks": 417,
+      "open_issues": 93
+    },
+    {
+      "id": "clap",
+      "full_name": "clap-rs/clap",
+      "stars": 17083,
+      "forks": 1357,
+      "open_issues": 478
+    },
+    {
+      "id": "coreutils",
+      "full_name": "uutils/coreutils",
+      "stars": 24583,
+      "forks": 2353,
+      "open_issues": 1525
+    },
+    {
+      "id": "delta",
+      "full_name": "dandavison/delta",
+      "stars": 33182,
+      "forks": 730,
+      "open_issues": 428
+    },
+    {
+      "id": "dioxus",
+      "full_name": "DioxusLabs/dioxus",
+      "stars": 40289,
+      "forks": 2048,
+      "open_issues": 1046
+    },
+    {
+      "id": "dust",
+      "full_name": "bootandy/dust",
+      "stars": 12902,
+      "forks": 352,
+      "open_issues": 27
+    },
+    {
+      "id": "eza",
+      "full_name": "eza-community/eza",
+      "stars": 24500,
+      "forks": 627,
+      "open_issues": 530
+    },
+    {
+      "id": "fd",
+      "full_name": "sharkdp/fd",
+      "stars": 45684,
+      "forks": 1330,
+      "open_issues": 201
+    },
+    {
+      "id": "firecracker",
+      "full_name": "firecracker-microvm/firecracker",
+      "stars": 38808,
+      "forks": 2844,
+      "open_issues": 197
+    },
+    {
+      "id": "helix",
+      "full_name": "helix-editor/helix",
+      "stars": 47497,
+      "forks": 4043,
+      "open_issues": 1861
+    },
+    {
+      "id": "hyperfine",
+      "full_name": "sharkdp/hyperfine",
+      "stars": 29577,
+      "forks": 611,
+      "open_issues": 116
+    },
+    {
+      "id": "just",
+      "full_name": "casey/just",
+      "stars": 37249,
+      "forks": 911,
+      "open_issues": 167
+    },
+    {
+      "id": "leptos",
+      "full_name": "leptos-rs/leptos",
+      "stars": 21673,
+      "forks": 941,
+      "open_issues": 117
+    },
+    {
+      "id": "libsql",
+      "full_name": "tursodatabase/libsql",
+      "stars": 17524,
+      "forks": 594,
+      "open_issues": 541
+    },
+    {
+      "id": "meilisearch",
+      "full_name": "meilisearch/meilisearch",
+      "stars": 60373,
+      "forks": 2829,
+      "open_issues": 324
+    },
+    {
+      "id": "nushell",
+      "full_name": "nushell/nushell",
+      "stars": 41490,
+      "forks": 2430,
+      "open_issues": 546
+    },
+    {
+      "id": "oxc",
+      "full_name": "oxc-project/oxc",
+      "stars": 24089,
+      "forks": 1606,
+      "open_issues": 1439
+    },
+    {
+      "id": "polars",
+      "full_name": "pola-rs/polars",
+      "stars": 40947,
+      "forks": 3366,
+      "open_issues": 3073
+    },
+    {
+      "id": "procs",
+      "full_name": "dalance/procs",
+      "stars": 6337,
+      "forks": 253,
+      "open_issues": 63
+    },
+    {
+      "id": "qdrant",
+      "full_name": "qdrant/qdrant",
+      "stars": 36235,
+      "forks": 2993,
+      "open_issues": 1003
+    },
+    {
+      "id": "redox",
+      "full_name": "redox-os/redox",
+      "stars": 16871,
+      "forks": 1048,
+      "open_issues": 183
+    },
+    {
+      "id": "ripgrep",
+      "full_name": "BurntSushi/ripgrep",
+      "stars": 71386,
+      "forks": 3130,
+      "open_issues": 135
+    },
+    {
+      "id": "rspack",
+      "full_name": "web-infra-dev/rspack",
+      "stars": 13040,
+      "forks": 919,
+      "open_issues": 354
+    },
+    {
+      "id": "ruff",
+      "full_name": "astral-sh/ruff",
+      "stars": 52314,
+      "forks": 2883,
+      "open_issues": 2406
+    },
+    {
+      "id": "serde",
+      "full_name": "serde-rs/serde",
+      "stars": 11331,
+      "forks": 1118,
+      "open_issues": 421
+    },
+    {
+      "id": "starship",
+      "full_name": "starship/starship",
+      "stars": 61494,
+      "forks": 2827,
+      "open_issues": 1062
+    },
+    {
+      "id": "surrealdb",
+      "full_name": "surrealdb/surrealdb",
+      "stars": 33486,
+      "forks": 1428,
+      "open_issues": 493
+    },
+    {
+      "id": "swc",
+      "full_name": "swc-project/swc",
+      "stars": 34242,
+      "forks": 1533,
+      "open_issues": 372
+    },
+    {
+      "id": "tantivy",
+      "full_name": "quickwit-oss/tantivy",
+      "stars": 16659,
+      "forks": 1115,
+      "open_issues": 602
+    },
+    {
+      "id": "tauri",
+      "full_name": "tauri-apps/tauri",
+      "stars": 114366,
+      "forks": 4352,
+      "open_issues": 1534
+    },
+    {
+      "id": "tokei",
+      "full_name": "XAMPPRocky/tokei",
+      "stars": 15270,
+      "forks": 747,
+      "open_issues": 275
+    },
+    {
+      "id": "tokio",
+      "full_name": "tokio-rs/tokio",
+      "stars": 34302,
+      "forks": 3566,
+      "open_issues": 487
+    },
+    {
+      "id": "uv",
+      "full_name": "astral-sh/uv",
+      "stars": 94052,
+      "forks": 3988,
+      "open_issues": 3182
+    },
+    {
+      "id": "watchexec",
+      "full_name": "watchexec/watchexec",
+      "stars": 7444,
+      "forks": 238,
+      "open_issues": 27
+    },
+    {
+      "id": "wezterm",
+      "full_name": "wezterm/wezterm",
+      "stars": 30166,
+      "forks": 2062,
+      "open_issues": 2089
+    },
+    {
+      "id": "zed",
+      "full_name": "zed-industries/zed",
+      "stars": 97850,
+      "forks": 12297,
+      "open_issues": 2898
+    },
+    {
+      "id": "zoxide",
+      "full_name": "ajeetdsouza/zoxide",
+      "stars": 41347,
+      "forks": 1091,
+      "open_issues": 186
+    }
+  ]
+}

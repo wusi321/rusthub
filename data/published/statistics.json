@@ -1,34 +1,34 @@
 {
-  "generated_at": "2026-12-29T12:09:06Z",
+  "generated_at": "2026-12-30T05:24:29.328394Z",
   "total_projects": 42,
-  "total_stars": 1568685,
-  "total_forks": 87762,
+  "total_stars": 1568920,
+  "total_forks": 87779,
   "active_projects": 42,
   "new_this_week": 42,
   "by_category": {
+    "ai-ml": 2,
+    "database-storage": 6,
     "desktop-gui": 5,
     "developer-tools": 18,
-    "terminal-cli": 18,
-    "database-storage": 6,
-    "ai-ml": 2,
-    "web-backend": 5,
+    "networking": 1,
     "system-os": 5,
-    "networking": 1
+    "terminal-cli": 18,
+    "web-backend": 5
   },
   "by_type": {
     "alternative": 23,
     "new": 17,
-    "rewrite": 1,
-    "port": 1
+    "port": 1,
+    "rewrite": 1
   },
   "by_license": {
     "Apache-2.0": 16,
-    "NOASSERTION": 5,
-    "Unlicense": 1,
+    "CC0-1.0": 1,
+    "EUPL-1.2": 1,
     "ISC": 1,
     "MIT": 16,
     "MPL-2.0": 1,
-    "CC0-1.0": 1,
-    "EUPL-1.2": 1
+    "Unlicense": 1,
+    "unknown": 5
   }
 }
