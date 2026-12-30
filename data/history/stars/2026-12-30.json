@@ -79,6 +79,20 @@
       "open_issues": 27
     },
     {
+      "id": "embassy",
+      "full_name": "embassy-rs/embassy",
+      "stars": 10282,
+      "forks": 1806,
+      "open_issues": 362
+    },
+    {
+      "id": "esp-hal",
+      "full_name": "esp-rs/esp-hal",
+      "stars": 2259,
+      "forks": 575,
+      "open_issues": 298
+    },
+    {
       "id": "eza",
       "full_name": "eza-community/eza",
       "stars": 24500,
@@ -163,6 +177,13 @@
       "open_issues": 3073
     },
     {
+      "id": "probe-rs",
+      "full_name": "probe-rs/probe-rs",
+      "stars": 3062,
+      "forks": 724,
+      "open_issues": 363
+    },
+    {
       "id": "procs",
       "full_name": "dalance/procs",
       "stars": 6337,
@@ -177,11 +198,25 @@
       "open_issues": 1003
     },
     {
+      "id": "rage",
+      "full_name": "str4d/rage",
+      "stars": 3839,
+      "forks": 176,
+      "open_issues": 69
+    },
+    {
       "id": "redox",
       "full_name": "redox-os/redox",
       "stars": 16871,
       "forks": 1048,
       "open_issues": 183
+    },
+    {
+      "id": "ring",
+      "full_name": "briansmith/ring",
+      "stars": 4219,
+      "forks": 826,
+      "open_issues": 67
     },
     {
       "id": "ripgrep",
@@ -198,6 +233,13 @@
       "open_issues": 354
     },
     {
+      "id": "rtic",
+      "full_name": "rtic-rs/rtic",
+      "stars": 2457,
+      "forks": 273,
+      "open_issues": 69
+    },
+    {
       "id": "ruff",
       "full_name": "astral-sh/ruff",
       "stars": 52314,
@@ -205,11 +247,25 @@
       "open_issues": 2406
     },
     {
+      "id": "rustls",
+      "full_name": "rustls/rustls",
+      "stars": 7968,
+      "forks": 1005,
+      "open_issues": 95
+    },
+    {
       "id": "serde",
       "full_name": "serde-rs/serde",
       "stars": 11331,
       "forks": 1118,
       "open_issues": 421
+    },
+    {
+      "id": "smoltcp",
+      "full_name": "smoltcp-rs/smoltcp",
+      "stars": 4759,
+      "forks": 638,
+      "open_issues": 170
     },
     {
       "id": "starship",

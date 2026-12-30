@@ -46,3 +46,40 @@ seeds:
   - full_name: sharkdp/hyperfine
   - full_name: casey/just
   - full_name: watchexec/watchexec
+  # Embedded & IoT (added 2026-12-30 to fill the empty category)
+  - full_name: embassy-rs/embassy
+    project_type: new
+    category: [embedded-iot]
+    subcategory: [hal]
+  - full_name: probe-rs/probe-rs
+    project_type: alternative
+    replaces: [openocd]
+    category: [embedded-iot]
+    subcategory: [firmware]
+  - full_name: esp-rs/esp-hal
+    project_type: new
+    category: [embedded-iot]
+    subcategory: [hal]
+  - full_name: rtic-rs/rtic
+    project_type: new
+    category: [embedded-iot]
+    subcategory: [rtos]
+  - full_name: smoltcp-rs/smoltcp
+    project_type: new
+    category: [embedded-iot]
+    subcategory: [firmware]
+  # Security (added 2026-12-30 to fill the empty category)
+  - full_name: rustls/rustls
+    project_type: alternative
+    replaces: [openssl]
+    category: [security]
+    subcategory: [cryptography]
+  - full_name: briansmith/ring
+    project_type: new
+    category: [security]
+    subcategory: [cryptography]
+  - full_name: str4d/rage
+    project_type: alternative
+    replaces: [age]
+    category: [security]
+    subcategory: [cryptography]

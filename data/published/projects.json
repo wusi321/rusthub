@@ -2236,6 +2236,92 @@
     "last_fetched_at": "2026-12-30T05:24:33.777517Z"
   },
   {
+    "id": "embassy",
+    "slug": "embassy",
+    "name": "embassy",
+    "full_name": "embassy-rs/embassy",
+    "description": "Modern embedded framework, using Rust and async.",
+    "homepage": "https://embassy.dev",
+    "github_url": "https://github.com/embassy-rs/embassy",
+    "language": "Rust",
+    "category": [
+      "embedded-iot"
+    ],
+    "subcategory": [
+      "hal"
+    ],
+    "project_type": "new",
+    "rust_usage": "pure-rust",
+    "replaces": [],
+    "stars": 10282,
+    "forks": 1806,
+    "open_issues": 362,
+    "watchers": 52,
+    "license": "Apache-2.0",
+    "platforms": [],
+    "topics": [
+      "async",
+      "drivers",
+      "embedded",
+      "executor",
+      "hal",
+      "rust"
+    ],
+    "created_at": "2020-09-22T16:04:20Z",
+    "pushed_at": "2026-12-29T11:36:24Z",
+    "updated_at": "2026-12-30T03:29:25Z",
+    "latest_release": null,
+    "status": "active",
+    "verified": true,
+    "added_at": "2026-12-30T06:13:19.933083Z",
+    "review_status": "approved",
+    "data_source": "github",
+    "last_fetched_at": "2026-12-30T06:14:26.141744Z"
+  },
+  {
+    "id": "rustls",
+    "slug": "rustls",
+    "name": "rustls",
+    "full_name": "rustls/rustls",
+    "description": "A modern TLS library in Rust",
+    "homepage": null,
+    "github_url": "https://github.com/rustls/rustls",
+    "language": "Rust",
+    "category": [
+      "security"
+    ],
+    "subcategory": [
+      "cryptography"
+    ],
+    "project_type": "alternative",
+    "rust_usage": "pure-rust",
+    "replaces": [
+      "openssl"
+    ],
+    "stars": 7968,
+    "forks": 1005,
+    "open_issues": 95,
+    "watchers": 82,
+    "license": null,
+    "platforms": [],
+    "topics": [
+      "cryptography",
+      "rust",
+      "ssl",
+      "tls"
+    ],
+    "created_at": "2016-05-02T20:50:44Z",
+    "pushed_at": "2026-12-26T12:00:03Z",
+    "updated_at": "2026-12-30T01:54:18Z",
+    "latest_release": null,
+    "status": "active",
+    "verified": true,
+    "added_at": "2026-12-30T06:07:57.274583Z",
+    "review_status": "approved",
+    "data_source": "github",
+    "last_fetched_at": "2026-12-30T06:08:47.018864Z"
+  },
+  {
     "id": "watchexec",
     "slug": "watchexec",
     "name": "watchexec",
@@ -2337,5 +2423,274 @@
     "review_status": "approved",
     "data_source": "github",
     "last_fetched_at": "2026-12-30T05:24:34.138045Z"
+  },
+  {
+    "id": "smoltcp",
+    "slug": "smoltcp",
+    "name": "smoltcp",
+    "full_name": "smoltcp-rs/smoltcp",
+    "description": "a smol tcp/ip stack",
+    "homepage": null,
+    "github_url": "https://github.com/smoltcp-rs/smoltcp",
+    "language": "Rust",
+    "category": [
+      "embedded-iot"
+    ],
+    "subcategory": [
+      "firmware"
+    ],
+    "project_type": "new",
+    "rust_usage": "pure-rust",
+    "replaces": [],
+    "stars": 4759,
+    "forks": 638,
+    "open_issues": 170,
+    "watchers": 57,
+    "license": "0BSD",
+    "platforms": [],
+    "topics": [
+      "embedded",
+      "networking-stack"
+    ],
+    "created_at": "2016-12-02T15:21:02Z",
+    "pushed_at": "2026-12-28T22:20:57Z",
+    "updated_at": "2026-12-30T03:09:34Z",
+    "latest_release": null,
+    "status": "active",
+    "verified": true,
+    "added_at": "2026-12-30T06:03:11.130117Z",
+    "review_status": "approved",
+    "data_source": "github",
+    "last_fetched_at": "2026-12-30T06:03:46.180624Z"
+  },
+  {
+    "id": "ring",
+    "slug": "ring",
+    "name": "ring",
+    "full_name": "briansmith/ring",
+    "description": "An experiment.",
+    "homepage": null,
+    "github_url": "https://github.com/briansmith/ring",
+    "language": "Assembly",
+    "category": [
+      "security"
+    ],
+    "subcategory": [
+      "cryptography"
+    ],
+    "project_type": "new",
+    "rust_usage": "rust-core",
+    "replaces": [],
+    "stars": 4219,
+    "forks": 826,
+    "open_issues": 67,
+    "watchers": 46,
+    "license": null,
+    "platforms": [],
+    "topics": [
+      "cryptography",
+      "rust",
+      "security"
+    ],
+    "created_at": "2015-07-22T19:57:40Z",
+    "pushed_at": "2026-12-27T00:36:48Z",
+    "updated_at": "2026-12-28T04:08:33Z",
+    "latest_release": null,
+    "status": "active",
+    "verified": true,
+    "added_at": "2026-12-30T06:14:41.542050Z",
+    "review_status": "approved",
+    "data_source": "github",
+    "last_fetched_at": "2026-12-30T06:15:15.080123Z"
+  },
+  {
+    "id": "rage",
+    "slug": "rage",
+    "name": "rage",
+    "full_name": "str4d/rage",
+    "description": "A simple, secure and modern file encryption tool (and Rust library) with small explicit keys, no config options, and UNIX-style composability.",
+    "homepage": "https://age-encryption.org/v1",
+    "github_url": "https://github.com/str4d/rage",
+    "language": "Rust",
+    "category": [
+      "security"
+    ],
+    "subcategory": [
+      "cryptography"
+    ],
+    "project_type": "alternative",
+    "rust_usage": "pure-rust",
+    "replaces": [
+      "age"
+    ],
+    "stars": 3839,
+    "forks": 176,
+    "open_issues": 69,
+    "watchers": 32,
+    "license": "Apache-2.0",
+    "platforms": [],
+    "topics": [
+      "age-encryption",
+      "cli",
+      "curve25519",
+      "encryption",
+      "rust",
+      "rust-library",
+      "scrypt",
+      "secure-by-default",
+      "unix-philosophy",
+      "yubikey",
+      "zero-configuration"
+    ],
+    "created_at": "2019-10-08T20:40:49Z",
+    "pushed_at": "2026-12-02T23:28:52Z",
+    "updated_at": "2026-12-29T20:58:44Z",
+    "latest_release": {
+      "tag_name": "v0.13.0",
+      "published_at": "2026-12-01T18:56:05Z",
+      "html_url": "https://github.com/str4d/rage/releases/tag/v0.13.0"
+    },
+    "status": "active",
+    "verified": true,
+    "added_at": "2026-12-30T06:14:41.542050Z",
+    "review_status": "approved",
+    "data_source": "github",
+    "last_fetched_at": "2026-12-30T06:14:43.163614Z"
+  },
+  {
+    "id": "probe-rs",
+    "slug": "probe-rs",
+    "name": "probe-rs",
+    "full_name": "probe-rs/probe-rs",
+    "description": "A debugging toolset and library for debugging embedded ARM and RISC-V targets on a separate host",
+    "homepage": "https://probe.rs",
+    "github_url": "https://github.com/probe-rs/probe-rs",
+    "language": "Rust",
+    "category": [
+      "embedded-iot"
+    ],
+    "subcategory": [
+      "firmware"
+    ],
+    "project_type": "alternative",
+    "rust_usage": "pure-rust",
+    "replaces": [
+      "openocd"
+    ],
+    "stars": 3062,
+    "forks": 724,
+    "open_issues": 363,
+    "watchers": 20,
+    "license": "Apache-2.0",
+    "platforms": [],
+    "topics": [
+      "arm",
+      "arm-cores",
+      "coresight",
+      "daplink",
+      "debug",
+      "debug-probes",
+      "jlink",
+      "probe-rs",
+      "riscv",
+      "rust",
+      "stlink"
+    ],
+    "created_at": "2019-02-10T20:13:01Z",
+    "pushed_at": "2026-12-29T22:06:26Z",
+    "updated_at": "2026-12-30T02:22:49Z",
+    "latest_release": null,
+    "status": "active",
+    "verified": true,
+    "added_at": "2026-12-30T06:03:11.130117Z",
+    "review_status": "approved",
+    "data_source": "github",
+    "last_fetched_at": "2026-12-30T06:03:50.674089Z"
+  },
+  {
+    "id": "rtic",
+    "slug": "rtic",
+    "name": "rtic",
+    "full_name": "rtic-rs/rtic",
+    "description": "Real-Time Interrupt-driven Concurrency (RTIC) framework for ARM Cortex-M microcontrollers",
+    "homepage": "https://rtic.rs",
+    "github_url": "https://github.com/rtic-rs/rtic",
+    "language": "Rust",
+    "category": [
+      "embedded-iot"
+    ],
+    "subcategory": [
+      "rtos"
+    ],
+    "project_type": "new",
+    "rust_usage": "pure-rust",
+    "replaces": [],
+    "stars": 2457,
+    "forks": 273,
+    "open_issues": 69,
+    "watchers": 33,
+    "license": "Apache-2.0",
+    "platforms": [],
+    "topics": [
+      "arm",
+      "bare-metal",
+      "concurrency",
+      "cortex-m",
+      "microcontroller",
+      "no-std",
+      "rust",
+      "scheduler"
+    ],
+    "created_at": "2017-03-05T05:28:17Z",
+    "pushed_at": "2026-12-29T23:21:39Z",
+    "updated_at": "2026-12-30T05:23:05Z",
+    "latest_release": null,
+    "status": "active",
+    "verified": true,
+    "added_at": "2026-12-30T06:19:30.020275Z",
+    "review_status": "approved",
+    "data_source": "github",
+    "last_fetched_at": "2026-12-30T06:19:31.470944Z"
+  },
+  {
+    "id": "esp-hal",
+    "slug": "esp-hal",
+    "name": "esp-hal",
+    "full_name": "esp-rs/esp-hal",
+    "description": "no_std Hardware Abstraction Layers for ESP32 microcontrollers",
+    "homepage": "https://docs.espressif.com/projects/rust/",
+    "github_url": "https://github.com/esp-rs/esp-hal",
+    "language": "Rust",
+    "category": [
+      "embedded-iot"
+    ],
+    "subcategory": [
+      "hal"
+    ],
+    "project_type": "new",
+    "rust_usage": "pure-rust",
+    "replaces": [],
+    "stars": 2259,
+    "forks": 575,
+    "open_issues": 298,
+    "watchers": 26,
+    "license": "Apache-2.0",
+    "platforms": [],
+    "topics": [
+      "embedded",
+      "embedded-hal",
+      "esp32",
+      "rust"
+    ],
+    "created_at": "2021-11-18T19:26:54Z",
+    "pushed_at": "2026-12-29T19:09:51Z",
+    "updated_at": "2026-12-30T02:00:26Z",
+    "latest_release": null,
+    "status": "active",
+    "verified": true,
+    "added_at": "2026-12-30T06:03:11.130117Z",
+    "review_status": "approved",
+    "data_source": "github",
+    "last_fetched_at": "2026-12-30T06:03:44.528298Z"
   }
 ]

@@ -794,7 +794,7 @@
         }
       }
     ],
-    "project_count": 0
+    "project_count": 3
   },
   {
     "id": "embedded-iot",
@@ -841,6 +841,6 @@
         }
       }
     ],
-    "project_count": 0
+    "project_count": 5
   }
 ]

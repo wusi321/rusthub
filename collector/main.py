@@ -37,6 +37,8 @@ def build_parser() -> argparse.ArgumentParser:
     sub = parser.add_subparsers(dest="command", required=True)
 
     p = sub.add_parser("seed", help="fetch seed list into published data")
+    p.add_argument("--only-new", action="store_true",
+                   help="only fetch seeds not yet published (keep existing as-is)")
     _add_data_dir(p)
     p = sub.add_parser("discover", help="search GitHub for new candidates (pending queue)")
     _add_data_dir(p)
@@ -96,7 +98,8 @@ def main(argv: list[str] | None = None) -> int:
     paths = _paths(args)
     try:
         if args.command == "seed":
-            count, errors = asyncio.run(run_seed(paths))
+            count, errors = asyncio.run(
+                run_seed(paths, only_new=getattr(args, "only_new", False)))
             print(f"Seeded {count} published project(s) into {paths.projects}")
             for e in errors:
                 print(f"warning: {e}", file=sys.stderr)

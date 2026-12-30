@@ -52,14 +52,27 @@ async def _fetch_project(client: GitHubClient, full_name: str,
     return project_from_github(payload, release, **kwargs)
 
 
-async def run_seed(paths: DataPaths, client: Optional[GitHubClient] = None) -> tuple[int, list[str]]:
+async def run_seed(paths: DataPaths, client: Optional[GitHubClient] = None,
+                   only_new: bool = False) -> tuple[int, list[str]]:
     """Fetch the seed list and (re)build published data incrementally.
 
     Existing projects keep their manually maintained fields; new seeds are
-    added as verified/approved. Returns (project_count, errors).
+    added as verified/approved. With only_new, seeds already published are
+    kept as-is without refetching (saves unauthenticated API quota when
+    appending a few seeds). Returns (project_count, errors).
     """
     seeds = load_seeds()
     existing = {p.full_name.lower(): p for p in load_projects(paths)}
+    if only_new:
+        # Apply per-seed manual overrides to already-published projects
+        # without refetching them.
+        for seed in seeds:
+            old = existing.get(seed["full_name"].lower())
+            if old:
+                for field in MANUAL_FIELDS:
+                    if field in seed:
+                        setattr(old, field, seed[field])
+        seeds = [s for s in seeds if s["full_name"].lower() not in existing]
     taken_slugs = {p.slug for p in existing.values()}
     now = _now()
     errors: list[str] = []
@@ -95,7 +108,7 @@ async def run_seed(paths: DataPaths, client: Optional[GitHubClient] = None) -> t
             await client.aclose()
 
     projects = [p for p in results if p is not None]
-    if not projects:
+    if not projects and not (only_new and existing):
         raise CollectorError(
             "seed fetched no projects (check network / GITHUB_TOKEN); "
             "existing data left untouched. Errors: " + "; ".join(errors[:5]))
