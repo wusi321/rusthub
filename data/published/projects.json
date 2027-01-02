@@ -20,9 +20,9 @@
     "replaces": [
       "electron"
     ],
-    "stars": 114446,
+    "stars": 114477,
     "forks": 4360,
-    "open_issues": 1541,
+    "open_issues": 1542,
     "watchers": 611,
     "license": "Apache-2.0",
     "platforms": [
@@ -43,7 +43,7 @@
     ],
     "created_at": "2019-07-13T09:09:37Z",
     "pushed_at": "2027-01-01T04:44:10Z",
-    "updated_at": "2027-01-01T10:36:24Z",
+    "updated_at": "2027-01-02T10:26:30Z",
     "latest_release": {
       "tag_name": "tauri-driver-v3.0.0-alpha.2",
       "published_at": "2026-12-13T03:17:55Z",
@@ -54,7 +54,7 @@
     "added_at": "2026-12-29",
     "review_status": "approved",
     "data_source": "github",
-    "last_fetched_at": "2027-01-01T11:13:06.097234Z"
+    "last_fetched_at": "2027-01-02T10:28:54.773447Z"
   },
   {
     "id": "zed",
@@ -76,10 +76,10 @@
     "project_type": "new",
     "rust_usage": "rust-core",
     "replaces": [],
-    "stars": 97992,
-    "forks": 12311,
-    "open_issues": 2869,
-    "watchers": 326,
+    "stars": 98038,
+    "forks": 12319,
+    "open_issues": 2863,
+    "watchers": 327,
     "license": null,
     "platforms": [
       "linux",
@@ -93,8 +93,8 @@
       "zed"
     ],
     "created_at": "2021-02-20T03:01:06Z",
-    "pushed_at": "2026-12-29T16:09:48Z",
-    "updated_at": "2027-01-01T09:50:15Z",
+    "pushed_at": "2027-01-02T10:25:22Z",
+    "updated_at": "2027-01-02T09:55:24Z",
     "latest_release": {
       "tag_name": "v1.33.0",
       "published_at": "2026-12-16T17:49:42Z",
@@ -105,7 +105,7 @@
     "added_at": "2026-12-29",
     "review_status": "approved",
     "data_source": "github",
-    "last_fetched_at": "2027-01-01T11:13:06.111884Z"
+    "last_fetched_at": "2027-01-02T10:28:54.784729Z"
   },
   {
     "id": "uv",
@@ -130,9 +130,9 @@
       "pip-tools",
       "virtualenv"
     ],
-    "stars": 94160,
-    "forks": 3997,
-    "open_issues": 3192,
+    "stars": 94204,
+    "forks": 4005,
+    "open_issues": 3198,
     "watchers": 260,
     "license": "Apache-2.0",
     "platforms": [
@@ -148,7 +148,7 @@
     ],
     "created_at": "2023-10-02T20:24:11Z",
     "pushed_at": "2027-01-01T00:46:54Z",
-    "updated_at": "2027-01-01T10:50:09Z",
+    "updated_at": "2027-01-02T09:58:21Z",
     "latest_release": {
       "tag_name": "0.14.0",
       "published_at": "2026-12-17T22:59:47Z",
@@ -159,7 +159,7 @@
     "added_at": "2026-12-29",
     "review_status": "approved",
     "data_source": "github",
-    "last_fetched_at": "2027-01-01T11:13:06.125222Z"
+    "last_fetched_at": "2027-01-02T10:28:54.746228Z"
   },
   {
     "id": "ripgrep",
@@ -183,9 +183,9 @@
     "replaces": [
       "grep"
     ],
-    "stars": 71497,
-    "forks": 3130,
-    "open_issues": 136,
+    "stars": 71521,
+    "forks": 3133,
+    "open_issues": 138,
     "watchers": 356,
     "license": "Unlicense",
     "platforms": [
@@ -207,7 +207,7 @@
     ],
     "created_at": "2016-03-11T02:02:33Z",
     "pushed_at": "2026-12-23T18:01:37Z",
-    "updated_at": "2027-01-01T10:32:43Z",
+    "updated_at": "2027-01-02T09:57:54Z",
     "latest_release": {
       "tag_name": "16.0.0",
       "published_at": "2026-11-22T22:59:48Z",
@@ -218,7 +218,7 @@
     "added_at": "2026-12-29",
     "review_status": "approved",
     "data_source": "github",
-    "last_fetched_at": "2027-01-01T11:13:06.120913Z"
+    "last_fetched_at": "2027-01-02T10:28:54.779556Z"
   },
   {
     "id": "alacritty",
@@ -239,10 +239,10 @@
     "project_type": "new",
     "rust_usage": "pure-rust",
     "replaces": [],
-    "stars": 66792,
-    "forks": 3769,
+    "stars": 66807,
+    "forks": 3770,
     "open_issues": 349,
-    "watchers": 481,
+    "watchers": 482,
     "license": "Apache-2.0",
     "platforms": [
       "linux",
@@ -263,7 +263,7 @@
     ],
     "created_at": "2016-02-18T05:02:30Z",
     "pushed_at": "2026-12-20T22:00:23Z",
-    "updated_at": "2027-01-01T10:03:06Z",
+    "updated_at": "2027-01-02T10:16:14Z",
     "latest_release": {
       "tag_name": "v0.17.0",
       "published_at": "2026-04-06T19:24:18Z",
@@ -274,7 +274,7 @@
     "added_at": "2026-12-29",
     "review_status": "approved",
     "data_source": "github",
-    "last_fetched_at": "2027-01-01T11:13:06.136301Z"
+    "last_fetched_at": "2027-01-02T10:28:54.782161Z"
   },
   {
     "id": "bat",
@@ -296,9 +296,9 @@
     "replaces": [
       "cat"
     ],
-    "stars": 62055,
-    "forks": 2037,
-    "open_issues": 717,
+    "stars": 62062,
+    "forks": 2043,
+    "open_issues": 724,
     "watchers": 311,
     "license": "Apache-2.0",
     "platforms": [
@@ -318,7 +318,7 @@
     ],
     "created_at": "2018-04-21T10:52:23Z",
     "pushed_at": "2027-01-01T03:42:39Z",
-    "updated_at": "2027-01-01T09:48:17Z",
+    "updated_at": "2027-01-02T09:49:13Z",
     "latest_release": {
       "tag_name": "v0.27.0",
       "published_at": "2026-11-28T07:21:06Z",
@@ -329,7 +329,7 @@
     "added_at": "2026-12-29",
     "review_status": "approved",
     "data_source": "github",
-    "last_fetched_at": "2027-01-01T11:13:06.551546Z"
+    "last_fetched_at": "2027-01-02T10:28:55.227084Z"
   },
   {
     "id": "starship",
@@ -349,10 +349,10 @@
     "project_type": "new",
     "rust_usage": "pure-rust",
     "replaces": [],
-    "stars": 61535,
-    "forks": 2832,
-    "open_issues": 1057,
-    "watchers": 248,
+    "stars": 61551,
+    "forks": 2833,
+    "open_issues": 1055,
+    "watchers": 247,
     "license": "ISC",
     "platforms": [
       "linux",
@@ -374,19 +374,19 @@
       "zsh-theme"
     ],
     "created_at": "2019-04-02T03:23:12Z",
-    "pushed_at": "2027-01-01T04:40:10Z",
-    "updated_at": "2027-01-01T10:20:18Z",
+    "pushed_at": "2027-01-02T10:21:26Z",
+    "updated_at": "2027-01-02T10:05:18Z",
     "latest_release": {
-      "tag_name": "v1.28.1",
-      "published_at": "2026-12-19T17:42:17Z",
-      "html_url": "https://github.com/starship/starship/releases/tag/v1.28.1"
+      "tag_name": "v1.28.2",
+      "published_at": "2027-01-02T09:59:07Z",
+      "html_url": "https://github.com/starship/starship/releases/tag/v1.28.2"
     },
     "status": "active",
     "verified": true,
     "added_at": "2026-12-29",
     "review_status": "approved",
     "data_source": "github",
-    "last_fetched_at": "2027-01-01T11:13:06.609652Z"
+    "last_fetched_at": "2027-01-02T10:28:55.291951Z"
   },
   {
     "id": "meilisearch",
@@ -408,10 +408,10 @@
     "replaces": [
       "elasticsearch"
     ],
-    "stars": 60390,
+    "stars": 60402,
     "forks": 2827,
-    "open_issues": 326,
-    "watchers": 290,
+    "open_issues": 328,
+    "watchers": 289,
     "license": null,
     "platforms": [
       "linux",
@@ -441,8 +441,8 @@
       "vectors"
     ],
     "created_at": "2018-04-23T11:45:28Z",
-    "pushed_at": "2026-12-29T17:16:37Z",
-    "updated_at": "2027-01-01T05:35:51Z",
+    "pushed_at": "2027-01-01T17:41:47Z",
+    "updated_at": "2027-01-02T08:30:29Z",
     "latest_release": {
       "tag_name": "v1.60.2",
       "published_at": "2026-12-17T13:57:52Z",
@@ -453,7 +453,7 @@
     "added_at": "2026-12-29",
     "review_status": "approved",
     "data_source": "github",
-    "last_fetched_at": "2027-01-01T11:13:06.523701Z"
+    "last_fetched_at": "2027-01-02T10:28:55.456598Z"
   },
   {
     "id": "ruff",
@@ -479,9 +479,9 @@
       "black",
       "isort"
     ],
-    "stars": 52399,
-    "forks": 2894,
-    "open_issues": 2418,
+    "stars": 52428,
+    "forks": 2904,
+    "open_issues": 2408,
     "watchers": 223,
     "license": "MIT",
     "platforms": [
@@ -503,8 +503,8 @@
       "styleguide"
     ],
     "created_at": "2022-08-09T17:17:44Z",
-    "pushed_at": "2027-01-01T08:53:48Z",
-    "updated_at": "2027-01-01T10:49:17Z",
+    "pushed_at": "2027-01-01T22:10:11Z",
+    "updated_at": "2027-01-02T10:10:14Z",
     "latest_release": {
       "tag_name": "0.17.8",
       "published_at": "2026-12-17T17:08:56Z",
@@ -515,7 +515,7 @@
     "added_at": "2026-12-29",
     "review_status": "approved",
     "data_source": "github",
-    "last_fetched_at": "2027-01-01T11:13:06.559835Z"
+    "last_fetched_at": "2027-01-02T10:28:55.329277Z"
   },
   {
     "id": "helix",
@@ -539,9 +539,9 @@
       "vim",
       "neovim"
     ],
-    "stars": 47531,
-    "forks": 4049,
-    "open_issues": 1867,
+    "stars": 47539,
+    "forks": 4051,
+    "open_issues": 1866,
     "watchers": 231,
     "license": "MPL-2.0",
     "platforms": [
@@ -557,7 +557,7 @@
     ],
     "created_at": "2020-06-01T04:26:56Z",
     "pushed_at": "2026-11-30T06:30:31Z",
-    "updated_at": "2027-01-01T10:39:43Z",
+    "updated_at": "2027-01-02T10:10:53Z",
     "latest_release": {
       "tag_name": "25.07.1",
       "published_at": "2025-07-18T15:13:19Z",
@@ -568,7 +568,7 @@
     "added_at": "2026-12-29",
     "review_status": "approved",
     "data_source": "github",
-    "last_fetched_at": "2027-01-01T11:13:06.677351Z"
+    "last_fetched_at": "2027-01-02T10:28:55.294135Z"
   },
   {
     "id": "fd",
@@ -591,10 +591,10 @@
     "replaces": [
       "find"
     ],
-    "stars": 45710,
+    "stars": 45715,
     "forks": 1331,
-    "open_issues": 201,
-    "watchers": 197,
+    "open_issues": 204,
+    "watchers": 198,
     "license": "Apache-2.0",
     "platforms": [
       "linux",
@@ -613,8 +613,8 @@
       "tool"
     ],
     "created_at": "2017-05-09T21:27:10Z",
-    "pushed_at": "2026-12-29T08:04:01Z",
-    "updated_at": "2027-01-01T08:53:28Z",
+    "pushed_at": "2027-01-02T08:48:47Z",
+    "updated_at": "2027-01-02T09:49:11Z",
     "latest_release": {
       "tag_name": "v10.5.2",
       "published_at": "2026-11-07T07:23:35Z",
@@ -625,7 +625,7 @@
     "added_at": "2026-12-29",
     "review_status": "approved",
     "data_source": "github",
-    "last_fetched_at": "2027-01-01T11:13:07.007416Z"
+    "last_fetched_at": "2027-01-02T10:28:55.723961Z"
   },
   {
     "id": "nushell",
@@ -648,9 +648,9 @@
       "bash",
       "zsh"
     ],
-    "stars": 41514,
-    "forks": 2431,
-    "open_issues": 512,
+    "stars": 41524,
+    "forks": 2436,
+    "open_issues": 509,
     "watchers": 206,
     "license": "MIT",
     "platforms": [
@@ -664,8 +664,8 @@
       "shell"
     ],
     "created_at": "2019-05-10T16:59:42Z",
-    "pushed_at": "2027-01-01T03:32:59Z",
-    "updated_at": "2027-01-01T10:27:24Z",
+    "pushed_at": "2027-01-01T23:41:56Z",
+    "updated_at": "2027-01-02T10:01:50Z",
     "latest_release": {
       "tag_name": "0.118.0",
       "published_at": "2026-12-19T23:36:30Z",
@@ -676,7 +676,7 @@
     "added_at": "2026-12-29",
     "review_status": "approved",
     "data_source": "github",
-    "last_fetched_at": "2027-01-01T11:13:07.040780Z"
+    "last_fetched_at": "2027-01-02T10:28:55.697015Z"
   },
   {
     "id": "zoxide",
@@ -699,9 +699,9 @@
     "replaces": [
       "cd"
     ],
-    "stars": 41394,
+    "stars": 41407,
     "forks": 1094,
-    "open_issues": 191,
+    "open_issues": 193,
     "watchers": 112,
     "license": "MIT",
     "platforms": [
@@ -732,8 +732,8 @@
       "zsh"
     ],
     "created_at": "2020-03-05T13:11:40Z",
-    "pushed_at": "2026-12-03T10:33:45Z",
-    "updated_at": "2027-01-01T10:52:18Z",
+    "pushed_at": "2027-01-01T18:38:56Z",
+    "updated_at": "2027-01-02T09:55:44Z",
     "latest_release": {
       "tag_name": "v0.11.0",
       "published_at": "2026-12-03T10:33:45Z",
@@ -744,7 +744,7 @@
     "added_at": "2026-12-29",
     "review_status": "approved",
     "data_source": "github",
-    "last_fetched_at": "2027-01-01T11:13:06.979671Z"
+    "last_fetched_at": "2027-01-02T10:28:55.786875Z"
   },
   {
     "id": "polars",
@@ -768,9 +768,9 @@
     "replaces": [
       "pandas"
     ],
-    "stars": 40954,
-    "forks": 3372,
-    "open_issues": 3060,
+    "stars": 40963,
+    "forks": 3370,
+    "open_issues": 3067,
     "watchers": 218,
     "license": "MIT",
     "platforms": [
@@ -789,8 +789,8 @@
       "rust"
     ],
     "created_at": "2020-05-13T19:45:33Z",
-    "pushed_at": "2027-01-01T11:10:56Z",
-    "updated_at": "2027-01-01T07:12:30Z",
+    "pushed_at": "2027-01-02T09:51:26Z",
+    "updated_at": "2027-01-02T07:25:21Z",
     "latest_release": {
       "tag_name": "py-2.2.0",
       "published_at": "2026-11-24T18:19:22Z",
@@ -801,7 +801,7 @@
     "added_at": "2026-12-29",
     "review_status": "approved",
     "data_source": "github",
-    "last_fetched_at": "2027-01-01T11:13:07.087897Z"
+    "last_fetched_at": "2027-01-02T10:28:55.817841Z"
   },
   {
     "id": "dioxus",
@@ -822,10 +822,10 @@
     "project_type": "new",
     "rust_usage": "pure-rust",
     "replaces": [],
-    "stars": 40297,
+    "stars": 40305,
     "forks": 2053,
     "open_issues": 1056,
-    "watchers": 203,
+    "watchers": 202,
     "license": "Apache-2.0",
     "platforms": [
       "linux",
@@ -849,8 +849,8 @@
       "web"
     ],
     "created_at": "2021-01-15T01:57:26Z",
-    "pushed_at": "2027-01-01T02:19:44Z",
-    "updated_at": "2027-01-01T11:07:34Z",
+    "pushed_at": "2027-01-01T17:04:50Z",
+    "updated_at": "2027-01-02T09:29:23Z",
     "latest_release": {
       "tag_name": "v0.7.12",
       "published_at": "2026-12-10T13:58:01Z",
@@ -861,7 +861,7 @@
     "added_at": "2026-12-29",
     "review_status": "approved",
     "data_source": "github",
-    "last_fetched_at": "2027-01-01T11:13:07.119227Z"
+    "last_fetched_at": "2027-01-02T10:28:56.151944Z"
   },
   {
     "id": "firecracker",
@@ -881,9 +881,9 @@
     "project_type": "new",
     "rust_usage": "pure-rust",
     "replaces": [],
-    "stars": 38859,
-    "forks": 2843,
-    "open_issues": 198,
+    "stars": 38876,
+    "forks": 2844,
+    "open_issues": 199,
     "watchers": 355,
     "license": "Apache-2.0",
     "platforms": [
@@ -902,7 +902,7 @@
     ],
     "created_at": "2017-10-19T06:18:47Z",
     "pushed_at": "2026-12-28T16:54:15Z",
-    "updated_at": "2027-01-01T10:28:15Z",
+    "updated_at": "2027-01-02T07:22:09Z",
     "latest_release": {
       "tag_name": "v1.19.0",
       "published_at": "2026-12-17T16:41:08Z",
@@ -913,7 +913,7 @@
     "added_at": "2026-12-29",
     "review_status": "approved",
     "data_source": "github",
-    "last_fetched_at": "2027-01-01T11:13:07.409784Z"
+    "last_fetched_at": "2027-01-02T10:28:56.122340Z"
   },
   {
     "id": "just",
@@ -936,8 +936,8 @@
     "replaces": [
       "make"
     ],
-    "stars": 37269,
-    "forks": 912,
+    "stars": 37279,
+    "forks": 914,
     "open_issues": 167,
     "watchers": 103,
     "license": "CC0-1.0",
@@ -949,7 +949,7 @@
     "topics": [],
     "created_at": "2016-06-17T06:08:08Z",
     "pushed_at": "2026-12-30T04:32:43Z",
-    "updated_at": "2027-01-01T09:53:30Z",
+    "updated_at": "2027-01-02T08:09:16Z",
     "latest_release": {
       "tag_name": "1.60.0",
       "published_at": "2026-12-20T03:39:28Z",
@@ -960,7 +960,7 @@
     "added_at": "2026-12-29",
     "review_status": "approved",
     "data_source": "github",
-    "last_fetched_at": "2027-01-01T11:13:07.696727Z"
+    "last_fetched_at": "2027-01-02T10:28:56.363240Z"
   },
   {
     "id": "qdrant",
@@ -982,8 +982,8 @@
     "rust_usage": "pure-rust",
     "replaces": [],
     "stars": 36259,
-    "forks": 3006,
-    "open_issues": 1028,
+    "forks": 3016,
+    "open_issues": 1040,
     "watchers": 167,
     "license": "Apache-2.0",
     "platforms": [
@@ -1015,7 +1015,7 @@
     ],
     "created_at": "2020-05-30T21:37:01Z",
     "pushed_at": "2026-12-31T18:32:44Z",
-    "updated_at": "2027-01-01T09:43:32Z",
+    "updated_at": "2027-01-02T10:14:19Z",
     "latest_release": {
       "tag_name": "v1.21.0",
       "published_at": "2026-12-21T17:30:50Z",
@@ -1026,7 +1026,7 @@
     "added_at": "2026-12-29",
     "review_status": "approved",
     "data_source": "github",
-    "last_fetched_at": "2027-01-01T11:13:07.518781Z"
+    "last_fetched_at": "2027-01-02T10:28:56.278820Z"
   },
   {
     "id": "tokio",
@@ -1047,9 +1047,9 @@
     "project_type": "new",
     "rust_usage": "pure-rust",
     "replaces": [],
-    "stars": 34332,
-    "forks": 3575,
-    "open_issues": 497,
+    "stars": 34344,
+    "forks": 3579,
+    "open_issues": 506,
     "watchers": 361,
     "license": "MIT",
     "platforms": [
@@ -1063,8 +1063,8 @@
       "rust"
     ],
     "created_at": "2016-09-09T22:31:36Z",
-    "pushed_at": "2026-12-30T21:29:51Z",
-    "updated_at": "2027-01-01T10:27:50Z",
+    "pushed_at": "2027-01-01T21:52:17Z",
+    "updated_at": "2027-01-02T09:36:38Z",
     "latest_release": {
       "tag_name": "tokio-1.55.1",
       "published_at": "2026-12-27T19:17:39Z",
@@ -1075,7 +1075,7 @@
     "added_at": "2026-12-29",
     "review_status": "approved",
     "data_source": "github",
-    "last_fetched_at": "2027-01-01T11:13:07.522389Z"
+    "last_fetched_at": "2027-01-02T10:28:56.273135Z"
   },
   {
     "id": "swc",
@@ -1099,8 +1099,8 @@
       "babel"
     ],
     "stars": 34244,
-    "forks": 1535,
-    "open_issues": 373,
+    "forks": 1534,
+    "open_issues": 369,
     "watchers": 158,
     "license": "Apache-2.0",
     "platforms": [
@@ -1122,8 +1122,8 @@
       "typescript-parser"
     ],
     "created_at": "2017-12-22T11:40:14Z",
-    "pushed_at": "2026-12-30T08:43:53Z",
-    "updated_at": "2027-01-01T07:44:49Z",
+    "pushed_at": "2027-01-02T04:15:23Z",
+    "updated_at": "2027-01-02T08:08:51Z",
     "latest_release": {
       "tag_name": "v1.16.32",
       "published_at": "2026-12-20T12:53:15Z",
@@ -1134,7 +1134,7 @@
     "added_at": "2026-12-29",
     "review_status": "approved",
     "data_source": "github",
-    "last_fetched_at": "2027-01-01T11:13:07.587545Z"
+    "last_fetched_at": "2027-01-02T10:28:56.578517Z"
   },
   {
     "id": "surrealdb",
@@ -1154,7 +1154,7 @@
     "project_type": "new",
     "rust_usage": "pure-rust",
     "replaces": [],
-    "stars": 33488,
+    "stars": 33487,
     "forks": 1429,
     "open_issues": 498,
     "watchers": 205,
@@ -1186,7 +1186,7 @@
     ],
     "created_at": "2021-12-09T15:03:29Z",
     "pushed_at": "2026-12-06T00:34:26Z",
-    "updated_at": "2027-01-01T11:12:29Z",
+    "updated_at": "2027-01-02T02:23:18Z",
     "latest_release": {
       "tag_name": "v4.0.2",
       "published_at": "2026-12-04T11:01:47Z",
@@ -1197,7 +1197,7 @@
     "added_at": "2026-12-29",
     "review_status": "approved",
     "data_source": "github",
-    "last_fetched_at": "2027-01-01T11:13:07.864746Z"
+    "last_fetched_at": "2027-01-02T10:28:56.628833Z"
   },
   {
     "id": "delta",
@@ -1221,9 +1221,9 @@
     "replaces": [
       "diff"
     ],
-    "stars": 33189,
-    "forks": 742,
-    "open_issues": 451,
+    "stars": 33196,
+    "forks": 744,
+    "open_issues": 454,
     "watchers": 166,
     "license": "MIT",
     "platforms": [
@@ -1244,7 +1244,7 @@
     ],
     "created_at": "2019-06-24T15:00:13Z",
     "pushed_at": "2026-12-31T19:09:52Z",
-    "updated_at": "2027-01-01T06:47:29Z",
+    "updated_at": "2027-01-02T07:27:21Z",
     "latest_release": {
       "tag_name": "0.26.3",
       "published_at": "2026-12-30T06:49:08Z",
@@ -1255,7 +1255,7 @@
     "added_at": "2026-12-29",
     "review_status": "approved",
     "data_source": "github",
-    "last_fetched_at": "2027-01-01T11:13:08.020977Z"
+    "last_fetched_at": "2027-01-02T10:28:56.760020Z"
   },
   {
     "id": "wezterm",
@@ -1276,9 +1276,9 @@
     "project_type": "new",
     "rust_usage": "rust-core",
     "replaces": [],
-    "stars": 30201,
-    "forks": 2064,
-    "open_issues": 2095,
+    "stars": 30219,
+    "forks": 2066,
+    "open_issues": 2099,
     "watchers": 156,
     "license": null,
     "platforms": [
@@ -1296,7 +1296,7 @@
     ],
     "created_at": "2018-02-07T05:35:46Z",
     "pushed_at": "2026-12-28T05:11:57Z",
-    "updated_at": "2027-01-01T10:53:52Z",
+    "updated_at": "2027-01-02T09:06:10Z",
     "latest_release": {
       "tag_name": "20240203-110809-5046fc22",
       "published_at": "2024-02-03T18:32:26Z",
@@ -1307,7 +1307,7 @@
     "added_at": "2026-12-29",
     "review_status": "approved",
     "data_source": "github",
-    "last_fetched_at": "2027-01-01T11:13:07.996635Z"
+    "last_fetched_at": "2027-01-02T10:28:56.765473Z"
   },
   {
     "id": "hyperfine",
@@ -1330,9 +1330,9 @@
     "replaces": [
       "time"
     ],
-    "stars": 29587,
-    "forks": 614,
-    "open_issues": 118,
+    "stars": 29599,
+    "forks": 616,
+    "open_issues": 119,
     "watchers": 103,
     "license": "Apache-2.0",
     "platforms": [
@@ -1350,7 +1350,7 @@
     ],
     "created_at": "2018-01-13T15:49:54Z",
     "pushed_at": "2026-11-01T03:02:36Z",
-    "updated_at": "2027-01-01T08:53:28Z",
+    "updated_at": "2027-01-02T07:22:51Z",
     "latest_release": {
       "tag_name": "v2.0.0",
       "published_at": "2026-10-07T21:13:36Z",
@@ -1361,7 +1361,7 @@
     "added_at": "2026-12-29",
     "review_status": "approved",
     "data_source": "github",
-    "last_fetched_at": "2027-01-01T11:13:08.062047Z"
+    "last_fetched_at": "2027-01-02T10:28:56.828295Z"
   },
   {
     "id": "axum",
@@ -1381,9 +1381,9 @@
     "project_type": "new",
     "rust_usage": "pure-rust",
     "replaces": [],
-    "stars": 28399,
+    "stars": 28412,
     "forks": 1609,
-    "open_issues": 122,
+    "open_issues": 118,
     "watchers": 142,
     "license": "MIT",
     "platforms": [
@@ -1397,8 +1397,8 @@
       "rust"
     ],
     "created_at": "2021-05-30T09:22:25Z",
-    "pushed_at": "2026-12-30T12:12:26Z",
-    "updated_at": "2027-01-01T10:00:15Z",
+    "pushed_at": "2027-01-01T15:38:50Z",
+    "updated_at": "2027-01-02T09:51:08Z",
     "latest_release": {
       "tag_name": "axum-extra-v0.12.7",
       "published_at": "2026-12-22T13:28:49Z",
@@ -1409,7 +1409,7 @@
     "added_at": "2026-12-29",
     "review_status": "approved",
     "data_source": "github",
-    "last_fetched_at": "2027-01-01T11:13:08.075633Z"
+    "last_fetched_at": "2027-01-02T10:28:57.019762Z"
   },
   {
     "id": "biome",
@@ -1435,10 +1435,10 @@
       "eslint",
       "prettier"
     ],
-    "stars": 26641,
-    "forks": 1452,
-    "open_issues": 615,
-    "watchers": 122,
+    "stars": 26655,
+    "forks": 1459,
+    "open_issues": 627,
+    "watchers": 123,
     "license": "Apache-2.0",
     "platforms": [
       "linux",
@@ -1457,8 +1457,8 @@
       "web"
     ],
     "created_at": "2023-07-27T20:30:22Z",
-    "pushed_at": "2026-12-31T19:22:45Z",
-    "updated_at": "2027-01-01T11:05:06Z",
+    "pushed_at": "2027-01-02T04:13:01Z",
+    "updated_at": "2027-01-02T10:25:36Z",
     "latest_release": {
       "tag_name": "@biomejs/biome@2.6.12",
       "published_at": "2026-12-22T20:09:05Z",
@@ -1469,7 +1469,7 @@
     "added_at": "2026-12-29",
     "review_status": "approved",
     "data_source": "github",
-    "last_fetched_at": "2027-01-01T11:13:08.373247Z"
+    "last_fetched_at": "2027-01-02T10:28:57.119488Z"
   },
   {
     "id": "actix-web",
@@ -1489,9 +1489,9 @@
     "project_type": "new",
     "rust_usage": "pure-rust",
     "replaces": [],
-    "stars": 25084,
-    "forks": 1954,
-    "open_issues": 160,
+    "stars": 25087,
+    "forks": 1955,
+    "open_issues": 161,
     "watchers": 270,
     "license": "Apache-2.0",
     "platforms": [
@@ -1510,7 +1510,7 @@
     ],
     "created_at": "2017-09-30T15:30:02Z",
     "pushed_at": "2026-12-31T06:23:58Z",
-    "updated_at": "2027-01-01T08:22:39Z",
+    "updated_at": "2027-01-02T08:42:20Z",
     "latest_release": {
       "tag_name": "actix-web-v4.25.2",
       "published_at": "2026-12-29T19:30:27Z",
@@ -1521,7 +1521,7 @@
     "added_at": "2026-12-29",
     "review_status": "approved",
     "data_source": "github",
-    "last_fetched_at": "2027-01-01T11:13:08.484146Z"
+    "last_fetched_at": "2027-01-02T10:28:57.191511Z"
   },
   {
     "id": "coreutils",
@@ -1544,9 +1544,9 @@
     "replaces": [
       "gnu-coreutils"
     ],
-    "stars": 24585,
-    "forks": 2365,
-    "open_issues": 1544,
+    "stars": 24586,
+    "forks": 2377,
+    "open_issues": 1541,
     "watchers": 190,
     "license": "MIT",
     "platforms": [
@@ -1563,8 +1563,8 @@
       "rust"
     ],
     "created_at": "2013-08-02T16:22:56Z",
-    "pushed_at": "2027-01-01T10:24:23Z",
-    "updated_at": "2027-01-01T11:13:00Z",
+    "pushed_at": "2027-01-02T09:00:53Z",
+    "updated_at": "2027-01-02T09:51:00Z",
     "latest_release": {
       "tag_name": "0.13.0",
       "published_at": "2026-11-20T06:53:26Z",
@@ -1575,7 +1575,7 @@
     "added_at": "2026-12-29",
     "review_status": "approved",
     "data_source": "github",
-    "last_fetched_at": "2027-01-01T11:13:08.464183Z"
+    "last_fetched_at": "2027-01-02T10:28:57.261485Z"
   },
   {
     "id": "eza",
@@ -1597,9 +1597,9 @@
     "replaces": [
       "ls"
     ],
-    "stars": 24533,
-    "forks": 625,
-    "open_issues": 524,
+    "stars": 24547,
+    "forks": 626,
+    "open_issues": 525,
     "watchers": 73,
     "license": "EUPL-1.2",
     "platforms": [
@@ -1621,7 +1621,7 @@
     ],
     "created_at": "2023-07-28T08:35:55Z",
     "pushed_at": "2026-08-06T19:53:22Z",
-    "updated_at": "2027-01-01T09:54:04Z",
+    "updated_at": "2027-01-02T10:22:58Z",
     "latest_release": {
       "tag_name": "v0.23.5",
       "published_at": "2026-07-09T10:21:04Z",
@@ -1632,7 +1632,7 @@
     "added_at": "2026-12-29",
     "review_status": "approved",
     "data_source": "github",
-    "last_fetched_at": "2027-01-01T11:13:08.560568Z"
+    "last_fetched_at": "2027-01-02T10:28:57.322935Z"
   },
   {
     "id": "oxc",
@@ -1653,9 +1653,9 @@
     "project_type": "new",
     "rust_usage": "pure-rust",
     "replaces": [],
-    "stars": 24125,
-    "forks": 1618,
-    "open_issues": 1457,
+    "stars": 24149,
+    "forks": 1622,
+    "open_issues": 1463,
     "watchers": 89,
     "license": "MIT",
     "platforms": [
@@ -1673,8 +1673,8 @@
       "typescript"
     ],
     "created_at": "2023-02-09T05:46:51Z",
-    "pushed_at": "2027-01-01T10:40:48Z",
-    "updated_at": "2027-01-01T10:13:08Z",
+    "pushed_at": "2027-01-02T10:17:10Z",
+    "updated_at": "2027-01-02T10:05:26Z",
     "latest_release": {
       "tag_name": "oxlint_v1.100.0",
       "published_at": "2026-12-28T10:09:58Z",
@@ -1685,7 +1685,7 @@
     "added_at": "2026-12-29",
     "review_status": "approved",
     "data_source": "github",
-    "last_fetched_at": "2027-01-01T11:13:08.546988Z"
+    "last_fetched_at": "2027-01-02T10:28:57.516726Z"
   },
   {
     "id": "leptos",
@@ -1706,9 +1706,9 @@
     "project_type": "new",
     "rust_usage": "pure-rust",
     "replaces": [],
-    "stars": 21686,
-    "forks": 942,
-    "open_issues": 113,
+    "stars": 21688,
+    "forks": 941,
+    "open_issues": 110,
     "watchers": 99,
     "license": "MIT",
     "platforms": [
@@ -1728,19 +1728,19 @@
       "webassembly"
     ],
     "created_at": "2022-07-31T20:40:30Z",
-    "pushed_at": "2026-12-31T18:30:55Z",
-    "updated_at": "2027-01-01T06:32:54Z",
+    "pushed_at": "2027-01-01T15:31:00Z",
+    "updated_at": "2027-01-02T10:26:07Z",
     "latest_release": {
-      "tag_name": "v0.8.23",
-      "published_at": "2026-10-31T16:24:33Z",
-      "html_url": "https://github.com/leptos-rs/leptos/releases/tag/v0.8.23"
+      "tag_name": "v0.8.24",
+      "published_at": "2027-01-01T15:12:43Z",
+      "html_url": "https://github.com/leptos-rs/leptos/releases/tag/v0.8.24"
     },
     "status": "active",
     "verified": true,
     "added_at": "2026-12-29",
     "review_status": "approved",
     "data_source": "github",
-    "last_fetched_at": "2027-01-01T11:13:08.852095Z"
+    "last_fetched_at": "2027-01-02T10:28:57.550425Z"
   },
   {
     "id": "libsql",
@@ -1762,9 +1762,9 @@
     "replaces": [
       "sqlite"
     ],
-    "stars": 17531,
-    "forks": 596,
-    "open_issues": 544,
+    "stars": 17537,
+    "forks": 598,
+    "open_issues": 545,
     "watchers": 84,
     "license": "MIT",
     "platforms": [
@@ -1781,7 +1781,7 @@
     ],
     "created_at": "2022-09-29T18:56:16Z",
     "pushed_at": "2026-12-30T12:04:21Z",
-    "updated_at": "2027-01-01T10:12:02Z",
+    "updated_at": "2027-01-02T09:12:01Z",
     "latest_release": {
       "tag_name": "libsql-server-v0.24.32",
       "published_at": "2025-02-14T12:59:35Z",
@@ -1792,7 +1792,7 @@
     "added_at": "2026-12-29",
     "review_status": "approved",
     "data_source": "github",
-    "last_fetched_at": "2027-01-01T11:13:09.027972Z"
+    "last_fetched_at": "2027-01-02T10:28:57.661133Z"
   },
   {
     "id": "clap",
@@ -1814,9 +1814,9 @@
     "project_type": "new",
     "rust_usage": "pure-rust",
     "replaces": [],
-    "stars": 17083,
-    "forks": 1355,
-    "open_issues": 481,
+    "stars": 17086,
+    "forks": 1356,
+    "open_issues": 478,
     "watchers": 109,
     "license": "Apache-2.0",
     "platforms": [
@@ -1835,8 +1835,8 @@
       "subcommands"
     ],
     "created_at": "2015-02-25T13:36:33Z",
-    "pushed_at": "2027-01-01T03:01:00Z",
-    "updated_at": "2027-01-01T08:22:42Z",
+    "pushed_at": "2027-01-02T02:40:30Z",
+    "updated_at": "2027-01-02T08:41:03Z",
     "latest_release": {
       "tag_name": "v4.6.10",
       "published_at": "2026-11-24T21:41:41Z",
@@ -1847,7 +1847,7 @@
     "added_at": "2026-12-29",
     "review_status": "approved",
     "data_source": "github",
-    "last_fetched_at": "2027-01-01T11:13:08.906040Z"
+    "last_fetched_at": "2027-01-02T10:28:57.679359Z"
   },
   {
     "id": "redox",
@@ -1867,7 +1867,7 @@
     "project_type": "new",
     "rust_usage": "pure-rust",
     "replaces": [],
-    "stars": 16872,
+    "stars": 16876,
     "forks": 1050,
     "open_issues": 183,
     "watchers": 601,
@@ -1893,8 +1893,8 @@
       "sel4"
     ],
     "created_at": "2015-04-20T17:35:19Z",
-    "pushed_at": "2026-12-31T17:17:40Z",
-    "updated_at": "2027-01-01T08:57:30Z",
+    "pushed_at": "2027-01-01T22:17:37Z",
+    "updated_at": "2027-01-02T01:45:31Z",
     "latest_release": {
       "tag_name": "0.9.0",
       "published_at": "2025-09-22T02:27:02Z",
@@ -1905,7 +1905,7 @@
     "added_at": "2026-12-29",
     "review_status": "approved",
     "data_source": "github",
-    "last_fetched_at": "2027-01-01T11:13:08.991599Z"
+    "last_fetched_at": "2027-01-02T10:28:57.785653Z"
   },
   {
     "id": "tantivy",
@@ -1928,9 +1928,9 @@
     "replaces": [
       "lucene"
     ],
-    "stars": 16670,
+    "stars": 16672,
     "forks": 1118,
-    "open_issues": 606,
+    "open_issues": 608,
     "watchers": 137,
     "license": "MIT",
     "platforms": [
@@ -1944,7 +1944,7 @@
     ],
     "created_at": "2016-01-11T08:32:16Z",
     "pushed_at": "2026-12-31T15:33:59Z",
-    "updated_at": "2027-01-01T06:12:57Z",
+    "updated_at": "2027-01-01T19:57:09Z",
     "latest_release": {
       "tag_name": "0.26.1",
       "published_at": "2026-05-10T18:38:25Z",
@@ -1955,7 +1955,7 @@
     "added_at": "2026-12-29",
     "review_status": "approved",
     "data_source": "github",
-    "last_fetched_at": "2027-01-01T11:13:09.001776Z"
+    "last_fetched_at": "2027-01-02T10:28:57.970768Z"
   },
   {
     "id": "tokei",
@@ -1978,9 +1978,9 @@
     "replaces": [
       "cloc"
     ],
-    "stars": 15285,
-    "forks": 749,
-    "open_issues": 276,
+    "stars": 15289,
+    "forks": 752,
+    "open_issues": 277,
     "watchers": 46,
     "license": null,
     "platforms": [
@@ -2004,7 +2004,7 @@
     ],
     "created_at": "2015-05-26T20:55:45Z",
     "pushed_at": "2026-09-06T17:28:57Z",
-    "updated_at": "2027-01-01T09:39:18Z",
+    "updated_at": "2027-01-02T09:08:21Z",
     "latest_release": {
       "tag_name": "v15.0.0",
       "published_at": "2026-09-06T17:29:00Z",
@@ -2015,7 +2015,7 @@
     "added_at": "2026-12-29",
     "review_status": "approved",
     "data_source": "github",
-    "last_fetched_at": "2027-01-01T11:13:09.383911Z"
+    "last_fetched_at": "2027-01-02T10:28:58.080566Z"
   },
   {
     "id": "bottom",
@@ -2039,7 +2039,7 @@
       "top",
       "htop"
     ],
-    "stars": 14492,
+    "stars": 14496,
     "forks": 418,
     "open_issues": 94,
     "watchers": 56,
@@ -2062,7 +2062,7 @@
     ],
     "created_at": "2019-08-28T23:43:30Z",
     "pushed_at": "2026-12-31T20:30:53Z",
-    "updated_at": "2027-01-01T09:04:08Z",
+    "updated_at": "2027-01-02T01:50:04Z",
     "latest_release": {
       "tag_name": "0.16.1",
       "published_at": "2026-12-25T21:36:59Z",
@@ -2073,7 +2073,7 @@
     "added_at": "2026-12-29",
     "review_status": "approved",
     "data_source": "github",
-    "last_fetched_at": "2027-01-01T11:13:09.421001Z"
+    "last_fetched_at": "2027-01-02T10:28:58.099343Z"
   },
   {
     "id": "rspack",
@@ -2096,9 +2096,9 @@
     "replaces": [
       "webpack"
     ],
-    "stars": 13043,
-    "forks": 922,
-    "open_issues": 353,
+    "stars": 13042,
+    "forks": 923,
+    "open_issues": 357,
     "watchers": 54,
     "license": "MIT",
     "platforms": [
@@ -2124,8 +2124,8 @@
       "webpack"
     ],
     "created_at": "2022-04-01T08:45:30Z",
-    "pushed_at": "2027-01-01T11:12:45Z",
-    "updated_at": "2027-01-01T09:15:06Z",
+    "pushed_at": "2027-01-02T10:27:50Z",
+    "updated_at": "2027-01-01T16:37:35Z",
     "latest_release": {
       "tag_name": "v2.4.0",
       "published_at": "2026-12-30T10:10:49Z",
@@ -2136,7 +2136,7 @@
     "added_at": "2026-12-29",
     "review_status": "approved",
     "data_source": "github",
-    "last_fetched_at": "2027-01-01T11:13:09.413548Z"
+    "last_fetched_at": "2027-01-02T10:28:58.160458Z"
   },
   {
     "id": "dust",
@@ -2159,7 +2159,7 @@
     "replaces": [
       "du"
     ],
-    "stars": 12912,
+    "stars": 12917,
     "forks": 356,
     "open_issues": 30,
     "watchers": 36,
@@ -2172,7 +2172,7 @@
     "topics": [],
     "created_at": "2018-03-16T19:49:52Z",
     "pushed_at": "2026-12-23T10:07:31Z",
-    "updated_at": "2027-01-01T09:04:59Z",
+    "updated_at": "2027-01-02T08:15:40Z",
     "latest_release": {
       "tag_name": "v1.2.8",
       "published_at": "2026-11-25T10:41:22Z",
@@ -2183,7 +2183,7 @@
     "added_at": "2026-12-29",
     "review_status": "approved",
     "data_source": "github",
-    "last_fetched_at": "2027-01-01T11:13:09.620396Z"
+    "last_fetched_at": "2027-01-02T10:28:58.478528Z"
   },
   {
     "id": "serde",
@@ -2204,9 +2204,9 @@
     "project_type": "new",
     "rust_usage": "pure-rust",
     "replaces": [],
-    "stars": 11352,
-    "forks": 1123,
-    "open_issues": 422,
+    "stars": 11365,
+    "forks": 1124,
+    "open_issues": 423,
     "watchers": 112,
     "license": "Apache-2.0",
     "platforms": [
@@ -2222,7 +2222,7 @@
     ],
     "created_at": "2013-11-13T15:22:58Z",
     "pushed_at": "2026-12-24T02:23:09Z",
-    "updated_at": "2027-01-01T10:39:52Z",
+    "updated_at": "2027-01-02T10:00:07Z",
     "latest_release": {
       "tag_name": "v1.0.230",
       "published_at": "2026-12-08T22:31:08Z",
@@ -2233,7 +2233,7 @@
     "added_at": "2026-12-29",
     "review_status": "approved",
     "data_source": "github",
-    "last_fetched_at": "2027-01-01T11:13:09.562873Z"
+    "last_fetched_at": "2027-01-02T10:28:58.371410Z"
   },
   {
     "id": "embassy",
@@ -2253,9 +2253,9 @@
     "project_type": "new",
     "rust_usage": "pure-rust",
     "replaces": [],
-    "stars": 10286,
-    "forks": 1808,
-    "open_issues": 374,
+    "stars": 10292,
+    "forks": 1810,
+    "open_issues": 377,
     "watchers": 52,
     "license": "Apache-2.0",
     "platforms": [],
@@ -2269,14 +2269,14 @@
     ],
     "created_at": "2020-09-22T16:04:20Z",
     "pushed_at": "2026-12-31T19:55:11Z",
-    "updated_at": "2027-01-01T10:48:27Z",
+    "updated_at": "2027-01-02T05:59:15Z",
     "latest_release": null,
     "status": "active",
     "verified": true,
     "added_at": "2026-12-30T06:13:19.933083Z",
     "review_status": "approved",
     "data_source": "github",
-    "last_fetched_at": "2027-01-01T11:13:09.811441Z"
+    "last_fetched_at": "2027-01-02T10:28:58.525813Z"
   },
   {
     "id": "rustls",
@@ -2298,9 +2298,9 @@
     "replaces": [
       "openssl"
     ],
-    "stars": 7975,
-    "forks": 1008,
-    "open_issues": 96,
+    "stars": 7974,
+    "forks": 1009,
+    "open_issues": 97,
     "watchers": 82,
     "license": null,
     "platforms": [],
@@ -2312,7 +2312,7 @@
     ],
     "created_at": "2016-05-02T20:50:44Z",
     "pushed_at": "2026-12-31T15:56:06Z",
-    "updated_at": "2027-01-01T07:12:07Z",
+    "updated_at": "2027-01-01T18:30:24Z",
     "latest_release": {
       "tag_name": "v/0.23.49",
       "published_at": "2026-12-11T17:38:00Z",
@@ -2323,7 +2323,7 @@
     "added_at": "2026-12-30T06:07:57.274583Z",
     "review_status": "approved",
     "data_source": "github",
-    "last_fetched_at": "2027-01-01T11:13:09.859010Z"
+    "last_fetched_at": "2027-01-02T10:28:58.499156Z"
   },
   {
     "id": "watchexec",
@@ -2343,9 +2343,9 @@
     "project_type": "new",
     "rust_usage": "pure-rust",
     "replaces": [],
-    "stars": 7449,
+    "stars": 7450,
     "forks": 239,
-    "open_issues": 22,
+    "open_issues": 23,
     "watchers": 27,
     "license": "Apache-2.0",
     "platforms": [
@@ -2363,8 +2363,8 @@
       "windows"
     ],
     "created_at": "2016-09-18T20:41:31Z",
-    "pushed_at": "2027-01-01T06:52:15Z",
-    "updated_at": "2027-01-01T03:33:47Z",
+    "pushed_at": "2027-01-01T15:29:01Z",
+    "updated_at": "2027-01-02T01:44:50Z",
     "latest_release": {
       "tag_name": "v2.10.0",
       "published_at": "2026-12-28T07:07:30Z",
@@ -2375,7 +2375,7 @@
     "added_at": "2026-12-29",
     "review_status": "approved",
     "data_source": "github",
-    "last_fetched_at": "2027-01-01T11:13:09.963080Z"
+    "last_fetched_at": "2027-01-02T10:28:58.684675Z"
   },
   {
     "id": "procs",
@@ -2398,7 +2398,7 @@
     "replaces": [
       "ps"
     ],
-    "stars": 6341,
+    "stars": 6340,
     "forks": 255,
     "open_issues": 64,
     "watchers": 24,
@@ -2415,7 +2415,7 @@
     ],
     "created_at": "2019-01-28T12:19:23Z",
     "pushed_at": "2026-12-28T20:02:06Z",
-    "updated_at": "2026-12-31T22:32:30Z",
+    "updated_at": "2027-01-02T01:44:15Z",
     "latest_release": {
       "tag_name": "v0.14.12",
       "published_at": "2026-06-25T10:12:30Z",
@@ -2426,7 +2426,7 @@
     "added_at": "2026-12-29",
     "review_status": "approved",
     "data_source": "github",
-    "last_fetched_at": "2027-01-01T11:13:10.037437Z"
+    "last_fetched_at": "2027-01-02T10:28:58.844589Z"
   },
   {
     "id": "smoltcp",
@@ -2446,9 +2446,9 @@
     "project_type": "new",
     "rust_usage": "pure-rust",
     "replaces": [],
-    "stars": 4760,
+    "stars": 4761,
     "forks": 639,
-    "open_issues": 169,
+    "open_issues": 170,
     "watchers": 57,
     "license": "0BSD",
     "platforms": [],
@@ -2458,7 +2458,7 @@
     ],
     "created_at": "2016-12-02T15:21:02Z",
     "pushed_at": "2026-12-31T02:14:58Z",
-    "updated_at": "2026-12-30T17:40:15Z",
+    "updated_at": "2027-01-01T17:53:05Z",
     "latest_release": {
       "tag_name": "v0.14.0",
       "published_at": "2026-08-17T01:46:18Z",
@@ -2469,7 +2469,7 @@
     "added_at": "2026-12-30T06:03:11.130117Z",
     "review_status": "approved",
     "data_source": "github",
-    "last_fetched_at": "2027-01-01T11:13:10.122815Z"
+    "last_fetched_at": "2027-01-02T10:28:58.955861Z"
   },
   {
     "id": "ring",
@@ -2490,7 +2490,7 @@
     "rust_usage": "rust-core",
     "replaces": [],
     "stars": 4218,
-    "forks": 826,
+    "forks": 827,
     "open_issues": 67,
     "watchers": 46,
     "license": null,
@@ -2509,7 +2509,7 @@
     "added_at": "2026-12-30T06:14:41.542050Z",
     "review_status": "approved",
     "data_source": "github",
-    "last_fetched_at": "2027-01-01T11:13:10.272384Z"
+    "last_fetched_at": "2027-01-02T10:28:58.929041Z"
   },
   {
     "id": "rage",
@@ -2531,7 +2531,7 @@
     "replaces": [
       "age"
     ],
-    "stars": 3845,
+    "stars": 3847,
     "forks": 176,
     "open_issues": 69,
     "watchers": 32,
@@ -2552,7 +2552,7 @@
     ],
     "created_at": "2019-10-08T20:40:49Z",
     "pushed_at": "2026-12-02T23:28:52Z",
-    "updated_at": "2027-01-01T10:29:03Z",
+    "updated_at": "2027-01-01T18:20:28Z",
     "latest_release": {
       "tag_name": "v0.13.0",
       "published_at": "2026-12-01T18:56:05Z",
@@ -2563,7 +2563,7 @@
     "added_at": "2026-12-30T06:14:41.542050Z",
     "review_status": "approved",
     "data_source": "github",
-    "last_fetched_at": "2027-01-01T11:13:10.263557Z"
+    "last_fetched_at": "2027-01-02T10:28:59.008652Z"
   },
   {
     "id": "probe-rs",
@@ -2585,7 +2585,7 @@
     "replaces": [
       "openocd"
     ],
-    "stars": 3063,
+    "stars": 3066,
     "forks": 725,
     "open_issues": 360,
     "watchers": 20,
@@ -2605,8 +2605,8 @@
       "stlink"
     ],
     "created_at": "2019-02-10T20:13:01Z",
-    "pushed_at": "2027-01-01T11:10:23Z",
-    "updated_at": "2027-01-01T10:31:48Z",
+    "pushed_at": "2027-01-02T10:04:02Z",
+    "updated_at": "2027-01-02T08:27:14Z",
     "latest_release": {
       "tag_name": "v0.32.0",
       "published_at": "2026-07-22T22:23:09Z",
@@ -2617,7 +2617,7 @@
     "added_at": "2026-12-30T06:03:11.130117Z",
     "review_status": "approved",
     "data_source": "github",
-    "last_fetched_at": "2027-01-01T11:13:10.516471Z"
+    "last_fetched_at": "2027-01-02T10:28:59.160360Z"
   },
   {
     "id": "rtic",
@@ -2662,7 +2662,7 @@
     "added_at": "2026-12-30T06:19:30.020275Z",
     "review_status": "approved",
     "data_source": "github",
-    "last_fetched_at": "2027-01-01T11:13:10.504863Z"
+    "last_fetched_at": "2027-01-02T10:28:59.321315Z"
   },
   {
     "id": "esp-hal",
@@ -2682,9 +2682,9 @@
     "project_type": "new",
     "rust_usage": "pure-rust",
     "replaces": [],
-    "stars": 2260,
+    "stars": 2262,
     "forks": 576,
-    "open_issues": 302,
+    "open_issues": 311,
     "watchers": 26,
     "license": "Apache-2.0",
     "platforms": [],
@@ -2696,7 +2696,7 @@
     ],
     "created_at": "2021-11-18T19:26:54Z",
     "pushed_at": "2026-12-31T14:08:56Z",
-    "updated_at": "2026-12-30T16:37:45Z",
+    "updated_at": "2027-01-02T01:24:00Z",
     "latest_release": {
       "tag_name": "esp-hal-v1.3.0",
       "published_at": "2026-12-08T12:02:38Z",
@@ -2707,6 +2707,6 @@
     "added_at": "2026-12-30T06:03:11.130117Z",
     "review_status": "approved",
     "data_source": "github",
-    "last_fetched_at": "2027-01-01T11:13:10.503359Z"
+    "last_fetched_at": "2027-01-02T10:28:59.398185Z"
   }
 ]
